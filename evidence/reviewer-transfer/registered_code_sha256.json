@@ -1,0 +1,18 @@
+[
+  {
+    "Path": "evidence/italy-factorial/reviewer_factorial.py",
+    "Hash": "8001941799BB4B236D51B240BB99A3CD9DC97AE4628A40F4C0173F1E8519C56F"
+  },
+  {
+    "Path": "evidence/reviewer-transfer/reviewer_inventory_audit.py",
+    "Hash": "1C9621BED77E9968EBFAC0B960AEC66AB255EF6775A664C7FE3FA4C1FDD1A4BD"
+  },
+  {
+    "Path": "evidence/reviewer-transfer/reviewer_pair_inputs.py",
+    "Hash": "7A2316F837D7F1CD7CE8C532A55EBDF1348A4F9949951186DF7F34B036BBAB00"
+  },
+  {
+    "Path": "evidence/reviewer-transfer/reviewer_siamese.py",
+    "Hash": "4C8C41DC44F3EA2452011F1795F7E33D6AACBCA25FA0943477F80EA734C66CA4"
+  }
+]

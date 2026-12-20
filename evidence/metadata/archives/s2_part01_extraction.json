@@ -1,0 +1,23 @@
+{
+  "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "sha256": "19192ba4216641f71c64e52a297439f331b6e8b4b407580873a2d79b7c9f7b43",
+  "archive_logical_bytes": 1474236626,
+  "archive_allocated_bytes": 1474240512,
+  "extracted_files": 500,
+  "netcdf_files": 500,
+  "extracted_logical_bytes": 1510090684,
+  "extracted_file_allocation_bytes": 1511124992,
+  "volume_free_before_bytes": 129108942848,
+  "volume_free_after_bytes": 127596605440,
+  "elapsed_seconds": 8.71,
+  "extraction_directory": "data/netcdf/s2_part01",
+  "example_members": [
+    "chimanimani_s2_1000.nc",
+    "chimanimani_s2_1001.nc",
+    "chimanimani_s2_1002.nc",
+    "chimanimani_s2_1003.nc",
+    "chimanimani_s2_1004.nc",
+    "chimanimani_s2_1005.nc",
+    "chimanimani_s2_1006.nc"
+  ]
+}

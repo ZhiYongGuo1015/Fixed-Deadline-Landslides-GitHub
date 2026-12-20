@@ -1,0 +1,15 @@
+{
+  "seed": 2026,
+  "checkpoint_hash": {
+    "early": "a62878598c06206188c7ac066543042b1d4ff928cacb73ad0ab6dbe4933a3b39",
+    "best": "0040847399bb8fe3f26d3d7e7d1b52435b9dd83d188f2a3a076fcd851e0d506c"
+  },
+  "thresholds": {
+    "early": 0.7657686471939087,
+    "best": 0.34521567821502686
+  },
+  "validation": "Hiroshima D60 fixed <=1% reference-background prediction rate",
+  "registration_sha256": "d5916ef90e1d74f19c0d764ca1567fbd91c24e5ebb87dfe69ac26d39fff03971",
+  "epochs": 12,
+  "selected_early_epoch": 11
+}

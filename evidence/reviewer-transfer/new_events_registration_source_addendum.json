@@ -1,0 +1,6 @@
+{
+  "landslide_primary_url": "https://www.nature.com/articles/s41561-019-0448-x",
+  "palu_source_note": "The initial registration recorded an unavailable article URL. The date and place are confirmed by the independent USGS event page, and the associated liquefaction/landslide reference is the following corrected primary article. No cohort rule or file ID has changed.",
+  "authoritative_earthquake_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us1000h3p4/executive",
+  "rainfall_candidate_note": "Verified part03 contains only Chimanimani/Dominica source-family samples plus mixed-date China samples (81 positive, 78 zero-mask). No exact Shaziba 2020-07-21 or Shuicheng 2019-07-23 cohort was identified. It was excluded without scoring."
+}

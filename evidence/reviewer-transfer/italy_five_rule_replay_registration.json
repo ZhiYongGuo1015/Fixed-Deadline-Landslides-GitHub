@@ -1,0 +1,25 @@
+{
+  "date_source": "https://doi.org/10.3390/rs16010122",
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "splits": {
+    "independent": [
+      {
+        "event": "italy",
+        "archives": [
+          "s2_part14"
+        ],
+        "interval": [
+          "2023-05-01",
+          "2023-05-17"
+        ],
+        "prefix": "italy"
+      }
+    ]
+  },
+  "rule_file": "selection_registration.json",
+  "scope": "Retrospective, five frozen rules, D60 primary. No Italian result is used to calibrate or tune these rules."
+}

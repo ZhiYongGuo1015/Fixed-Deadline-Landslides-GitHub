@@ -1,0 +1,14 @@
+arm,common_inventory_n,coverage_pct,common_ap_pct,full_ap_pct,recall_at_1pct,recall_transferred_pct,background_transferred_pct
+old.earliest.earliest,134966,86.6065,15.1721,13.5163,15.7172,35.0651,3.3986
+old.maximum.earliest,134966,86.6065,14.0697,12.5018,15.8962,28.9109,2.8244
+old.maximum.maximum,134966,99.3402,9.1853,9.0981,10.032,34.3123,5.9913
+old.maximum.minimum_cloud_shadow,134966,99.0582,9.0959,8.9599,9.9488,34.1176,6.0187
+old.maximum.maximum_valid,134966,99.3402,9.0688,8.9952,9.8877,34.0085,5.9772
+old.maximum.composite,134966,94.8155,12.9114,11.7618,13.5002,32.3533,3.8419
+siam.earliest.earliest,134966,86.6065,9.74,8.7249,11.7484,23.2436,4.6623
+siam.maximum.earliest,134966,86.6065,4.7641,4.3413,6.8294,7.8524,1.2241
+siam.maximum.maximum,134966,99.3402,2.5887,2.3617,2.0905,4.0143,2.0423
+siam.maximum.minimum_cloud_shadow,134966,99.0582,2.4776,2.2959,1.962,3.6281,1.9787
+siam.maximum.maximum_valid,134966,99.3402,2.4852,2.2821,1.8837,3.6448,2.0404
+siam.maximum.composite,134966,94.8155,4.719,4.1123,6.1375,8.6795,1.6541
+siam.composite.composite,134966,94.8155,8.0497,6.9409,10.7195,17.9368,2.8026

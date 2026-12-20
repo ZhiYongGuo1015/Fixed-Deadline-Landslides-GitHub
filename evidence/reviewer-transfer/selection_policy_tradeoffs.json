@@ -1,0 +1,2687 @@
+{
+  "palu": {
+    "patches": 70,
+    "inventory_pixels": 2939,
+    "deadlines": {
+      "7": {
+        "earliest": {
+          "pixels": 300715,
+          "inventory": 2644,
+          "exact_earliest": 20,
+          "exact_maximum": 9,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.26220267159598215,
+          "inventory_fraction": 0.899625723035046,
+          "pre_gap_iqr_days": [
+            1.0,
+            1.0,
+            16.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            5.0,
+            20.0
+          ]
+        },
+        "maximum": {
+          "pixels": 320467,
+          "inventory": 2661,
+          "exact_earliest": 9,
+          "exact_maximum": 20,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.279425048828125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            14.75,
+            16.0,
+            102.25
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            18.75,
+            20.0,
+            106.25
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 320467,
+          "inventory": 2661,
+          "exact_earliest": 9,
+          "exact_maximum": 20,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.279425048828125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            14.75,
+            16.0,
+            102.25
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            18.75,
+            20.0,
+            106.25
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 320467,
+          "inventory": 2661,
+          "exact_earliest": 9,
+          "exact_maximum": 20,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.279425048828125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            14.75,
+            16.0,
+            102.25
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            18.75,
+            20.0,
+            106.25
+          ]
+        },
+        "composite": {
+          "pixels": 318576,
+          "inventory": 2659,
+          "exact_earliest": 14,
+          "exact_maximum": 13,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.2777762276785714,
+          "inventory_fraction": 0.9047294998298742,
+          "pre_gap_iqr_days": [
+            1.0,
+            13.5,
+            16.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            17.5,
+            20.0
+          ]
+        }
+      },
+      "14": {
+        "earliest": {
+          "pixels": 300715,
+          "inventory": 2644,
+          "exact_earliest": 20,
+          "exact_maximum": 9,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.26220267159598215,
+          "inventory_fraction": 0.899625723035046,
+          "pre_gap_iqr_days": [
+            1.0,
+            1.0,
+            16.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            5.0,
+            20.0
+          ]
+        },
+        "maximum": {
+          "pixels": 320467,
+          "inventory": 2661,
+          "exact_earliest": 9,
+          "exact_maximum": 20,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.279425048828125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            14.75,
+            16.0,
+            102.25
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            18.75,
+            20.0,
+            106.25
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 320467,
+          "inventory": 2661,
+          "exact_earliest": 9,
+          "exact_maximum": 20,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.279425048828125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            14.75,
+            16.0,
+            102.25
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            18.75,
+            20.0,
+            106.25
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 320467,
+          "inventory": 2661,
+          "exact_earliest": 9,
+          "exact_maximum": 20,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.279425048828125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            14.75,
+            16.0,
+            102.25
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            18.75,
+            20.0,
+            106.25
+          ]
+        },
+        "composite": {
+          "pixels": 318576,
+          "inventory": 2659,
+          "exact_earliest": 14,
+          "exact_maximum": 13,
+          "paired": 20,
+          "patch_fraction": 0.2857142857142857,
+          "area_fraction": 0.2777762276785714,
+          "inventory_fraction": 0.9047294998298742,
+          "pre_gap_iqr_days": [
+            1.0,
+            13.5,
+            16.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            17.5,
+            20.0
+          ]
+        }
+      },
+      "21": {
+        "earliest": {
+          "pixels": 333146,
+          "inventory": 2644,
+          "exact_earliest": 22,
+          "exact_maximum": 10,
+          "paired": 22,
+          "patch_fraction": 0.3142857142857143,
+          "area_fraction": 0.29048025948660716,
+          "inventory_fraction": 0.899625723035046,
+          "pre_gap_iqr_days": [
+            1.0,
+            1.0,
+            34.75
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            5.0,
+            38.75
+          ]
+        },
+        "maximum": {
+          "pixels": 353059,
+          "inventory": 2661,
+          "exact_earliest": 10,
+          "exact_maximum": 22,
+          "paired": 22,
+          "patch_fraction": 0.3142857142857143,
+          "area_fraction": 0.307843017578125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            16.0,
+            16.0,
+            104.75
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            20.0,
+            108.75
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 353059,
+          "inventory": 2661,
+          "exact_earliest": 10,
+          "exact_maximum": 22,
+          "paired": 22,
+          "patch_fraction": 0.3142857142857143,
+          "area_fraction": 0.307843017578125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            16.0,
+            16.0,
+            104.75
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            20.0,
+            108.75
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 353059,
+          "inventory": 2661,
+          "exact_earliest": 10,
+          "exact_maximum": 22,
+          "paired": 22,
+          "patch_fraction": 0.3142857142857143,
+          "area_fraction": 0.307843017578125,
+          "inventory_fraction": 0.9054100034025179,
+          "pre_gap_iqr_days": [
+            16.0,
+            16.0,
+            104.75
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            20.0,
+            108.75
+          ]
+        },
+        "composite": {
+          "pixels": 350649,
+          "inventory": 2659,
+          "exact_earliest": 15,
+          "exact_maximum": 14,
+          "paired": 22,
+          "patch_fraction": 0.3142857142857143,
+          "area_fraction": 0.30574166434151784,
+          "inventory_fraction": 0.9047294998298742,
+          "pre_gap_iqr_days": [
+            1.0,
+            16.0,
+            34.75
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            4.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            20.0,
+            38.75
+          ]
+        }
+      },
+      "30": {
+        "earliest": {
+          "pixels": 611556,
+          "inventory": 2688,
+          "exact_earliest": 39,
+          "exact_maximum": 24,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5332345145089286,
+          "inventory_fraction": 0.9145968016332086,
+          "pre_gap_iqr_days": [
+            1.0,
+            76.0,
+            101.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            95.0,
+            120.0
+          ]
+        },
+        "maximum": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "composite": {
+          "pixels": 629059,
+          "inventory": 2703,
+          "exact_earliest": 29,
+          "exact_maximum": 25,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5484959193638392,
+          "inventory_fraction": 0.9197005784280368,
+          "pre_gap_iqr_days": [
+            13.5,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            17.5,
+            95.0,
+            127.5
+          ]
+        }
+      },
+      "45": {
+        "earliest": {
+          "pixels": 611556,
+          "inventory": 2688,
+          "exact_earliest": 39,
+          "exact_maximum": 24,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5332345145089286,
+          "inventory_fraction": 0.9145968016332086,
+          "pre_gap_iqr_days": [
+            1.0,
+            76.0,
+            101.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            95.0,
+            120.0
+          ]
+        },
+        "maximum": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "composite": {
+          "pixels": 629059,
+          "inventory": 2703,
+          "exact_earliest": 29,
+          "exact_maximum": 25,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5484959193638392,
+          "inventory_fraction": 0.9197005784280368,
+          "pre_gap_iqr_days": [
+            13.5,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            17.5,
+            95.0,
+            127.5
+          ]
+        }
+      },
+      "60": {
+        "earliest": {
+          "pixels": 611556,
+          "inventory": 2688,
+          "exact_earliest": 39,
+          "exact_maximum": 24,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5332345145089286,
+          "inventory_fraction": 0.9145968016332086,
+          "pre_gap_iqr_days": [
+            1.0,
+            76.0,
+            101.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            95.0,
+            120.0
+          ]
+        },
+        "maximum": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "composite": {
+          "pixels": 629059,
+          "inventory": 2703,
+          "exact_earliest": 29,
+          "exact_maximum": 25,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5484959193638392,
+          "inventory_fraction": 0.9197005784280368,
+          "pre_gap_iqr_days": [
+            13.5,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            17.5,
+            95.0,
+            127.5
+          ]
+        }
+      },
+      "90": {
+        "earliest": {
+          "pixels": 611556,
+          "inventory": 2688,
+          "exact_earliest": 39,
+          "exact_maximum": 24,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5332345145089286,
+          "inventory_fraction": 0.9145968016332086,
+          "pre_gap_iqr_days": [
+            1.0,
+            76.0,
+            101.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            5.0,
+            95.0,
+            120.0
+          ]
+        },
+        "maximum": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 631845,
+          "inventory": 2722,
+          "exact_earliest": 24,
+          "exact_maximum": 39,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5509251185825893,
+          "inventory_fraction": 0.9261653623681524,
+          "pre_gap_iqr_days": [
+            16.0,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            19.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            20.0,
+            100.0,
+            130.0
+          ]
+        },
+        "composite": {
+          "pixels": 629059,
+          "inventory": 2703,
+          "exact_earliest": 29,
+          "exact_maximum": 25,
+          "paired": 39,
+          "patch_fraction": 0.5571428571428572,
+          "area_fraction": 0.5484959193638392,
+          "inventory_fraction": 0.9197005784280368,
+          "pre_gap_iqr_days": [
+            13.5,
+            76.0,
+            106.0
+          ],
+          "post_lag_iqr_days": [
+            4.0,
+            4.0,
+            24.0
+          ],
+          "pair_interval_iqr_days": [
+            17.5,
+            95.0,
+            127.5
+          ]
+        }
+      }
+    }
+  },
+  "puerto_rico": {
+    "patches": 91,
+    "inventory_pixels": 4898,
+    "deadlines": {
+      "7": {
+        "earliest": {
+          "pixels": 991036,
+          "inventory": 3835,
+          "exact_earliest": 65,
+          "exact_maximum": 28,
+          "paired": 65,
+          "patch_fraction": 0.7142857142857143,
+          "area_fraction": 0.6647037044986264,
+          "inventory_fraction": 0.7829726418946509,
+          "pre_gap_iqr_days": [
+            19.0,
+            19.0,
+            29.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            30.0,
+            40.0
+          ]
+        },
+        "maximum": {
+          "pixels": 1016277,
+          "inventory": 4077,
+          "exact_earliest": 28,
+          "exact_maximum": 65,
+          "paired": 65,
+          "patch_fraction": 0.7142857142857143,
+          "area_fraction": 0.6816332471239698,
+          "inventory_fraction": 0.8323805634953042,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "pair_interval_iqr_days": [
+            35.0,
+            50.0,
+            90.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 1012456,
+          "inventory": 4048,
+          "exact_earliest": 21,
+          "exact_maximum": 45,
+          "paired": 65,
+          "patch_fraction": 0.7142857142857143,
+          "area_fraction": 0.6790704412774725,
+          "inventory_fraction": 0.8264597795018375,
+          "pre_gap_iqr_days": [
+            24.0,
+            79.0,
+            134.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "pair_interval_iqr_days": [
+            35.0,
+            90.0,
+            145.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 1016204,
+          "inventory": 4077,
+          "exact_earliest": 26,
+          "exact_maximum": 57,
+          "paired": 65,
+          "patch_fraction": 0.7142857142857143,
+          "area_fraction": 0.6815842848557693,
+          "inventory_fraction": 0.8323805634953042,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "pair_interval_iqr_days": [
+            35.0,
+            50.0,
+            90.0
+          ]
+        },
+        "composite": {
+          "pixels": 1008388,
+          "inventory": 4047,
+          "exact_earliest": 37,
+          "exact_maximum": 15,
+          "paired": 65,
+          "patch_fraction": 0.7142857142857143,
+          "area_fraction": 0.6763419685782966,
+          "inventory_fraction": 0.8262556145365455,
+          "pre_gap_iqr_days": [
+            19.0,
+            24.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            90.0
+          ]
+        }
+      },
+      "14": {
+        "earliest": {
+          "pixels": 1021596,
+          "inventory": 3835,
+          "exact_earliest": 67,
+          "exact_maximum": 27,
+          "paired": 67,
+          "patch_fraction": 0.7362637362637363,
+          "area_fraction": 0.6852007855425825,
+          "inventory_fraction": 0.7829726418946509,
+          "pre_gap_iqr_days": [
+            19.0,
+            19.0,
+            29.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            40.0
+          ]
+        },
+        "maximum": {
+          "pixels": 1066603,
+          "inventory": 4394,
+          "exact_earliest": 27,
+          "exact_maximum": 67,
+          "paired": 67,
+          "patch_fraction": 0.7362637362637363,
+          "area_fraction": 0.715387700678228,
+          "inventory_fraction": 0.8971008574928542,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            35.0,
+            50.0,
+            97.5
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 1062721,
+          "inventory": 4365,
+          "exact_earliest": 21,
+          "exact_maximum": 48,
+          "paired": 67,
+          "patch_fraction": 0.7362637362637363,
+          "area_fraction": 0.7127839811555632,
+          "inventory_fraction": 0.8911800734993875,
+          "pre_gap_iqr_days": [
+            26.5,
+            79.0,
+            134.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            40.0,
+            90.0,
+            145.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 1066530,
+          "inventory": 4394,
+          "exact_earliest": 26,
+          "exact_maximum": 61,
+          "paired": 67,
+          "patch_fraction": 0.7362637362637363,
+          "area_fraction": 0.7153387384100275,
+          "inventory_fraction": 0.8971008574928542,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            35.0,
+            55.0,
+            95.0
+          ]
+        },
+        "composite": {
+          "pixels": 1053926,
+          "inventory": 4215,
+          "exact_earliest": 37,
+          "exact_maximum": 16,
+          "paired": 67,
+          "patch_fraction": 0.7362637362637363,
+          "area_fraction": 0.7068850339114011,
+          "inventory_fraction": 0.8605553287055941,
+          "pre_gap_iqr_days": [
+            19.0,
+            24.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            90.0
+          ]
+        }
+      },
+      "21": {
+        "earliest": {
+          "pixels": 1301728,
+          "inventory": 3835,
+          "exact_earliest": 85,
+          "exact_maximum": 28,
+          "paired": 85,
+          "patch_fraction": 0.9340659340659341,
+          "area_fraction": 0.8730898008241759,
+          "inventory_fraction": 0.7829726418946509,
+          "pre_gap_iqr_days": [
+            19.0,
+            19.0,
+            24.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            50.0
+          ]
+        },
+        "maximum": {
+          "pixels": 1360320,
+          "inventory": 4625,
+          "exact_earliest": 28,
+          "exact_maximum": 85,
+          "paired": 85,
+          "patch_fraction": 0.9340659340659341,
+          "area_fraction": 0.9123883928571429,
+          "inventory_fraction": 0.944262964475296,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            40.0,
+            60.0,
+            110.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 1355802,
+          "inventory": 4596,
+          "exact_earliest": 24,
+          "exact_maximum": 62,
+          "paired": 85,
+          "patch_fraction": 0.9340659340659341,
+          "area_fraction": 0.9093580979567307,
+          "inventory_fraction": 0.9383421804818293,
+          "pre_gap_iqr_days": [
+            29.0,
+            79.0,
+            134.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            6.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            50.0,
+            90.0,
+            145.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 1360247,
+          "inventory": 4625,
+          "exact_earliest": 28,
+          "exact_maximum": 78,
+          "paired": 85,
+          "patch_fraction": 0.9340659340659341,
+          "area_fraction": 0.9123394305889423,
+          "inventory_fraction": 0.944262964475296,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            6.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            45.0,
+            60.0,
+            100.0
+          ]
+        },
+        "composite": {
+          "pixels": 1344964,
+          "inventory": 4446,
+          "exact_earliest": 50,
+          "exact_maximum": 22,
+          "paired": 85,
+          "patch_fraction": 0.9340659340659341,
+          "area_fraction": 0.9020888779189561,
+          "inventory_fraction": 0.907717435688036,
+          "pre_gap_iqr_days": [
+            19.0,
+            24.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            40.0,
+            90.0
+          ]
+        }
+      },
+      "30": {
+        "earliest": {
+          "pixels": 1350880,
+          "inventory": 3835,
+          "exact_earliest": 88,
+          "exact_maximum": 28,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9060568337912088,
+          "inventory_fraction": 0.7829726418946509,
+          "pre_gap_iqr_days": [
+            19.0,
+            19.0,
+            24.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            51.25
+          ]
+        },
+        "maximum": {
+          "pixels": 1423040,
+          "inventory": 4632,
+          "exact_earliest": 28,
+          "exact_maximum": 88,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9544557005494505,
+          "inventory_fraction": 0.9456921192323398,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            6.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            50.0,
+            65.0,
+            110.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 1418560,
+          "inventory": 4579,
+          "exact_earliest": 23,
+          "exact_maximum": 65,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9514508928571429,
+          "inventory_fraction": 0.9348713760718661,
+          "pre_gap_iqr_days": [
+            24.0,
+            79.0,
+            126.5
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            6.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            55.0,
+            90.0,
+            145.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 1422960,
+          "inventory": 4632,
+          "exact_earliest": 27,
+          "exact_maximum": 81,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9544020432692307,
+          "inventory_fraction": 0.9456921192323398,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            6.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            50.0,
+            65.0,
+            110.0
+          ]
+        },
+        "composite": {
+          "pixels": 1399789,
+          "inventory": 4446,
+          "exact_earliest": 48,
+          "exact_maximum": 20,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9388608827695741,
+          "inventory_fraction": 0.907717435688036,
+          "pre_gap_iqr_days": [
+            19.0,
+            24.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            13.5
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            40.0,
+            90.0
+          ]
+        }
+      },
+      "45": {
+        "earliest": {
+          "pixels": 1350880,
+          "inventory": 3835,
+          "exact_earliest": 88,
+          "exact_maximum": 23,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9060568337912088,
+          "inventory_fraction": 0.7829726418946509,
+          "pre_gap_iqr_days": [
+            19.0,
+            19.0,
+            24.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            51.25
+          ]
+        },
+        "maximum": {
+          "pixels": 1423753,
+          "inventory": 4629,
+          "exact_earliest": 23,
+          "exact_maximum": 88,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9549339210594093,
+          "inventory_fraction": 0.9450796243364639,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            11.0,
+            26.0
+          ],
+          "pair_interval_iqr_days": [
+            50.0,
+            65.0,
+            110.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 1419254,
+          "inventory": 4576,
+          "exact_earliest": 21,
+          "exact_maximum": 64,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9519163697630495,
+          "inventory_fraction": 0.9342588811759902,
+          "pre_gap_iqr_days": [
+            24.0,
+            79.0,
+            126.5
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            21.0,
+            26.0
+          ],
+          "pair_interval_iqr_days": [
+            55.0,
+            92.5,
+            145.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 1423664,
+          "inventory": 4629,
+          "exact_earliest": 22,
+          "exact_maximum": 80,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9548742273351648,
+          "inventory_fraction": 0.9450796243364639,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            21.0,
+            26.0
+          ],
+          "pair_interval_iqr_days": [
+            55.0,
+            70.0,
+            110.0
+          ]
+        },
+        "composite": {
+          "pixels": 1399789,
+          "inventory": 4446,
+          "exact_earliest": 48,
+          "exact_maximum": 16,
+          "paired": 88,
+          "patch_fraction": 0.967032967032967,
+          "area_fraction": 0.9388608827695741,
+          "inventory_fraction": 0.907717435688036,
+          "pre_gap_iqr_days": [
+            19.0,
+            24.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            13.5
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            40.0,
+            90.0
+          ]
+        }
+      },
+      "60": {
+        "earliest": {
+          "pixels": 1399529,
+          "inventory": 3952,
+          "exact_earliest": 91,
+          "exact_maximum": 20,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9386864966088599,
+          "inventory_fraction": 0.8068599428338097,
+          "pre_gap_iqr_days": [
+            19.0,
+            19.0,
+            24.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            55.0
+          ]
+        },
+        "maximum": {
+          "pixels": 1476906,
+          "inventory": 4801,
+          "exact_earliest": 20,
+          "exact_maximum": 91,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9905844887534341,
+          "inventory_fraction": 0.9801959983666803,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            26.0,
+            48.5
+          ],
+          "pair_interval_iqr_days": [
+            55.0,
+            90.0,
+            140.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 1471686,
+          "inventory": 4749,
+          "exact_earliest": 18,
+          "exact_maximum": 66,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9870833512190934,
+          "inventory_fraction": 0.9695794201714986,
+          "pre_gap_iqr_days": [
+            26.5,
+            79.0,
+            134.0
+          ],
+          "post_lag_iqr_days": [
+            11.0,
+            26.0,
+            51.0
+          ],
+          "pair_interval_iqr_days": [
+            60.0,
+            110.0,
+            165.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 1476853,
+          "inventory": 4801,
+          "exact_earliest": 19,
+          "exact_maximum": 84,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9905489408052884,
+          "inventory_fraction": 0.9801959983666803,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            26.0,
+            51.0
+          ],
+          "pair_interval_iqr_days": [
+            60.0,
+            90.0,
+            140.0
+          ]
+        },
+        "composite": {
+          "pixels": 1448438,
+          "inventory": 4563,
+          "exact_earliest": 51,
+          "exact_maximum": 10,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9714905455872253,
+          "inventory_fraction": 0.9316047366271948,
+          "pre_gap_iqr_days": [
+            19.0,
+            24.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            40.0,
+            90.0
+          ]
+        }
+      },
+      "90": {
+        "earliest": {
+          "pixels": 1399529,
+          "inventory": 3952,
+          "exact_earliest": 91,
+          "exact_maximum": 19,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9386864966088599,
+          "inventory_fraction": 0.8068599428338097,
+          "pre_gap_iqr_days": [
+            19.0,
+            19.0,
+            24.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            55.0
+          ]
+        },
+        "maximum": {
+          "pixels": 1478510,
+          "inventory": 4796,
+          "exact_earliest": 19,
+          "exact_maximum": 91,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9916603172218407,
+          "inventory_fraction": 0.9791751735402205,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            21.0,
+            36.0,
+            66.0
+          ],
+          "pair_interval_iqr_days": [
+            57.5,
+            95.0,
+            152.5
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 1472842,
+          "inventory": 4743,
+          "exact_earliest": 16,
+          "exact_maximum": 66,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9878586989182693,
+          "inventory_fraction": 0.9683544303797469,
+          "pre_gap_iqr_days": [
+            26.5,
+            79.0,
+            134.0
+          ],
+          "post_lag_iqr_days": [
+            21.0,
+            51.0,
+            66.0
+          ],
+          "pair_interval_iqr_days": [
+            65.0,
+            115.0,
+            175.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 1478367,
+          "inventory": 4797,
+          "exact_earliest": 18,
+          "exact_maximum": 84,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9915644048334478,
+          "inventory_fraction": 0.9793793385055125,
+          "pre_gap_iqr_days": [
+            24.0,
+            39.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            21.0,
+            46.0,
+            66.0
+          ],
+          "pair_interval_iqr_days": [
+            60.0,
+            100.0,
+            152.5
+          ]
+        },
+        "composite": {
+          "pixels": 1448438,
+          "inventory": 4563,
+          "exact_earliest": 51,
+          "exact_maximum": 9,
+          "paired": 91,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9714905455872253,
+          "inventory_fraction": 0.9316047366271948,
+          "pre_gap_iqr_days": [
+            19.0,
+            24.0,
+            79.0
+          ],
+          "post_lag_iqr_days": [
+            1.0,
+            1.0,
+            21.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            40.0,
+            90.0
+          ]
+        }
+      }
+    }
+  },
+  "italy": {
+    "patches": 500,
+    "inventory_pixels": 157778,
+    "deadlines": {
+      "7": {
+        "earliest": {
+          "pixels": 5332392,
+          "inventory": 101514,
+          "exact_earliest": 394,
+          "exact_maximum": 88,
+          "paired": 394,
+          "patch_fraction": 0.788,
+          "area_fraction": 0.6509267578125,
+          "inventory_fraction": 0.6433976853553728,
+          "pre_gap_iqr_days": [
+            3.0,
+            8.0,
+            28.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            25.0,
+            30.0,
+            50.0
+          ]
+        },
+        "maximum": {
+          "pixels": 6136780,
+          "inventory": 112684,
+          "exact_earliest": 88,
+          "exact_maximum": 394,
+          "paired": 394,
+          "patch_fraction": 0.788,
+          "area_fraction": 0.74911865234375,
+          "inventory_fraction": 0.7141933602910419,
+          "pre_gap_iqr_days": [
+            53.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            75.0,
+            110.0,
+            215.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 6101752,
+          "inventory": 112383,
+          "exact_earliest": 76,
+          "exact_maximum": 354,
+          "paired": 394,
+          "patch_fraction": 0.788,
+          "area_fraction": 0.7448427734375,
+          "inventory_fraction": 0.7122856164991317,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            100.0,
+            110.0,
+            215.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 6136708,
+          "inventory": 112648,
+          "exact_earliest": 80,
+          "exact_maximum": 382,
+          "paired": 394,
+          "patch_fraction": 0.788,
+          "area_fraction": 0.74910986328125,
+          "inventory_fraction": 0.7139651915983217,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            100.0,
+            110.0,
+            215.0
+          ]
+        },
+        "composite": {
+          "pixels": 5960440,
+          "inventory": 109081,
+          "exact_earliest": 201,
+          "exact_maximum": 179,
+          "paired": 394,
+          "patch_fraction": 0.788,
+          "area_fraction": 0.7275927734375,
+          "inventory_fraction": 0.6913574769613,
+          "pre_gap_iqr_days": [
+            8.0,
+            28.0,
+            88.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            50.0,
+            110.0
+          ]
+        }
+      },
+      "14": {
+        "earliest": {
+          "pixels": 6511176,
+          "inventory": 132683,
+          "exact_earliest": 482,
+          "exact_maximum": 93,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.7948212890625,
+          "inventory_fraction": 0.840947407116328,
+          "pre_gap_iqr_days": [
+            3.0,
+            8.0,
+            28.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            50.0
+          ]
+        },
+        "maximum": {
+          "pixels": 7494760,
+          "inventory": 149068,
+          "exact_earliest": 93,
+          "exact_maximum": 482,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.9148876953125,
+          "inventory_fraction": 0.9447958524002079,
+          "pre_gap_iqr_days": [
+            73.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            95.0,
+            110.0,
+            215.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 7457036,
+          "inventory": 148686,
+          "exact_earliest": 84,
+          "exact_maximum": 439,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.91028271484375,
+          "inventory_fraction": 0.9423747290496773,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            100.0,
+            110.0,
+            215.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 7494692,
+          "inventory": 149032,
+          "exact_earliest": 87,
+          "exact_maximum": 472,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.91487939453125,
+          "inventory_fraction": 0.9445676837074878,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            100.0,
+            110.0,
+            215.0
+          ]
+        },
+        "composite": {
+          "pixels": 7266600,
+          "inventory": 143912,
+          "exact_earliest": 246,
+          "exact_maximum": 198,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.8870361328125,
+          "inventory_fraction": 0.9121170251872884,
+          "pre_gap_iqr_days": [
+            8.0,
+            28.0,
+            88.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            50.0,
+            110.0
+          ]
+        }
+      },
+      "21": {
+        "earliest": {
+          "pixels": 6511176,
+          "inventory": 132683,
+          "exact_earliest": 482,
+          "exact_maximum": 80,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.7948212890625,
+          "inventory_fraction": 0.840947407116328,
+          "pre_gap_iqr_days": [
+            3.0,
+            8.0,
+            28.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            50.0
+          ]
+        },
+        "maximum": {
+          "pixels": 7516972,
+          "inventory": 149249,
+          "exact_earliest": 80,
+          "exact_maximum": 482,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.91759912109375,
+          "inventory_fraction": 0.9459430338830509,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            96.25,
+            110.0,
+            215.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 7479252,
+          "inventory": 148867,
+          "exact_earliest": 72,
+          "exact_maximum": 441,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.91299462890625,
+          "inventory_fraction": 0.9435219105325203,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            100.0,
+            110.0,
+            215.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 7516904,
+          "inventory": 149213,
+          "exact_earliest": 75,
+          "exact_maximum": 474,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.9175908203125,
+          "inventory_fraction": 0.9457148651903308,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            100.0,
+            110.0,
+            215.0
+          ]
+        },
+        "composite": {
+          "pixels": 7271948,
+          "inventory": 143929,
+          "exact_earliest": 245,
+          "exact_maximum": 183,
+          "paired": 482,
+          "patch_fraction": 0.964,
+          "area_fraction": 0.88768896484375,
+          "inventory_fraction": 0.9122247715144063,
+          "pre_gap_iqr_days": [
+            8.0,
+            28.0,
+            88.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            50.0,
+            110.0
+          ]
+        }
+      },
+      "30": {
+        "earliest": {
+          "pixels": 6521640,
+          "inventory": 132810,
+          "exact_earliest": 483,
+          "exact_maximum": 78,
+          "paired": 483,
+          "patch_fraction": 0.966,
+          "area_fraction": 0.7960986328125,
+          "inventory_fraction": 0.8417523355600908,
+          "pre_gap_iqr_days": [
+            3.0,
+            8.0,
+            28.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            50.0
+          ]
+        },
+        "maximum": {
+          "pixels": 7533376,
+          "inventory": 149398,
+          "exact_earliest": 78,
+          "exact_maximum": 483,
+          "paired": 483,
+          "patch_fraction": 0.966,
+          "area_fraction": 0.9196015625,
+          "inventory_fraction": 0.9468873987501426,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            97.5,
+            110.0,
+            215.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 7495656,
+          "inventory": 149016,
+          "exact_earliest": 70,
+          "exact_maximum": 442,
+          "paired": 483,
+          "patch_fraction": 0.966,
+          "area_fraction": 0.9149970703125,
+          "inventory_fraction": 0.9444662753996121,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            100.0,
+            110.0,
+            215.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 7533308,
+          "inventory": 149362,
+          "exact_earliest": 73,
+          "exact_maximum": 475,
+          "paired": 483,
+          "patch_fraction": 0.966,
+          "area_fraction": 0.91959326171875,
+          "inventory_fraction": 0.9466592300574225,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            100.0,
+            110.0,
+            215.0
+          ]
+        },
+        "composite": {
+          "pixels": 7288332,
+          "inventory": 144078,
+          "exact_earliest": 245,
+          "exact_maximum": 182,
+          "paired": 483,
+          "patch_fraction": 0.966,
+          "area_fraction": 0.88968896484375,
+          "inventory_fraction": 0.9131691363814981,
+          "pre_gap_iqr_days": [
+            8.0,
+            28.0,
+            88.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            50.0,
+            110.0
+          ]
+        }
+      },
+      "45": {
+        "earliest": {
+          "pixels": 6732576,
+          "inventory": 136646,
+          "exact_earliest": 500,
+          "exact_maximum": 42,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.82184765625,
+          "inventory_fraction": 0.8660649773732713,
+          "pre_gap_iqr_days": [
+            3.0,
+            8.0,
+            28.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            50.0
+          ]
+        },
+        "maximum": {
+          "pixels": 8106068,
+          "inventory": 156737,
+          "exact_earliest": 42,
+          "exact_maximum": 500,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.98951025390625,
+          "inventory_fraction": 0.9934021219688423,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            140.0,
+            235.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 8060816,
+          "inventory": 156292,
+          "exact_earliest": 40,
+          "exact_maximum": 459,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.983986328125,
+          "inventory_fraction": 0.9905817034060516,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            140.0,
+            230.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 8106068,
+          "inventory": 156737,
+          "exact_earliest": 41,
+          "exact_maximum": 497,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.98951025390625,
+          "inventory_fraction": 0.9934021219688423,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            140.0,
+            235.0
+          ]
+        },
+        "composite": {
+          "pixels": 7694664,
+          "inventory": 149598,
+          "exact_earliest": 240,
+          "exact_maximum": 112,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9392900390625,
+          "inventory_fraction": 0.9481550025985879,
+          "pre_gap_iqr_days": [
+            8.0,
+            28.0,
+            88.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            55.0,
+            110.0
+          ]
+        }
+      },
+      "60": {
+        "earliest": {
+          "pixels": 6732576,
+          "inventory": 136646,
+          "exact_earliest": 500,
+          "exact_maximum": 42,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.82184765625,
+          "inventory_fraction": 0.8660649773732713,
+          "pre_gap_iqr_days": [
+            3.0,
+            8.0,
+            28.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            50.0
+          ]
+        },
+        "maximum": {
+          "pixels": 8108180,
+          "inventory": 156737,
+          "exact_earliest": 42,
+          "exact_maximum": 500,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.98976806640625,
+          "inventory_fraction": 0.9934021219688423,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            140.0,
+            235.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 8063268,
+          "inventory": 156292,
+          "exact_earliest": 40,
+          "exact_maximum": 462,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.98428564453125,
+          "inventory_fraction": 0.9905817034060516,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            142.5,
+            230.0
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 8108180,
+          "inventory": 156737,
+          "exact_earliest": 41,
+          "exact_maximum": 497,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.98976806640625,
+          "inventory_fraction": 0.9934021219688423,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            140.0,
+            235.0
+          ]
+        },
+        "composite": {
+          "pixels": 7694664,
+          "inventory": 149598,
+          "exact_earliest": 240,
+          "exact_maximum": 110,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9392900390625,
+          "inventory_fraction": 0.9481550025985879,
+          "pre_gap_iqr_days": [
+            8.0,
+            28.0,
+            88.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            55.0,
+            110.0
+          ]
+        }
+      },
+      "90": {
+        "earliest": {
+          "pixels": 6732576,
+          "inventory": 136646,
+          "exact_earliest": 500,
+          "exact_maximum": 41,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.82184765625,
+          "inventory_fraction": 0.8660649773732713,
+          "pre_gap_iqr_days": [
+            3.0,
+            8.0,
+            28.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            35.0,
+            50.0
+          ]
+        },
+        "maximum": {
+          "pixels": 8110416,
+          "inventory": 156742,
+          "exact_earliest": 41,
+          "exact_maximum": 500,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.990041015625,
+          "inventory_fraction": 0.9934338120650534,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            152.5,
+            235.0
+          ]
+        },
+        "minimum_cloud_shadow": {
+          "pixels": 8065504,
+          "inventory": 156293,
+          "exact_earliest": 39,
+          "exact_maximum": 461,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.98455859375,
+          "inventory_fraction": 0.9905880414252938,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            160.0,
+            231.25
+          ]
+        },
+        "maximum_valid": {
+          "pixels": 8110412,
+          "inventory": 156738,
+          "exact_earliest": 40,
+          "exact_maximum": 495,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.99004052734375,
+          "inventory_fraction": 0.9934084599880845,
+          "pre_gap_iqr_days": [
+            78.0,
+            88.0,
+            193.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            31.0,
+            36.0
+          ],
+          "pair_interval_iqr_days": [
+            105.0,
+            152.5,
+            235.0
+          ]
+        },
+        "composite": {
+          "pixels": 7694664,
+          "inventory": 149598,
+          "exact_earliest": 240,
+          "exact_maximum": 106,
+          "paired": 500,
+          "patch_fraction": 1.0,
+          "area_fraction": 0.9392900390625,
+          "inventory_fraction": 0.9481550025985879,
+          "pre_gap_iqr_days": [
+            8.0,
+            28.0,
+            88.0
+          ],
+          "post_lag_iqr_days": [
+            6.0,
+            6.0,
+            11.0
+          ],
+          "pair_interval_iqr_days": [
+            30.0,
+            55.0,
+            110.0
+          ]
+        }
+      }
+    }
+  }
+}

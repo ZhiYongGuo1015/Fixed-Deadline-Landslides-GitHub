@@ -1,0 +1,23 @@
+{
+  "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "sha256": "42058cfa4ef2df50fa66b384cbaecfb8175719f7c799eb3ed7561dbb8f866dfa",
+  "archive_logical_bytes": 1430846969,
+  "archive_allocated_bytes": 1430847488,
+  "extracted_files": 500,
+  "netcdf_files": 500,
+  "extracted_logical_bytes": 1467142021,
+  "extracted_file_allocation_bytes": 1468174336,
+  "volume_free_before_bytes": 110130065408,
+  "volume_free_after_bytes": 108661235712,
+  "elapsed_seconds": 7.72,
+  "extraction_directory": "data/netcdf/s2_part27",
+  "example_members": [
+    "thrissur_s2_1185.nc",
+    "thrissur_s2_1200.nc",
+    "thrissur_s2_1209.nc",
+    "thrissur_s2_1222.nc",
+    "thrissur_s2_1226.nc",
+    "thrissur_s2_1227.nc",
+    "thrissur_s2_1230.nc"
+  ]
+}

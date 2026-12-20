@@ -1,0 +1,23 @@
+{
+  "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "sha256": "f9e2c82554e539ae6ff224c0c58d410b965a34387fdca49453b79d34c6b97181",
+  "archive_logical_bytes": 1506620132,
+  "archive_allocated_bytes": 1506623488,
+  "extracted_files": 500,
+  "netcdf_files": 500,
+  "extracted_logical_bytes": 1543668568,
+  "extracted_file_allocation_bytes": 1544691712,
+  "volume_free_before_bytes": 108403892224,
+  "volume_free_after_bytes": 105345826816,
+  "elapsed_seconds": 8.04,
+  "extraction_directory": "data/netcdf/s2_part20",
+  "example_members": [
+    "itogon_s2_1100.nc",
+    "itogon_s2_1102.nc",
+    "itogon_s2_1110.nc",
+    "itogon_s2_1114.nc",
+    "itogon_s2_1123.nc",
+    "itogon_s2_1129.nc",
+    "itogon_s2_112.nc"
+  ]
+}

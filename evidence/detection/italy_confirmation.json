@@ -1,0 +1,2340 @@
+{
+  "cohort_kind": "confirmation",
+  "cohort": {
+    "kind": "independent_confirmation",
+    "cohort": {
+      "italy": {
+        "patches": 500,
+        "positive": 291,
+        "file_dates": {
+          "": 209,
+          "2023-05-16": 291
+        }
+      }
+    },
+    "event_date_range": [
+      "2023-05-01",
+      "2023-05-17"
+    ],
+    "archive": "s2_part14.tar.gz",
+    "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+    "archive_sha256": "f1f5529c23e643b5891b338eeab380d62d3e5877f5601365f6e4a1bb9b429818",
+    "registration_sha256": "3b4aa532e2873bc2cd379c0905011e0e254dce61916b0c151280a69aea500e73"
+  },
+  "fingerprint": {
+    "patch": "9865c24decc0693433132b6b35f583be81cfdc3ec33a175e4997eec176a925d8",
+    "region": "41cc0671d344dbf5c449a6cebb46e2fe7799bbcbf082f796df883423bf98d4ef",
+    "labels": "a291a6aa9703e5b78ab2ef9d2327294ea8cc3ae3dd77ff82da8bf4b69fada9dc",
+    "block": "f0609e262f604fcea7114adb6e419bff336be874b9cadcd1f5c840da0a7a34b9"
+  },
+  "outputs": {
+    "42": {
+      "frozen": {
+        "seed": 42,
+        "checkpoint_hash": {
+          "early": "8128080824d4cf333c226cba1dba302889c27b0879ede2dedb668fa884dfd450",
+          "best": "c0b1f372576179dc35475f0ff0d9c49957275be2844a211ba9440f3156d39ce1"
+        },
+        "thresholds": {
+          "early": 0.7911764979362488,
+          "best": 0.3407045304775238
+        },
+        "validation": "Hiroshima D60 fixed <=1% reference-background prediction rate",
+        "registration_sha256": "d5916ef90e1d74f19c0d764ca1567fbd91c24e5ebb87dfe69ac26d39fff03971",
+        "epochs": 12,
+        "selected_early_epoch": 10
+      },
+      "windows": {
+        "30": {
+          "italy": {
+            "patches": 500,
+            "positive_patches": 291,
+            "support_intersection_pixels": 6487904,
+            "spatial_blocks": [
+              "8d3897fd:128:970",
+              "8d3897fd:128:971",
+              "8d3897fd:128:973",
+              "8d3897fd:128:974",
+              "8d3897fd:128:975",
+              "8d3897fd:128:976",
+              "8d3897fd:128:977",
+              "8d3897fd:128:978",
+              "8d3897fd:128:979",
+              "8d3897fd:128:980",
+              "8d3897fd:128:981",
+              "8d3897fd:128:982",
+              "8d3897fd:128:983",
+              "8d3897fd:128:984",
+              "8d3897fd:128:985",
+              "8d3897fd:128:986",
+              "8d3897fd:128:987",
+              "8d3897fd:142:972",
+              "8d3897fd:142:973",
+              "8d3897fd:142:974",
+              "8d3897fd:142:975",
+              "8d3897fd:142:976",
+              "8d3897fd:142:977",
+              "8d3897fd:142:978",
+              "8d3897fd:142:979",
+              "8d3897fd:142:980",
+              "8d3897fd:142:981",
+              "8d3897fd:142:982",
+              "8d3897fd:142:983",
+              "8d3897fd:142:984",
+              "8d3897fd:142:985",
+              "8d3897fd:142:986",
+              "8d3897fd:142:987",
+              "8d3897fd:143:970",
+              "8d3897fd:143:971",
+              "8d3897fd:143:972",
+              "8d3897fd:143:973",
+              "8d3897fd:143:974",
+              "8d3897fd:143:975",
+              "8d3897fd:143:976",
+              "8d3897fd:143:977",
+              "8d3897fd:143:978",
+              "8d3897fd:143:979",
+              "8d3897fd:143:980",
+              "8d3897fd:143:981",
+              "8d3897fd:143:982",
+              "8d3897fd:143:983",
+              "8d3897fd:143:984",
+              "8d3897fd:143:985",
+              "8d3897fd:143:986",
+              "8d3897fd:143:987",
+              "8d3897fd:144:970",
+              "8d3897fd:144:971",
+              "8d3897fd:144:972",
+              "8d3897fd:144:973",
+              "8d3897fd:144:974",
+              "8d3897fd:144:975",
+              "8d3897fd:144:976",
+              "8d3897fd:144:977",
+              "8d3897fd:144:978",
+              "8d3897fd:144:979",
+              "8d3897fd:144:980",
+              "8d3897fd:144:981",
+              "8d3897fd:144:982",
+              "8d3897fd:144:983",
+              "8d3897fd:144:984",
+              "8d3897fd:144:985",
+              "8d3897fd:144:986",
+              "8d3897fd:144:987",
+              "8d3897fd:145:970",
+              "8d3897fd:145:971",
+              "8d3897fd:145:972",
+              "8d3897fd:145:973",
+              "8d3897fd:145:974",
+              "8d3897fd:145:975",
+              "8d3897fd:145:976",
+              "8d3897fd:145:977",
+              "8d3897fd:145:978",
+              "8d3897fd:145:979",
+              "8d3897fd:145:980",
+              "8d3897fd:145:981",
+              "8d3897fd:145:982",
+              "8d3897fd:145:983",
+              "8d3897fd:145:984",
+              "8d3897fd:145:985",
+              "8d3897fd:145:986",
+              "8d3897fd:145:987"
+            ],
+            "spatial_draws_sha256": "db1a34200d196cef76f4baf523e29efe0e66c20b9708bedba1d4477534d67a37",
+            "methods": {
+              "best_native": {
+                "full_ap": 0.13749017365170607,
+                "intersection_ap": 0.14411307638558132,
+                "inventory_coverage": 0.9468873987501426,
+                "pixel_coverage": 0.9196015625,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.44457402172672994,
+                "reference_background_rate": 0.05484849684263143,
+                "fixed_threshold_metrics": {
+                  "tp": 70144,
+                  "fp": 440665,
+                  "fn": 87634,
+                  "precision": 0.13731942859268337,
+                  "f1": 0.20982759162233186,
+                  "iou": 0.11721082876731785
+                },
+                "empirical_1pct_background_recall": 0.1575441443040221,
+                "empirical_1pct_actual_background_rate": 0.009992753498720848
+              },
+              "early_native": {
+                "full_ap": 0.1577388579424254,
+                "intersection_ap": 0.18306960385929097,
+                "inventory_coverage": 0.8417523355600908,
+                "pixel_coverage": 0.7960986328125,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.3794698880705802,
+                "reference_background_rate": 0.03186780250782217,
+                "fixed_threshold_metrics": {
+                  "tp": 59872,
+                  "fp": 256033,
+                  "fn": 97906,
+                  "precision": 0.18952533198271632,
+                  "f1": 0.25279353491681145,
+                  "iou": 0.14468440906597457
+                },
+                "empirical_1pct_background_recall": 0.18413847304440417,
+                "empirical_1pct_actual_background_rate": 0.009983045029126654
+              },
+              "best_weight_early_pair": {
+                "full_ap": 0.12943280225824508,
+                "intersection_ap": 0.15009691339203435,
+                "inventory_coverage": 0.8417523355600908,
+                "pixel_coverage": 0.7960986328125,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.29188480016225327,
+                "reference_background_rate": 0.025572357846223318,
+                "fixed_threshold_metrics": {
+                  "tp": 46053,
+                  "fp": 205454,
+                  "fn": 111725,
+                  "precision": 0.1831082236279706,
+                  "f1": 0.22504123043844754,
+                  "iou": 0.12678673685137873
+                },
+                "empirical_1pct_background_recall": 0.15992090151985702,
+                "empirical_1pct_actual_background_rate": 0.009996985395723443
+              },
+              "early_weight_best_pair": {
+                "full_ap": 0.1314866593470735,
+                "intersection_ap": 0.13948016312795447,
+                "inventory_coverage": 0.9468873987501426,
+                "pixel_coverage": 0.9196015625,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.3735691921560674,
+                "reference_background_rate": 0.03816038441556631,
+                "fixed_threshold_metrics": {
+                  "tp": 58941,
+                  "fp": 306589,
+                  "fn": 98837,
+                  "precision": 0.16124805077558613,
+                  "f1": 0.22526313375679333,
+                  "iou": 0.12692762405597297
+                },
+                "empirical_1pct_background_recall": 0.1405582527348553,
+                "empirical_1pct_actual_background_rate": 0.009968233389617564
+              }
+            },
+            "spatial_intervals": {
+              "natural": {
+                "full_ap": [
+                  -0.040825368389488165,
+                  0.008345467707308402
+                ],
+                "intersection_ap": [
+                  -0.05646500832834808,
+                  -0.015212512422169443
+                ],
+                "full_recall": [
+                  0.023019560603328285,
+                  0.10646568906822146
+                ],
+                "background_rate": [
+                  0.016360820275313548,
+                  0.0305495110581129
+                ],
+                "equal_cost_recall": [
+                  -0.05894079671138115,
+                  0.007069021066933265
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              },
+              "fixed_best_checkpoint": {
+                "full_ap": [
+                  -0.017855970568895006,
+                  0.042491182912622806
+                ],
+                "intersection_ap": [
+                  -0.029009080135594584,
+                  0.02138134106677098
+                ],
+                "full_recall": [
+                  0.11077214136452838,
+                  0.20840282932901905
+                ],
+                "background_rate": [
+                  0.022735769995271046,
+                  0.03634182099379676
+                ],
+                "equal_cost_recall": [
+                  -0.044133077460205554,
+                  0.04748660342646248
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              },
+              "fixed_early_checkpoint": {
+                "full_ap": [
+                  -0.03896282705381353,
+                  -0.010491598689000351
+                ],
+                "intersection_ap": [
+                  -0.05932266155234995,
+                  -0.022171634720470117
+                ],
+                "full_recall": [
+                  -0.0276627515518564,
+                  0.015459843754036728
+                ],
+                "background_rate": [
+                  0.004391558985154522,
+                  0.008291773466250364
+                ],
+                "equal_cost_recall": [
+                  -0.06077806803897997,
+                  -0.024265434820215735
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              }
+            },
+            "decomposition": {
+              "inventory_pixels": 157778,
+              "inventory_pixels_by_support": {
+                "common": 132139,
+                "best_only": 17259,
+                "early_only": 671
+              },
+              "inventory_pixels_outside_both": 7709,
+              "true_positives": {
+                "best_native": {
+                  "common": 61616,
+                  "best_only": 8528,
+                  "early_only": 0
+                },
+                "early_native": {
+                  "common": 59478,
+                  "best_only": 0,
+                  "early_only": 394
+                },
+                "best_weight_early_pair": {
+                  "common": 45825,
+                  "best_only": 0,
+                  "early_only": 228
+                },
+                "early_weight_best_pair": {
+                  "common": 51865,
+                  "best_only": 7076,
+                  "early_only": 0
+                }
+              },
+              "differences_best_minus_early": {
+                "natural": {
+                  "common": {
+                    "tp_difference": 2138,
+                    "recall_difference": 0.013550685139880085,
+                    "interval": [
+                      -0.01531942928331271,
+                      0.03421365709353579
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 8528,
+                    "recall_difference": 0.0540506280977069,
+                    "interval": [
+                      0.03272867810228543,
+                      0.07783357240569601
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -394,
+                    "recall_difference": -0.002497179581437209,
+                    "interval": [
+                      -0.004366372673784218,
+                      -0.0010434467999659454
+                    ]
+                  }
+                },
+                "fixed_best_checkpoint": {
+                  "common": {
+                    "tp_difference": 15791,
+                    "recall_difference": 0.10008366185399739,
+                    "interval": [
+                      0.07284937582601243,
+                      0.13232120435132538
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 8528,
+                    "recall_difference": 0.0540506280977069,
+                    "interval": [
+                      0.03272867810228543,
+                      0.07783357240569601
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -228,
+                    "recall_difference": -0.0014450683872276235,
+                    "interval": [
+                      -0.0025293647518335274,
+                      -0.0005598228174351393
+                    ]
+                  }
+                },
+                "fixed_early_checkpoint": {
+                  "common": {
+                    "tp_difference": -7613,
+                    "recall_difference": -0.04825134049106973,
+                    "interval": [
+                      -0.05951869763495582,
+                      -0.03473114885150493
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 7076,
+                    "recall_difference": 0.04484782415799415,
+                    "interval": [
+                      0.029494228427285305,
+                      0.06204295631489022
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -394,
+                    "recall_difference": -0.002497179581437209,
+                    "interval": [
+                      -0.004366372673784218,
+                      -0.0010434467999659454
+                    ]
+                  }
+                }
+              },
+              "spatial_blocks": 87
+            }
+          }
+        },
+        "60": {
+          "italy": {
+            "patches": 500,
+            "positive_patches": 291,
+            "support_intersection_pixels": 6708360,
+            "spatial_blocks": [
+              "8d3897fd:128:970",
+              "8d3897fd:128:971",
+              "8d3897fd:128:973",
+              "8d3897fd:128:974",
+              "8d3897fd:128:975",
+              "8d3897fd:128:976",
+              "8d3897fd:128:977",
+              "8d3897fd:128:978",
+              "8d3897fd:128:979",
+              "8d3897fd:128:980",
+              "8d3897fd:128:981",
+              "8d3897fd:128:982",
+              "8d3897fd:128:983",
+              "8d3897fd:128:984",
+              "8d3897fd:128:985",
+              "8d3897fd:128:986",
+              "8d3897fd:128:987",
+              "8d3897fd:142:972",
+              "8d3897fd:142:973",
+              "8d3897fd:142:974",
+              "8d3897fd:142:975",
+              "8d3897fd:142:976",
+              "8d3897fd:142:977",
+              "8d3897fd:142:978",
+              "8d3897fd:142:979",
+              "8d3897fd:142:980",
+              "8d3897fd:142:981",
+              "8d3897fd:142:982",
+              "8d3897fd:142:983",
+              "8d3897fd:142:984",
+              "8d3897fd:142:985",
+              "8d3897fd:142:986",
+              "8d3897fd:142:987",
+              "8d3897fd:143:970",
+              "8d3897fd:143:971",
+              "8d3897fd:143:972",
+              "8d3897fd:143:973",
+              "8d3897fd:143:974",
+              "8d3897fd:143:975",
+              "8d3897fd:143:976",
+              "8d3897fd:143:977",
+              "8d3897fd:143:978",
+              "8d3897fd:143:979",
+              "8d3897fd:143:980",
+              "8d3897fd:143:981",
+              "8d3897fd:143:982",
+              "8d3897fd:143:983",
+              "8d3897fd:143:984",
+              "8d3897fd:143:985",
+              "8d3897fd:143:986",
+              "8d3897fd:143:987",
+              "8d3897fd:144:970",
+              "8d3897fd:144:971",
+              "8d3897fd:144:972",
+              "8d3897fd:144:973",
+              "8d3897fd:144:974",
+              "8d3897fd:144:975",
+              "8d3897fd:144:976",
+              "8d3897fd:144:977",
+              "8d3897fd:144:978",
+              "8d3897fd:144:979",
+              "8d3897fd:144:980",
+              "8d3897fd:144:981",
+              "8d3897fd:144:982",
+              "8d3897fd:144:983",
+              "8d3897fd:144:984",
+              "8d3897fd:144:985",
+              "8d3897fd:144:986",
+              "8d3897fd:144:987",
+              "8d3897fd:145:970",
+              "8d3897fd:145:971",
+              "8d3897fd:145:972",
+              "8d3897fd:145:973",
+              "8d3897fd:145:974",
+              "8d3897fd:145:975",
+              "8d3897fd:145:976",
+              "8d3897fd:145:977",
+              "8d3897fd:145:978",
+              "8d3897fd:145:979",
+              "8d3897fd:145:980",
+              "8d3897fd:145:981",
+              "8d3897fd:145:982",
+              "8d3897fd:145:983",
+              "8d3897fd:145:984",
+              "8d3897fd:145:985",
+              "8d3897fd:145:986",
+              "8d3897fd:145:987"
+            ],
+            "spatial_draws_sha256": "9b485bc2911dde9a327623a621c0f78a7d00805358e2556f493f5ef563dbf7cb",
+            "methods": {
+              "best_native": {
+                "full_ap": 0.09606711122157365,
+                "intersection_ap": 0.09753362491584942,
+                "inventory_coverage": 0.9934021219688423,
+                "pixel_coverage": 0.98976806640625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.4335648823029827,
+                "reference_background_rate": 0.0725030998645544,
+                "fixed_threshold_metrics": {
+                  "tp": 68407,
+                  "fp": 582506,
+                  "fn": 89371,
+                  "precision": 0.10509392192197728,
+                  "f1": 0.16917957538787992,
+                  "iou": 0.09240642780338357
+                },
+                "empirical_1pct_background_recall": 0.09378367072722432,
+                "empirical_1pct_actual_background_rate": 0.009983045029126654
+              },
+              "early_native": {
+                "full_ap": 0.15644458725782973,
+                "intersection_ap": 0.17680834069193557,
+                "inventory_coverage": 0.8660649773732713,
+                "pixel_coverage": 0.82184765625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.3887107201257463,
+                "reference_background_rate": 0.033082979285362045,
+                "fixed_threshold_metrics": {
+                  "tp": 61330,
+                  "fp": 265796,
+                  "fn": 96448,
+                  "precision": 0.18748127632777584,
+                  "f1": 0.25295728639070825,
+                  "iou": 0.1447917010959124
+                },
+                "empirical_1pct_background_recall": 0.18001876053695698,
+                "empirical_1pct_actual_background_rate": 0.009980804613066455
+              },
+              "best_weight_early_pair": {
+                "full_ap": 0.1316835932181474,
+                "intersection_ap": 0.1489555847014671,
+                "inventory_coverage": 0.8660649773732713,
+                "pixel_coverage": 0.82184765625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.2975256372878348,
+                "reference_background_rate": 0.02629252714201823,
+                "fixed_threshold_metrics": {
+                  "tp": 46943,
+                  "fp": 211240,
+                  "fn": 110835,
+                  "precision": 0.18182064659563177,
+                  "f1": 0.22570866018689253,
+                  "iou": 0.12721059677305713
+                },
+                "empirical_1pct_background_recall": 0.1594835781921434,
+                "empirical_1pct_actual_background_rate": 0.009997483265959044
+              },
+              "early_weight_best_pair": {
+                "full_ap": 0.09673509055238728,
+                "intersection_ap": 0.09861813430469411,
+                "inventory_coverage": 0.9934021219688423,
+                "pixel_coverage": 0.98976806640625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.3128319537578116,
+                "reference_background_rate": 0.044009737346067855,
+                "fixed_threshold_metrics": {
+                  "tp": 49358,
+                  "fp": 353584,
+                  "fn": 108420,
+                  "precision": 0.12249405621652744,
+                  "f1": 0.17605221857611641,
+                  "iou": 0.09652261998349505
+                },
+                "empirical_1pct_background_recall": 0.0894611416040259,
+                "empirical_1pct_actual_background_rate": 0.009975452508033758
+              }
+            },
+            "spatial_intervals": {
+              "natural": {
+                "full_ap": [
+                  -0.08291044322976758,
+                  -0.03538380381194694
+                ],
+                "intersection_ap": [
+                  -0.1022435718211429,
+                  -0.051283961554039185
+                ],
+                "full_recall": [
+                  0.006981609441659114,
+                  0.0823356373278875
+                ],
+                "background_rate": [
+                  0.02838489430695797,
+                  0.04984369834527584
+                ],
+                "equal_cost_recall": [
+                  -0.10549481244477743,
+                  -0.06287499289729746
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              },
+              "fixed_best_checkpoint": {
+                "full_ap": [
+                  -0.06717388713287023,
+                  -0.007374133881126484
+                ],
+                "intersection_ap": [
+                  -0.08403600004418675,
+                  -0.02144588644355873
+                ],
+                "full_recall": [
+                  0.0862323716330905,
+                  0.18939564144712628
+                ],
+                "background_rate": [
+                  0.035668724350517815,
+                  0.05616164168173483
+                ],
+                "equal_cost_recall": [
+                  -0.1073688020444505,
+                  -0.0200912023995158
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              },
+              "fixed_early_checkpoint": {
+                "full_ap": [
+                  -0.07976433929638604,
+                  -0.03545285877060915
+                ],
+                "intersection_ap": [
+                  -0.10322416655489072,
+                  -0.04547355769900607
+                ],
+                "full_recall": [
+                  -0.09897516417508238,
+                  -0.051933487104599205
+                ],
+                "background_rate": [
+                  0.007333795805003625,
+                  0.01469253751420745
+                ],
+                "equal_cost_recall": [
+                  -0.10671474502736798,
+                  -0.06860326912497343
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              }
+            },
+            "decomposition": {
+              "inventory_pixels": 157778,
+              "inventory_pixels_by_support": {
+                "common": 136022,
+                "best_only": 20715,
+                "early_only": 624
+              },
+              "inventory_pixels_outside_both": 417,
+              "true_positives": {
+                "best_native": {
+                  "common": 58993,
+                  "best_only": 9414,
+                  "early_only": 0
+                },
+                "early_native": {
+                  "common": 60957,
+                  "best_only": 0,
+                  "early_only": 373
+                },
+                "best_weight_early_pair": {
+                  "common": 46735,
+                  "best_only": 0,
+                  "early_only": 208
+                },
+                "early_weight_best_pair": {
+                  "common": 42584,
+                  "best_only": 6774,
+                  "early_only": 0
+                }
+              },
+              "differences_best_minus_early": {
+                "natural": {
+                  "common": {
+                    "tp_difference": -1964,
+                    "recall_difference": -0.012447869791732688,
+                    "interval": [
+                      -0.03492320718562527,
+                      0.0031820140349440025
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 9414,
+                    "recall_difference": 0.05966611314631951,
+                    "interval": [
+                      0.03602644491521816,
+                      0.08800826013022095
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -373,
+                    "recall_difference": -0.0023640811773504543,
+                    "interval": [
+                      -0.004006691895454958,
+                      -0.0010486079976876523
+                    ]
+                  }
+                },
+                "fixed_best_checkpoint": {
+                  "common": {
+                    "tp_difference": 12258,
+                    "recall_difference": 0.07769143987121145,
+                    "interval": [
+                      0.046454061920363714,
+                      0.11028425314529218
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 9414,
+                    "recall_difference": 0.05966611314631951,
+                    "interval": [
+                      0.03602644491521816,
+                      0.08800826013022095
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -208,
+                    "recall_difference": -0.0013183080023830953,
+                    "interval": [
+                      -0.002341452151397023,
+                      -0.0004564403349482967
+                    ]
+                  }
+                },
+                "fixed_early_checkpoint": {
+                  "common": {
+                    "tp_difference": -18373,
+                    "recall_difference": -0.116448427537426,
+                    "interval": [
+                      -0.13858739551379262,
+                      -0.09462691765395322
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 6774,
+                    "recall_difference": 0.04293374234684177,
+                    "interval": [
+                      0.02572941805224906,
+                      0.06132647625912271
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -373,
+                    "recall_difference": -0.0023640811773504543,
+                    "interval": [
+                      -0.004006691895454958,
+                      -0.0010486079976876523
+                    ]
+                  }
+                }
+              },
+              "spatial_blocks": 87
+            }
+          }
+        }
+      }
+    },
+    "137": {
+      "frozen": {
+        "seed": 137,
+        "checkpoint_hash": {
+          "early": "89edd624b52c08144124e00fc3c350f3575c6334a5839aeb9e8ebfa07afb890b",
+          "best": "41b10873973e738e7e158daf351c6806d4a34e171d0eec12bd831e1ca8814066"
+        },
+        "thresholds": {
+          "early": 0.653237521648407,
+          "best": 0.548522412776947
+        },
+        "validation": "Hiroshima D60 fixed <=1% reference-background prediction rate",
+        "registration_sha256": "d5916ef90e1d74f19c0d764ca1567fbd91c24e5ebb87dfe69ac26d39fff03971",
+        "epochs": 12,
+        "selected_early_epoch": 9
+      },
+      "windows": {
+        "30": {
+          "italy": {
+            "patches": 500,
+            "positive_patches": 291,
+            "support_intersection_pixels": 6487904,
+            "spatial_blocks": [
+              "8d3897fd:128:970",
+              "8d3897fd:128:971",
+              "8d3897fd:128:973",
+              "8d3897fd:128:974",
+              "8d3897fd:128:975",
+              "8d3897fd:128:976",
+              "8d3897fd:128:977",
+              "8d3897fd:128:978",
+              "8d3897fd:128:979",
+              "8d3897fd:128:980",
+              "8d3897fd:128:981",
+              "8d3897fd:128:982",
+              "8d3897fd:128:983",
+              "8d3897fd:128:984",
+              "8d3897fd:128:985",
+              "8d3897fd:128:986",
+              "8d3897fd:128:987",
+              "8d3897fd:142:972",
+              "8d3897fd:142:973",
+              "8d3897fd:142:974",
+              "8d3897fd:142:975",
+              "8d3897fd:142:976",
+              "8d3897fd:142:977",
+              "8d3897fd:142:978",
+              "8d3897fd:142:979",
+              "8d3897fd:142:980",
+              "8d3897fd:142:981",
+              "8d3897fd:142:982",
+              "8d3897fd:142:983",
+              "8d3897fd:142:984",
+              "8d3897fd:142:985",
+              "8d3897fd:142:986",
+              "8d3897fd:142:987",
+              "8d3897fd:143:970",
+              "8d3897fd:143:971",
+              "8d3897fd:143:972",
+              "8d3897fd:143:973",
+              "8d3897fd:143:974",
+              "8d3897fd:143:975",
+              "8d3897fd:143:976",
+              "8d3897fd:143:977",
+              "8d3897fd:143:978",
+              "8d3897fd:143:979",
+              "8d3897fd:143:980",
+              "8d3897fd:143:981",
+              "8d3897fd:143:982",
+              "8d3897fd:143:983",
+              "8d3897fd:143:984",
+              "8d3897fd:143:985",
+              "8d3897fd:143:986",
+              "8d3897fd:143:987",
+              "8d3897fd:144:970",
+              "8d3897fd:144:971",
+              "8d3897fd:144:972",
+              "8d3897fd:144:973",
+              "8d3897fd:144:974",
+              "8d3897fd:144:975",
+              "8d3897fd:144:976",
+              "8d3897fd:144:977",
+              "8d3897fd:144:978",
+              "8d3897fd:144:979",
+              "8d3897fd:144:980",
+              "8d3897fd:144:981",
+              "8d3897fd:144:982",
+              "8d3897fd:144:983",
+              "8d3897fd:144:984",
+              "8d3897fd:144:985",
+              "8d3897fd:144:986",
+              "8d3897fd:144:987",
+              "8d3897fd:145:970",
+              "8d3897fd:145:971",
+              "8d3897fd:145:972",
+              "8d3897fd:145:973",
+              "8d3897fd:145:974",
+              "8d3897fd:145:975",
+              "8d3897fd:145:976",
+              "8d3897fd:145:977",
+              "8d3897fd:145:978",
+              "8d3897fd:145:979",
+              "8d3897fd:145:980",
+              "8d3897fd:145:981",
+              "8d3897fd:145:982",
+              "8d3897fd:145:983",
+              "8d3897fd:145:984",
+              "8d3897fd:145:985",
+              "8d3897fd:145:986",
+              "8d3897fd:145:987"
+            ],
+            "spatial_draws_sha256": "db1a34200d196cef76f4baf523e29efe0e66c20b9708bedba1d4477534d67a37",
+            "methods": {
+              "best_native": {
+                "full_ap": 0.10307769030794027,
+                "intersection_ap": 0.10900554994287091,
+                "inventory_coverage": 0.9468873987501426,
+                "pixel_coverage": 0.9196015625,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.34508613368150187,
+                "reference_background_rate": 0.05338600302555742,
+                "fixed_threshold_metrics": {
+                  "tp": 54447,
+                  "fp": 428915,
+                  "fn": 103331,
+                  "precision": 0.11264228466449576,
+                  "f1": 0.16984433976978508,
+                  "iou": 0.0928032207645225
+                },
+                "empirical_1pct_background_recall": 0.11749420071239336,
+                "empirical_1pct_actual_background_rate": 0.009968357857176464
+              },
+              "early_native": {
+                "full_ap": 0.12089101198616753,
+                "intersection_ap": 0.13941574843551247,
+                "inventory_coverage": 0.8417523355600908,
+                "pixel_coverage": 0.7960986328125,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.3131361786814385,
+                "reference_background_rate": 0.03027511562413884,
+                "fixed_threshold_metrics": {
+                  "tp": 49406,
+                  "fp": 243237,
+                  "fn": 108372,
+                  "precision": 0.16882686413138193,
+                  "f1": 0.21937698286713986,
+                  "iou": 0.12320237397603581
+                },
+                "empirical_1pct_background_recall": 0.14534979528197847,
+                "empirical_1pct_actual_background_rate": 0.009993251368956447
+              },
+              "best_weight_early_pair": {
+                "full_ap": 0.12174589252109673,
+                "intersection_ap": 0.1408261870310601,
+                "inventory_coverage": 0.8417523355600908,
+                "pixel_coverage": 0.7960986328125,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.26608272382714954,
+                "reference_background_rate": 0.024922139318530157,
+                "fixed_threshold_metrics": {
+                  "tp": 41982,
+                  "fp": 200230,
+                  "fn": 115796,
+                  "precision": 0.17332749822469573,
+                  "f1": 0.20991524788119703,
+                  "iou": 0.11726553596567675
+                },
+                "empirical_1pct_background_recall": 0.160732167982862,
+                "empirical_1pct_actual_background_rate": 0.009996860928164543
+              },
+              "early_weight_best_pair": {
+                "full_ap": 0.10336843870301558,
+                "intersection_ap": 0.10931540108163557,
+                "inventory_coverage": 0.9468873987501426,
+                "pixel_coverage": 0.9196015625,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.25123274474261303,
+                "reference_background_rate": 0.027792112291644418,
+                "fixed_threshold_metrics": {
+                  "tp": 39639,
+                  "fp": 223288,
+                  "fn": 118139,
+                  "precision": 0.15076047724273278,
+                  "f1": 0.1884408314614754,
+                  "iou": 0.10402135063217395
+                },
+                "empirical_1pct_background_recall": 0.11645476555666823,
+                "empirical_1pct_actual_background_rate": 0.00998752586124705
+              }
+            },
+            "spatial_intervals": {
+              "natural": {
+                "full_ap": [
+                  -0.03309135965554658,
+                  -0.0002284583722788489
+                ],
+                "intersection_ap": [
+                  -0.04754113372937439,
+                  -0.009544581519016684
+                ],
+                "full_recall": [
+                  -0.01658633575876623,
+                  0.0692781905196237
+                ],
+                "background_rate": [
+                  0.015011696776134092,
+                  0.03207609236878509
+                ],
+                "equal_cost_recall": [
+                  -0.050033616658335126,
+                  -0.0042292208805534415
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              },
+              "fixed_best_checkpoint": {
+                "full_ap": [
+                  -0.03998382070826891,
+                  0.003928026928085396
+                ],
+                "intersection_ap": [
+                  -0.052675294004043596,
+                  -0.009498600160707653
+                ],
+                "full_recall": [
+                  0.03484553070463989,
+                  0.12041935836048305
+                ],
+                "background_rate": [
+                  0.022372457693007258,
+                  0.035283861649280504
+                ],
+                "equal_cost_recall": [
+                  -0.06982973356389566,
+                  -0.012652105918827653
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              },
+              "fixed_early_checkpoint": {
+                "full_ap": [
+                  -0.02811417792045715,
+                  -0.005724674092471747
+                ],
+                "intersection_ap": [
+                  -0.0442349099876763,
+                  -0.014691868631478663
+                ],
+                "full_recall": [
+                  -0.08238549454169933,
+                  -0.0365568365542599
+                ],
+                "background_rate": [
+                  -0.004980572274917101,
+                  -0.00017455422459135926
+                ],
+                "equal_cost_recall": [
+                  -0.03972241885464029,
+                  -0.015990265787735006
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              }
+            },
+            "decomposition": {
+              "inventory_pixels": 157778,
+              "inventory_pixels_by_support": {
+                "common": 132139,
+                "best_only": 17259,
+                "early_only": 671
+              },
+              "inventory_pixels_outside_both": 7709,
+              "true_positives": {
+                "best_native": {
+                  "common": 48398,
+                  "best_only": 6049,
+                  "early_only": 0
+                },
+                "early_native": {
+                  "common": 49077,
+                  "best_only": 0,
+                  "early_only": 329
+                },
+                "best_weight_early_pair": {
+                  "common": 41808,
+                  "best_only": 0,
+                  "early_only": 174
+                },
+                "early_weight_best_pair": {
+                  "common": 34553,
+                  "best_only": 5086,
+                  "early_only": 0
+                }
+              },
+              "differences_best_minus_early": {
+                "natural": {
+                  "common": {
+                    "tp_difference": -679,
+                    "recall_difference": -0.004303515065471739,
+                    "interval": [
+                      -0.04211437565262212,
+                      0.02873007786172046
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 6049,
+                    "recall_difference": 0.038338678396227614,
+                    "interval": [
+                      0.022892306521447987,
+                      0.05393283469948485
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -329,
+                    "recall_difference": -0.002085208330692492,
+                    "interval": [
+                      -0.0037580098434547584,
+                      -0.0007937204131076084
+                    ]
+                  }
+                },
+                "fixed_best_checkpoint": {
+                  "common": {
+                    "tp_difference": 6590,
+                    "recall_difference": 0.04176754680627211,
+                    "interval": [
+                      0.01099367040706016,
+                      0.0662000192872004
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 6049,
+                    "recall_difference": 0.038338678396227614,
+                    "interval": [
+                      0.022892306521447987,
+                      0.05393283469948485
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -174,
+                    "recall_difference": -0.001102815348147397,
+                    "interval": [
+                      -0.0022885629731595083,
+                      -5.4692785532628756e-05
+                    ]
+                  }
+                },
+                "fixed_early_checkpoint": {
+                  "common": {
+                    "tp_difference": -14524,
+                    "recall_difference": -0.09205339147409651,
+                    "interval": [
+                      -0.10746481919819849,
+                      -0.0705381375688313
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 5086,
+                    "recall_difference": 0.03223516586596357,
+                    "interval": [
+                      0.021127665391052576,
+                      0.0455173110661112
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -329,
+                    "recall_difference": -0.002085208330692492,
+                    "interval": [
+                      -0.0037580098434547584,
+                      -0.0007937204131076084
+                    ]
+                  }
+                }
+              },
+              "spatial_blocks": 87
+            }
+          }
+        },
+        "60": {
+          "italy": {
+            "patches": 500,
+            "positive_patches": 291,
+            "support_intersection_pixels": 6708360,
+            "spatial_blocks": [
+              "8d3897fd:128:970",
+              "8d3897fd:128:971",
+              "8d3897fd:128:973",
+              "8d3897fd:128:974",
+              "8d3897fd:128:975",
+              "8d3897fd:128:976",
+              "8d3897fd:128:977",
+              "8d3897fd:128:978",
+              "8d3897fd:128:979",
+              "8d3897fd:128:980",
+              "8d3897fd:128:981",
+              "8d3897fd:128:982",
+              "8d3897fd:128:983",
+              "8d3897fd:128:984",
+              "8d3897fd:128:985",
+              "8d3897fd:128:986",
+              "8d3897fd:128:987",
+              "8d3897fd:142:972",
+              "8d3897fd:142:973",
+              "8d3897fd:142:974",
+              "8d3897fd:142:975",
+              "8d3897fd:142:976",
+              "8d3897fd:142:977",
+              "8d3897fd:142:978",
+              "8d3897fd:142:979",
+              "8d3897fd:142:980",
+              "8d3897fd:142:981",
+              "8d3897fd:142:982",
+              "8d3897fd:142:983",
+              "8d3897fd:142:984",
+              "8d3897fd:142:985",
+              "8d3897fd:142:986",
+              "8d3897fd:142:987",
+              "8d3897fd:143:970",
+              "8d3897fd:143:971",
+              "8d3897fd:143:972",
+              "8d3897fd:143:973",
+              "8d3897fd:143:974",
+              "8d3897fd:143:975",
+              "8d3897fd:143:976",
+              "8d3897fd:143:977",
+              "8d3897fd:143:978",
+              "8d3897fd:143:979",
+              "8d3897fd:143:980",
+              "8d3897fd:143:981",
+              "8d3897fd:143:982",
+              "8d3897fd:143:983",
+              "8d3897fd:143:984",
+              "8d3897fd:143:985",
+              "8d3897fd:143:986",
+              "8d3897fd:143:987",
+              "8d3897fd:144:970",
+              "8d3897fd:144:971",
+              "8d3897fd:144:972",
+              "8d3897fd:144:973",
+              "8d3897fd:144:974",
+              "8d3897fd:144:975",
+              "8d3897fd:144:976",
+              "8d3897fd:144:977",
+              "8d3897fd:144:978",
+              "8d3897fd:144:979",
+              "8d3897fd:144:980",
+              "8d3897fd:144:981",
+              "8d3897fd:144:982",
+              "8d3897fd:144:983",
+              "8d3897fd:144:984",
+              "8d3897fd:144:985",
+              "8d3897fd:144:986",
+              "8d3897fd:144:987",
+              "8d3897fd:145:970",
+              "8d3897fd:145:971",
+              "8d3897fd:145:972",
+              "8d3897fd:145:973",
+              "8d3897fd:145:974",
+              "8d3897fd:145:975",
+              "8d3897fd:145:976",
+              "8d3897fd:145:977",
+              "8d3897fd:145:978",
+              "8d3897fd:145:979",
+              "8d3897fd:145:980",
+              "8d3897fd:145:981",
+              "8d3897fd:145:982",
+              "8d3897fd:145:983",
+              "8d3897fd:145:984",
+              "8d3897fd:145:985",
+              "8d3897fd:145:986",
+              "8d3897fd:145:987"
+            ],
+            "spatial_draws_sha256": "9b485bc2911dde9a327623a621c0f78a7d00805358e2556f493f5ef563dbf7cb",
+            "methods": {
+              "best_native": {
+                "full_ap": 0.08584276290580464,
+                "intersection_ap": 0.087133588111579,
+                "inventory_coverage": 0.9934021219688423,
+                "pixel_coverage": 0.98976806640625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.34663894839584736,
+                "reference_background_rate": 0.07033910688552046,
+                "fixed_threshold_metrics": {
+                  "tp": 54692,
+                  "fp": 565120,
+                  "fn": 103086,
+                  "precision": 0.08823965976780056,
+                  "f1": 0.14067053331447163,
+                  "iou": 0.07565659332298609
+                },
+                "empirical_1pct_background_recall": 0.09421465603569572,
+                "empirical_1pct_actual_background_rate": 0.009969353597647663
+              },
+              "early_native": {
+                "full_ap": 0.12118703218577315,
+                "intersection_ap": 0.1363006270336962,
+                "inventory_coverage": 0.8660649773732713,
+                "pixel_coverage": 0.82184765625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.32085588611847027,
+                "reference_background_rate": 0.03146166486313174,
+                "fixed_threshold_metrics": {
+                  "tp": 50624,
+                  "fp": 252770,
+                  "fn": 107154,
+                  "precision": 0.16685893590512665,
+                  "f1": 0.2195449853850624,
+                  "iou": 0.12330835858413633
+                },
+                "empirical_1pct_background_recall": 0.1418068425255739,
+                "empirical_1pct_actual_background_rate": 0.009993375836515347
+              },
+              "best_weight_early_pair": {
+                "full_ap": 0.12372437834985854,
+                "intersection_ap": 0.13962914796165318,
+                "inventory_coverage": 0.8660649773732713,
+                "pixel_coverage": 0.82184765625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.27162215264485545,
+                "reference_background_rate": 0.025482990138933178,
+                "fixed_threshold_metrics": {
+                  "tp": 42856,
+                  "fp": 204736,
+                  "fn": 114922,
+                  "precision": 0.17309121457882323,
+                  "f1": 0.21144139921553148,
+                  "iou": 0.11821888258108652
+                },
+                "empirical_1pct_background_recall": 0.16026949257817946,
+                "empirical_1pct_actual_background_rate": 0.009991010952896248
+              },
+              "early_weight_best_pair": {
+                "full_ap": 0.07755149055456899,
+                "intersection_ap": 0.07973192018922287,
+                "inventory_coverage": 0.9934021219688423,
+                "pixel_coverage": 0.98976806640625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.21765391879729748,
+                "reference_background_rate": 0.03376941787269508,
+                "fixed_threshold_metrics": {
+                  "tp": 34341,
+                  "fp": 271311,
+                  "fn": 123437,
+                  "precision": 0.11235326449687881,
+                  "f1": 0.14820361219601666,
+                  "iou": 0.08003234760154654
+                },
+                "empirical_1pct_background_recall": 0.07795129866014273,
+                "empirical_1pct_actual_background_rate": 0.009999848149578142
+              }
+            },
+            "spatial_intervals": {
+              "natural": {
+                "full_ap": [
+                  -0.053488864685844996,
+                  -0.017030294457086835
+                ],
+                "intersection_ap": [
+                  -0.07076438785837917,
+                  -0.02645014557469536
+                ],
+                "full_recall": [
+                  -0.010658695108354425,
+                  0.052208126842614874
+                ],
+                "background_rate": [
+                  0.02751311925377994,
+                  0.04990580822698198
+                ],
+                "equal_cost_recall": [
+                  -0.06429727262570964,
+                  -0.03014178200569137
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              },
+              "fixed_best_checkpoint": {
+                "full_ap": [
+                  -0.0699332210169928,
+                  -0.007920094108768098
+                ],
+                "intersection_ap": [
+                  -0.08602958835721325,
+                  -0.01982695184061544
+                ],
+                "full_recall": [
+                  0.025032242623706236,
+                  0.12062354933994421
+                ],
+                "background_rate": [
+                  0.03579161730348109,
+                  0.053584850172098034
+                ],
+                "equal_cost_recall": [
+                  -0.0976386276322208,
+                  -0.029239448823267237
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              },
+              "fixed_early_checkpoint": {
+                "full_ap": [
+                  -0.06360490277717347,
+                  -0.022517417361882123
+                ],
+                "intersection_ap": [
+                  -0.08023928179574326,
+                  -0.03041198827676216
+                ],
+                "full_recall": [
+                  -0.12705163569338987,
+                  -0.0729506633821665
+                ],
+                "background_rate": [
+                  -0.00045424752565082936,
+                  0.005063796694292668
+                ],
+                "equal_cost_recall": [
+                  -0.07762991469418364,
+                  -0.04860859474834283
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              }
+            },
+            "decomposition": {
+              "inventory_pixels": 157778,
+              "inventory_pixels_by_support": {
+                "common": 136022,
+                "best_only": 20715,
+                "early_only": 624
+              },
+              "inventory_pixels_outside_both": 417,
+              "true_positives": {
+                "best_native": {
+                  "common": 47809,
+                  "best_only": 6883,
+                  "early_only": 0
+                },
+                "early_native": {
+                  "common": 50312,
+                  "best_only": 0,
+                  "early_only": 312
+                },
+                "best_weight_early_pair": {
+                  "common": 42667,
+                  "best_only": 0,
+                  "early_only": 189
+                },
+                "early_weight_best_pair": {
+                  "common": 29380,
+                  "best_only": 4961,
+                  "early_only": 0
+                }
+              },
+              "differences_best_minus_early": {
+                "natural": {
+                  "common": {
+                    "tp_difference": -2503,
+                    "recall_difference": -0.015864062163292728,
+                    "interval": [
+                      -0.04641010672809473,
+                      0.007849246579381736
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 6883,
+                    "recall_difference": 0.04362458644424445,
+                    "interval": [
+                      0.026030178283752623,
+                      0.06455277863296659
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -312,
+                    "recall_difference": -0.001977462003574643,
+                    "interval": [
+                      -0.0035181772449930228,
+                      -0.0007463395614307955
+                    ]
+                  }
+                },
+                "fixed_best_checkpoint": {
+                  "common": {
+                    "tp_difference": 5142,
+                    "recall_difference": 0.03259009494352825,
+                    "interval": [
+                      -0.0001548912808926381,
+                      0.06524629949100541
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 6883,
+                    "recall_difference": 0.04362458644424445,
+                    "interval": [
+                      0.026030178283752623,
+                      0.06455277863296659
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -189,
+                    "recall_difference": -0.0011978856367807933,
+                    "interval": [
+                      -0.002331764231016726,
+                      -0.0002978230568466153
+                    ]
+                  }
+                },
+                "fixed_early_checkpoint": {
+                  "common": {
+                    "tp_difference": -20932,
+                    "recall_difference": -0.13266741877828342,
+                    "interval": [
+                      -0.15361663837771372,
+                      -0.10593065131620792
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 4961,
+                    "recall_difference": 0.031442913460685264,
+                    "interval": [
+                      0.019173333290772865,
+                      0.04513756772304516
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -312,
+                    "recall_difference": -0.001977462003574643,
+                    "interval": [
+                      -0.0035181772449930228,
+                      -0.0007463395614307955
+                    ]
+                  }
+                }
+              },
+              "spatial_blocks": 87
+            }
+          }
+        }
+      }
+    },
+    "2026": {
+      "frozen": {
+        "seed": 2026,
+        "checkpoint_hash": {
+          "early": "a62878598c06206188c7ac066543042b1d4ff928cacb73ad0ab6dbe4933a3b39",
+          "best": "0040847399bb8fe3f26d3d7e7d1b52435b9dd83d188f2a3a076fcd851e0d506c"
+        },
+        "thresholds": {
+          "early": 0.7657686471939087,
+          "best": 0.34521567821502686
+        },
+        "validation": "Hiroshima D60 fixed <=1% reference-background prediction rate",
+        "registration_sha256": "d5916ef90e1d74f19c0d764ca1567fbd91c24e5ebb87dfe69ac26d39fff03971",
+        "epochs": 12,
+        "selected_early_epoch": 11
+      },
+      "windows": {
+        "30": {
+          "italy": {
+            "patches": 500,
+            "positive_patches": 291,
+            "support_intersection_pixels": 6487904,
+            "spatial_blocks": [
+              "8d3897fd:128:970",
+              "8d3897fd:128:971",
+              "8d3897fd:128:973",
+              "8d3897fd:128:974",
+              "8d3897fd:128:975",
+              "8d3897fd:128:976",
+              "8d3897fd:128:977",
+              "8d3897fd:128:978",
+              "8d3897fd:128:979",
+              "8d3897fd:128:980",
+              "8d3897fd:128:981",
+              "8d3897fd:128:982",
+              "8d3897fd:128:983",
+              "8d3897fd:128:984",
+              "8d3897fd:128:985",
+              "8d3897fd:128:986",
+              "8d3897fd:128:987",
+              "8d3897fd:142:972",
+              "8d3897fd:142:973",
+              "8d3897fd:142:974",
+              "8d3897fd:142:975",
+              "8d3897fd:142:976",
+              "8d3897fd:142:977",
+              "8d3897fd:142:978",
+              "8d3897fd:142:979",
+              "8d3897fd:142:980",
+              "8d3897fd:142:981",
+              "8d3897fd:142:982",
+              "8d3897fd:142:983",
+              "8d3897fd:142:984",
+              "8d3897fd:142:985",
+              "8d3897fd:142:986",
+              "8d3897fd:142:987",
+              "8d3897fd:143:970",
+              "8d3897fd:143:971",
+              "8d3897fd:143:972",
+              "8d3897fd:143:973",
+              "8d3897fd:143:974",
+              "8d3897fd:143:975",
+              "8d3897fd:143:976",
+              "8d3897fd:143:977",
+              "8d3897fd:143:978",
+              "8d3897fd:143:979",
+              "8d3897fd:143:980",
+              "8d3897fd:143:981",
+              "8d3897fd:143:982",
+              "8d3897fd:143:983",
+              "8d3897fd:143:984",
+              "8d3897fd:143:985",
+              "8d3897fd:143:986",
+              "8d3897fd:143:987",
+              "8d3897fd:144:970",
+              "8d3897fd:144:971",
+              "8d3897fd:144:972",
+              "8d3897fd:144:973",
+              "8d3897fd:144:974",
+              "8d3897fd:144:975",
+              "8d3897fd:144:976",
+              "8d3897fd:144:977",
+              "8d3897fd:144:978",
+              "8d3897fd:144:979",
+              "8d3897fd:144:980",
+              "8d3897fd:144:981",
+              "8d3897fd:144:982",
+              "8d3897fd:144:983",
+              "8d3897fd:144:984",
+              "8d3897fd:144:985",
+              "8d3897fd:144:986",
+              "8d3897fd:144:987",
+              "8d3897fd:145:970",
+              "8d3897fd:145:971",
+              "8d3897fd:145:972",
+              "8d3897fd:145:973",
+              "8d3897fd:145:974",
+              "8d3897fd:145:975",
+              "8d3897fd:145:976",
+              "8d3897fd:145:977",
+              "8d3897fd:145:978",
+              "8d3897fd:145:979",
+              "8d3897fd:145:980",
+              "8d3897fd:145:981",
+              "8d3897fd:145:982",
+              "8d3897fd:145:983",
+              "8d3897fd:145:984",
+              "8d3897fd:145:985",
+              "8d3897fd:145:986",
+              "8d3897fd:145:987"
+            ],
+            "spatial_draws_sha256": "db1a34200d196cef76f4baf523e29efe0e66c20b9708bedba1d4477534d67a37",
+            "methods": {
+              "best_native": {
+                "full_ap": 0.11880481806954508,
+                "intersection_ap": 0.12430250050539647,
+                "inventory_coverage": 0.9468873987501426,
+                "pixel_coverage": 0.9196015625,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.25165105401259996,
+                "reference_background_rate": 0.024802525994427338,
+                "fixed_threshold_metrics": {
+                  "tp": 39705,
+                  "fp": 199269,
+                  "fn": 118073,
+                  "precision": 0.16614778176705416,
+                  "f1": 0.20015021978465136,
+                  "iou": 0.11120384711256501
+                },
+                "empirical_1pct_background_recall": 0.16080188619452648,
+                "empirical_1pct_actual_background_rate": 0.009999972617137042
+              },
+              "early_native": {
+                "full_ap": 0.12900911702559067,
+                "intersection_ap": 0.14870521734644848,
+                "inventory_coverage": 0.8417523355600908,
+                "pixel_coverage": 0.7960986328125,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.33331009392944516,
+                "reference_background_rate": 0.035651367363261806,
+                "fixed_threshold_metrics": {
+                  "tp": 52589,
+                  "fp": 286431,
+                  "fn": 105189,
+                  "precision": 0.15512064185003835,
+                  "f1": 0.21171180238245726,
+                  "iou": 0.11838796602500175
+                },
+                "empirical_1pct_background_recall": 0.15377302285489738,
+                "empirical_1pct_actual_background_rate": 0.009989517342189448
+              },
+              "best_weight_early_pair": {
+                "full_ap": 0.1172418621210355,
+                "intersection_ap": 0.13522884007118893,
+                "inventory_coverage": 0.8417523355600908,
+                "pixel_coverage": 0.7960986328125,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.28889959309916463,
+                "reference_background_rate": 0.03204131028492865,
+                "fixed_threshold_metrics": {
+                  "tp": 45582,
+                  "fp": 257427,
+                  "fn": 112196,
+                  "precision": 0.15043117531162442,
+                  "f1": 0.19784412320660089,
+                  "iou": 0.1097819149576715
+                },
+                "empirical_1pct_background_recall": 0.15628287847481906,
+                "empirical_1pct_actual_background_rate": 0.009998852409106944
+              },
+              "early_weight_best_pair": {
+                "full_ap": 0.12126814599081884,
+                "intersection_ap": 0.12468356720438982,
+                "inventory_coverage": 0.9468873987501426,
+                "pixel_coverage": 0.9196015625,
+                "paired_patches": 483,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 132139,
+                "inventory_recall": 0.2903700135633612,
+                "reference_background_rate": 0.03030486337071592,
+                "fixed_threshold_metrics": {
+                  "tp": 45814,
+                  "fp": 243476,
+                  "fn": 111964,
+                  "precision": 0.1583670365377303,
+                  "f1": 0.20495316148773787,
+                  "iou": 0.11417705493278572
+                },
+                "empirical_1pct_background_recall": 0.1355638935719809,
+                "empirical_1pct_actual_background_rate": 0.009992255628485247
+              }
+            },
+            "spatial_intervals": {
+              "natural": {
+                "full_ap": [
+                  -0.035285082089124786,
+                  0.020544187529598443
+                ],
+                "intersection_ap": [
+                  -0.054127822692356144,
+                  0.010335941371730214
+                ],
+                "full_recall": [
+                  -0.125365895664399,
+                  -0.028834328807958293
+                ],
+                "background_rate": [
+                  -0.014384108424767332,
+                  -0.007134372943083861
+                ],
+                "equal_cost_recall": [
+                  -0.03474120080885801,
+                  0.04820022285320041
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              },
+              "fixed_best_checkpoint": {
+                "full_ap": [
+                  -0.019160352283826933,
+                  0.023526435985394663
+                ],
+                "intersection_ap": [
+                  -0.035528501037941494,
+                  0.011151415552026237
+                ],
+                "full_recall": [
+                  -0.06770920081436729,
+                  -0.005708808819030286
+                ],
+                "background_rate": [
+                  -0.012322394230523554,
+                  -0.002491677796367361
+                ],
+                "equal_cost_recall": [
+                  -0.022380990456521532,
+                  0.029212018366334688
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              },
+              "fixed_early_checkpoint": {
+                "full_ap": [
+                  -0.016356260278771476,
+                  0.0019478570389975742
+                ],
+                "intersection_ap": [
+                  -0.03945648177102924,
+                  -0.008937344160573967
+                ],
+                "full_recall": [
+                  -0.05423717139848169,
+                  -0.025244791034039333
+                ],
+                "background_rate": [
+                  -0.007157253698656999,
+                  -0.0033178604513290945
+                ],
+                "equal_cost_recall": [
+                  -0.03225660888087747,
+                  -0.001455220298513442
+                ],
+                "inventory_coverage": [
+                  0.07569415712332765,
+                  0.13745860927664488
+                ]
+              }
+            },
+            "decomposition": {
+              "inventory_pixels": 157778,
+              "inventory_pixels_by_support": {
+                "common": 132139,
+                "best_only": 17259,
+                "early_only": 671
+              },
+              "inventory_pixels_outside_both": 7709,
+              "true_positives": {
+                "best_native": {
+                  "common": 34977,
+                  "best_only": 4728,
+                  "early_only": 0
+                },
+                "early_native": {
+                  "common": 52199,
+                  "best_only": 0,
+                  "early_only": 390
+                },
+                "best_weight_early_pair": {
+                  "common": 45293,
+                  "best_only": 0,
+                  "early_only": 289
+                },
+                "early_weight_best_pair": {
+                  "common": 39616,
+                  "best_only": 6198,
+                  "early_only": 0
+                }
+              },
+              "differences_best_minus_early": {
+                "natural": {
+                  "common": {
+                    "tp_difference": -17222,
+                    "recall_difference": -0.10915336738962339,
+                    "interval": [
+                      -0.14915474240482324,
+                      -0.06342316548038651
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 4728,
+                    "recall_difference": 0.02996615497724651,
+                    "interval": [
+                      0.017856893295791074,
+                      0.040823343700128495
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -390,
+                    "recall_difference": -0.0024718275044683037,
+                    "interval": [
+                      -0.004514337725583364,
+                      -0.0010290683455223945
+                    ]
+                  }
+                },
+                "fixed_best_checkpoint": {
+                  "common": {
+                    "tp_difference": -10316,
+                    "recall_difference": -0.06538300650280775,
+                    "interval": [
+                      -0.08945248822196276,
+                      -0.04057034632091751
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 4728,
+                    "recall_difference": 0.02996615497724651,
+                    "interval": [
+                      0.017856893295791074,
+                      0.040823343700128495
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -289,
+                    "recall_difference": -0.0018316875610034351,
+                    "interval": [
+                      -0.00355501819092414,
+                      -0.0005933488837086194
+                    ]
+                  }
+                },
+                "fixed_early_checkpoint": {
+                  "common": {
+                    "tp_difference": -12583,
+                    "recall_difference": -0.07975129612493503,
+                    "interval": [
+                      -0.09510323300971657,
+                      -0.060410788754490165
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 6198,
+                    "recall_difference": 0.03928304326331935,
+                    "interval": [
+                      0.026922087686943003,
+                      0.051916197133975675
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -390,
+                    "recall_difference": -0.0024718275044683037,
+                    "interval": [
+                      -0.004514337725583364,
+                      -0.0010290683455223945
+                    ]
+                  }
+                }
+              },
+              "spatial_blocks": 87
+            }
+          }
+        },
+        "60": {
+          "italy": {
+            "patches": 500,
+            "positive_patches": 291,
+            "support_intersection_pixels": 6708360,
+            "spatial_blocks": [
+              "8d3897fd:128:970",
+              "8d3897fd:128:971",
+              "8d3897fd:128:973",
+              "8d3897fd:128:974",
+              "8d3897fd:128:975",
+              "8d3897fd:128:976",
+              "8d3897fd:128:977",
+              "8d3897fd:128:978",
+              "8d3897fd:128:979",
+              "8d3897fd:128:980",
+              "8d3897fd:128:981",
+              "8d3897fd:128:982",
+              "8d3897fd:128:983",
+              "8d3897fd:128:984",
+              "8d3897fd:128:985",
+              "8d3897fd:128:986",
+              "8d3897fd:128:987",
+              "8d3897fd:142:972",
+              "8d3897fd:142:973",
+              "8d3897fd:142:974",
+              "8d3897fd:142:975",
+              "8d3897fd:142:976",
+              "8d3897fd:142:977",
+              "8d3897fd:142:978",
+              "8d3897fd:142:979",
+              "8d3897fd:142:980",
+              "8d3897fd:142:981",
+              "8d3897fd:142:982",
+              "8d3897fd:142:983",
+              "8d3897fd:142:984",
+              "8d3897fd:142:985",
+              "8d3897fd:142:986",
+              "8d3897fd:142:987",
+              "8d3897fd:143:970",
+              "8d3897fd:143:971",
+              "8d3897fd:143:972",
+              "8d3897fd:143:973",
+              "8d3897fd:143:974",
+              "8d3897fd:143:975",
+              "8d3897fd:143:976",
+              "8d3897fd:143:977",
+              "8d3897fd:143:978",
+              "8d3897fd:143:979",
+              "8d3897fd:143:980",
+              "8d3897fd:143:981",
+              "8d3897fd:143:982",
+              "8d3897fd:143:983",
+              "8d3897fd:143:984",
+              "8d3897fd:143:985",
+              "8d3897fd:143:986",
+              "8d3897fd:143:987",
+              "8d3897fd:144:970",
+              "8d3897fd:144:971",
+              "8d3897fd:144:972",
+              "8d3897fd:144:973",
+              "8d3897fd:144:974",
+              "8d3897fd:144:975",
+              "8d3897fd:144:976",
+              "8d3897fd:144:977",
+              "8d3897fd:144:978",
+              "8d3897fd:144:979",
+              "8d3897fd:144:980",
+              "8d3897fd:144:981",
+              "8d3897fd:144:982",
+              "8d3897fd:144:983",
+              "8d3897fd:144:984",
+              "8d3897fd:144:985",
+              "8d3897fd:144:986",
+              "8d3897fd:144:987",
+              "8d3897fd:145:970",
+              "8d3897fd:145:971",
+              "8d3897fd:145:972",
+              "8d3897fd:145:973",
+              "8d3897fd:145:974",
+              "8d3897fd:145:975",
+              "8d3897fd:145:976",
+              "8d3897fd:145:977",
+              "8d3897fd:145:978",
+              "8d3897fd:145:979",
+              "8d3897fd:145:980",
+              "8d3897fd:145:981",
+              "8d3897fd:145:982",
+              "8d3897fd:145:983",
+              "8d3897fd:145:984",
+              "8d3897fd:145:985",
+              "8d3897fd:145:986",
+              "8d3897fd:145:987"
+            ],
+            "spatial_draws_sha256": "9b485bc2911dde9a327623a621c0f78a7d00805358e2556f493f5ef563dbf7cb",
+            "methods": {
+              "best_native": {
+                "full_ap": 0.09105155914126915,
+                "intersection_ap": 0.09158124162836036,
+                "inventory_coverage": 0.9934021219688423,
+                "pixel_coverage": 0.98976806640625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.24943908529706296,
+                "reference_background_rate": 0.036928031114898244,
+                "fixed_threshold_metrics": {
+                  "tp": 39356,
+                  "fp": 296688,
+                  "fn": 118422,
+                  "precision": 0.11711561581221507,
+                  "f1": 0.15939346566171617,
+                  "iou": 0.08659833738937567
+                },
+                "empirical_1pct_background_recall": 0.1127280102422391,
+                "empirical_1pct_actual_background_rate": 0.009996985395723443
+              },
+              "early_native": {
+                "full_ap": 0.1277547462475744,
+                "intersection_ap": 0.143640654444844,
+                "inventory_coverage": 0.8660649773732713,
+                "pixel_coverage": 0.82184765625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.3421643068108355,
+                "reference_background_rate": 0.037390801498888133,
+                "fixed_threshold_metrics": {
+                  "tp": 53986,
+                  "fp": 300406,
+                  "fn": 103792,
+                  "precision": 0.15233413846813698,
+                  "f1": 0.2108128160571685,
+                  "iou": 0.11782602622527194
+                },
+                "empirical_1pct_background_recall": 0.14907021257716538,
+                "empirical_1pct_actual_background_rate": 0.00997122061103116
+              },
+              "best_weight_early_pair": {
+                "full_ap": 0.11969389599672527,
+                "intersection_ap": 0.13464566037082273,
+                "inventory_coverage": 0.8660649773732713,
+                "pixel_coverage": 0.82184765625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.2983178896931131,
+                "reference_background_rate": 0.032931875668857545,
+                "fixed_threshold_metrics": {
+                  "tp": 47068,
+                  "fp": 264582,
+                  "fn": 110710,
+                  "precision": 0.15102839724049413,
+                  "f1": 0.20053341513501538,
+                  "iou": 0.11144047731792783
+                },
+                "empirical_1pct_background_recall": 0.15716386314948852,
+                "empirical_1pct_actual_background_rate": 0.009997607733517943
+              },
+              "early_weight_best_pair": {
+                "full_ap": 0.08360957655265419,
+                "intersection_ap": 0.08376306801639338,
+                "inventory_coverage": 0.9934021219688423,
+                "pixel_coverage": 0.98976806640625,
+                "paired_patches": 500,
+                "inventory_positive_pixels": 157778,
+                "inventory_intersection_pixels": 136022,
+                "inventory_recall": 0.24171937786003117,
+                "reference_background_rate": 0.03705137846576806,
+                "fixed_threshold_metrics": {
+                  "tp": 38138,
+                  "fp": 297679,
+                  "fn": 119640,
+                  "precision": 0.11356780627544169,
+                  "f1": 0.1545315491445416,
+                  "iou": 0.08373567647439824
+                },
+                "empirical_1pct_background_recall": 0.07948509931676152,
+                "empirical_1pct_actual_background_rate": 0.00998814819904155
+              }
+            },
+            "spatial_intervals": {
+              "natural": {
+                "full_ap": [
+                  -0.056194115185014874,
+                  -0.015834675356968083
+                ],
+                "intersection_ap": [
+                  -0.07817100776352744,
+                  -0.026413069174560613
+                ],
+                "full_recall": [
+                  -0.1339182298831644,
+                  -0.04707610835854778
+                ],
+                "background_rate": [
+                  -0.005938477380805176,
+                  0.005569804159276698
+                ],
+                "equal_cost_recall": [
+                  -0.06383058400012576,
+                  -0.007432802498849652
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              },
+              "fixed_best_checkpoint": {
+                "full_ap": [
+                  -0.05740795978831104,
+                  -0.0037597843473798
+                ],
+                "intersection_ap": [
+                  -0.07482479704347744,
+                  -0.014028763448146811
+                ],
+                "full_recall": [
+                  -0.080576961020103,
+                  -0.010548604374115693
+                ],
+                "background_rate": [
+                  -0.002285893890527221,
+                  0.01100670852121042
+                ],
+                "equal_cost_recall": [
+                  -0.07135559931328278,
+                  -0.014358297664578478
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              },
+              "fixed_early_checkpoint": {
+                "full_ap": [
+                  -0.05952073444262602,
+                  -0.025264676212442685
+                ],
+                "intersection_ap": [
+                  -0.08374782641762368,
+                  -0.03264756674637804
+                ],
+                "full_recall": [
+                  -0.1193993150551644,
+                  -0.07688464594354232
+                ],
+                "background_rate": [
+                  -0.0032071654706925194,
+                  0.0026065450035733803
+                ],
+                "equal_cost_recall": [
+                  -0.08625375583001475,
+                  -0.051250078948193487
+                ],
+                "inventory_coverage": [
+                  0.0884930706366268,
+                  0.1729106178238977
+                ]
+              }
+            },
+            "decomposition": {
+              "inventory_pixels": 157778,
+              "inventory_pixels_by_support": {
+                "common": 136022,
+                "best_only": 20715,
+                "early_only": 624
+              },
+              "inventory_pixels_outside_both": 417,
+              "true_positives": {
+                "best_native": {
+                  "common": 34127,
+                  "best_only": 5229,
+                  "early_only": 0
+                },
+                "early_native": {
+                  "common": 53616,
+                  "best_only": 0,
+                  "early_only": 370
+                },
+                "best_weight_early_pair": {
+                  "common": 46766,
+                  "best_only": 0,
+                  "early_only": 302
+                },
+                "early_weight_best_pair": {
+                  "common": 32206,
+                  "best_only": 5932,
+                  "early_only": 0
+                }
+              },
+              "differences_best_minus_early": {
+                "natural": {
+                  "common": {
+                    "tp_difference": -19489,
+                    "recall_difference": -0.12352165701175069,
+                    "interval": [
+                      -0.16583819476259137,
+                      -0.07979421940747458
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 5229,
+                    "recall_difference": 0.033141502617601945,
+                    "interval": [
+                      0.019343448334213652,
+                      0.04654263976923284
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -370,
+                    "recall_difference": -0.002345067119623775,
+                    "interval": [
+                      -0.004221547781847536,
+                      -0.000974317757905988
+                    ]
+                  }
+                },
+                "fixed_best_checkpoint": {
+                  "common": {
+                    "tp_difference": -12639,
+                    "recall_difference": -0.08010622520249971,
+                    "interval": [
+                      -0.10925477583062586,
+                      -0.04464426892241251
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 5229,
+                    "recall_difference": 0.033141502617601945,
+                    "interval": [
+                      0.019343448334213652,
+                      0.04654263976923284
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -302,
+                    "recall_difference": -0.0019140818111523788,
+                    "interval": [
+                      -0.0035085028793729114,
+                      -0.0007306498854296736
+                    ]
+                  }
+                },
+                "fixed_early_checkpoint": {
+                  "common": {
+                    "tp_difference": -21410,
+                    "recall_difference": -0.13569699197606763,
+                    "interval": [
+                      -0.16023768059695206,
+                      -0.11149835363987047
+                    ]
+                  },
+                  "best_only": {
+                    "tp_difference": 5932,
+                    "recall_difference": 0.03759713014488712,
+                    "interval": [
+                      0.024095192236651675,
+                      0.05151326469371395
+                    ]
+                  },
+                  "early_only": {
+                    "tp_difference": -370,
+                    "recall_difference": -0.002345067119623775,
+                    "interval": [
+                      -0.004221547781847536,
+                      -0.000974317757905988
+                    ]
+                  }
+                }
+              },
+              "spatial_blocks": 87
+            }
+          }
+        }
+      }
+    }
+  },
+  "notes": "All deployed thresholds are frozen Hiroshima thresholds. Columns named empirical 1% are rank diagnostics."
+}

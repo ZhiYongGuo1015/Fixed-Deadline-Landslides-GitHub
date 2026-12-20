@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.blg
+*.bbl
+*.out
+*.synctex.gz
+local-data/
+local-runs/

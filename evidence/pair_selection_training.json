@@ -1,0 +1,326 @@
+[
+  {
+    "seed": 42,
+    "selected_early_epoch": 10,
+    "early_threshold": 0.7911764979362488,
+    "best_threshold": 0.3407045304775238,
+    "natural_training_support": {
+      "best": {
+        "patches": 1000,
+        "events": [
+          "chimanimani",
+          "dominicamaria"
+        ],
+        "fingerprints": {
+          "patch": "405f3c6a6b9b10b4a409a321cb999b5451cd22bb89f1a0ca56cc0a5b5ea4f7e6",
+          "region": "1cda980b46fcfbcc6ed7300877a7549d97b02e9a5af8ab9407c8851aaf8e67a8",
+          "labels": "c83d8c07ecfaec7107bdb79fb77aa5586a8ca99decd987c84d6ec9539a556016",
+          "block": "2a33386eaeeea4882d4e8f1c5d5d2a063eeaac49be7a3993d60467049c428854"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 846,
+            "paired_pixels": 13705839,
+            "paired_inventory_pixels": 119989
+          },
+          "60": {
+            "paired_patches": 992,
+            "paired_pixels": 16139833,
+            "paired_inventory_pixels": 129011
+          }
+        }
+      },
+      "early": {
+        "patches": 1000,
+        "events": [
+          "chimanimani",
+          "dominicamaria"
+        ],
+        "fingerprints": {
+          "patch": "405f3c6a6b9b10b4a409a321cb999b5451cd22bb89f1a0ca56cc0a5b5ea4f7e6",
+          "region": "1cda980b46fcfbcc6ed7300877a7549d97b02e9a5af8ab9407c8851aaf8e67a8",
+          "labels": "c83d8c07ecfaec7107bdb79fb77aa5586a8ca99decd987c84d6ec9539a556016",
+          "block": "2a33386eaeeea4882d4e8f1c5d5d2a063eeaac49be7a3993d60467049c428854"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 846,
+            "paired_pixels": 12913401,
+            "paired_inventory_pixels": 98988
+          },
+          "60": {
+            "paired_patches": 992,
+            "paired_pixels": 15185327,
+            "paired_inventory_pixels": 107507
+          }
+        }
+      }
+    },
+    "calibration": {
+      "best": {
+        "patches": 304,
+        "events": [
+          "hiroshima"
+        ],
+        "fingerprints": {
+          "patch": "24d5d290b1f64c6ba05c9b3b87f62a003f073d07ca11999d133d8b5e121e1f6f",
+          "region": "e418784184da197ab51ce70d4757f6e520541a5e8553e136dd92b782e01956d9",
+          "labels": "6638027c47a33e85b4b6a992178782b34aa8f424438135002e56dbb6d9d73d56",
+          "block": "3c3fe05d40ae3fb68c6daa15c0b197a9f87dd4951ce27fcf542334d9e73ba7f5"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 304,
+            "paired_pixels": 4914955,
+            "paired_inventory_pixels": 43632
+          },
+          "60": {
+            "paired_patches": 304,
+            "paired_pixels": 4916407,
+            "paired_inventory_pixels": 43638
+          }
+        }
+      },
+      "early": {
+        "patches": 304,
+        "events": [
+          "hiroshima"
+        ],
+        "fingerprints": {
+          "patch": "24d5d290b1f64c6ba05c9b3b87f62a003f073d07ca11999d133d8b5e121e1f6f",
+          "region": "e418784184da197ab51ce70d4757f6e520541a5e8553e136dd92b782e01956d9",
+          "labels": "6638027c47a33e85b4b6a992178782b34aa8f424438135002e56dbb6d9d73d56",
+          "block": "3c3fe05d40ae3fb68c6daa15c0b197a9f87dd4951ce27fcf542334d9e73ba7f5"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 304,
+            "paired_pixels": 4682808,
+            "paired_inventory_pixels": 41145
+          },
+          "60": {
+            "paired_patches": 304,
+            "paired_pixels": 4682808,
+            "paired_inventory_pixels": 41145
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 137,
+    "selected_early_epoch": 9,
+    "early_threshold": 0.653237521648407,
+    "best_threshold": 0.548522412776947,
+    "natural_training_support": {
+      "best": {
+        "patches": 1000,
+        "events": [
+          "chimanimani",
+          "dominicamaria"
+        ],
+        "fingerprints": {
+          "patch": "405f3c6a6b9b10b4a409a321cb999b5451cd22bb89f1a0ca56cc0a5b5ea4f7e6",
+          "region": "1cda980b46fcfbcc6ed7300877a7549d97b02e9a5af8ab9407c8851aaf8e67a8",
+          "labels": "c83d8c07ecfaec7107bdb79fb77aa5586a8ca99decd987c84d6ec9539a556016",
+          "block": "2a33386eaeeea4882d4e8f1c5d5d2a063eeaac49be7a3993d60467049c428854"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 846,
+            "paired_pixels": 13705839,
+            "paired_inventory_pixels": 119989
+          },
+          "60": {
+            "paired_patches": 992,
+            "paired_pixels": 16139833,
+            "paired_inventory_pixels": 129011
+          }
+        }
+      },
+      "early": {
+        "patches": 1000,
+        "events": [
+          "chimanimani",
+          "dominicamaria"
+        ],
+        "fingerprints": {
+          "patch": "405f3c6a6b9b10b4a409a321cb999b5451cd22bb89f1a0ca56cc0a5b5ea4f7e6",
+          "region": "1cda980b46fcfbcc6ed7300877a7549d97b02e9a5af8ab9407c8851aaf8e67a8",
+          "labels": "c83d8c07ecfaec7107bdb79fb77aa5586a8ca99decd987c84d6ec9539a556016",
+          "block": "2a33386eaeeea4882d4e8f1c5d5d2a063eeaac49be7a3993d60467049c428854"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 846,
+            "paired_pixels": 12913401,
+            "paired_inventory_pixels": 98988
+          },
+          "60": {
+            "paired_patches": 992,
+            "paired_pixels": 15185327,
+            "paired_inventory_pixels": 107507
+          }
+        }
+      }
+    },
+    "calibration": {
+      "best": {
+        "patches": 304,
+        "events": [
+          "hiroshima"
+        ],
+        "fingerprints": {
+          "patch": "24d5d290b1f64c6ba05c9b3b87f62a003f073d07ca11999d133d8b5e121e1f6f",
+          "region": "e418784184da197ab51ce70d4757f6e520541a5e8553e136dd92b782e01956d9",
+          "labels": "6638027c47a33e85b4b6a992178782b34aa8f424438135002e56dbb6d9d73d56",
+          "block": "3c3fe05d40ae3fb68c6daa15c0b197a9f87dd4951ce27fcf542334d9e73ba7f5"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 304,
+            "paired_pixels": 4914955,
+            "paired_inventory_pixels": 43632
+          },
+          "60": {
+            "paired_patches": 304,
+            "paired_pixels": 4916407,
+            "paired_inventory_pixels": 43638
+          }
+        }
+      },
+      "early": {
+        "patches": 304,
+        "events": [
+          "hiroshima"
+        ],
+        "fingerprints": {
+          "patch": "24d5d290b1f64c6ba05c9b3b87f62a003f073d07ca11999d133d8b5e121e1f6f",
+          "region": "e418784184da197ab51ce70d4757f6e520541a5e8553e136dd92b782e01956d9",
+          "labels": "6638027c47a33e85b4b6a992178782b34aa8f424438135002e56dbb6d9d73d56",
+          "block": "3c3fe05d40ae3fb68c6daa15c0b197a9f87dd4951ce27fcf542334d9e73ba7f5"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 304,
+            "paired_pixels": 4682808,
+            "paired_inventory_pixels": 41145
+          },
+          "60": {
+            "paired_patches": 304,
+            "paired_pixels": 4682808,
+            "paired_inventory_pixels": 41145
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 2026,
+    "selected_early_epoch": 11,
+    "early_threshold": 0.7657686471939087,
+    "best_threshold": 0.34521567821502686,
+    "natural_training_support": {
+      "best": {
+        "patches": 1000,
+        "events": [
+          "chimanimani",
+          "dominicamaria"
+        ],
+        "fingerprints": {
+          "patch": "405f3c6a6b9b10b4a409a321cb999b5451cd22bb89f1a0ca56cc0a5b5ea4f7e6",
+          "region": "1cda980b46fcfbcc6ed7300877a7549d97b02e9a5af8ab9407c8851aaf8e67a8",
+          "labels": "c83d8c07ecfaec7107bdb79fb77aa5586a8ca99decd987c84d6ec9539a556016",
+          "block": "2a33386eaeeea4882d4e8f1c5d5d2a063eeaac49be7a3993d60467049c428854"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 846,
+            "paired_pixels": 13705839,
+            "paired_inventory_pixels": 119989
+          },
+          "60": {
+            "paired_patches": 992,
+            "paired_pixels": 16139833,
+            "paired_inventory_pixels": 129011
+          }
+        }
+      },
+      "early": {
+        "patches": 1000,
+        "events": [
+          "chimanimani",
+          "dominicamaria"
+        ],
+        "fingerprints": {
+          "patch": "405f3c6a6b9b10b4a409a321cb999b5451cd22bb89f1a0ca56cc0a5b5ea4f7e6",
+          "region": "1cda980b46fcfbcc6ed7300877a7549d97b02e9a5af8ab9407c8851aaf8e67a8",
+          "labels": "c83d8c07ecfaec7107bdb79fb77aa5586a8ca99decd987c84d6ec9539a556016",
+          "block": "2a33386eaeeea4882d4e8f1c5d5d2a063eeaac49be7a3993d60467049c428854"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 846,
+            "paired_pixels": 12913401,
+            "paired_inventory_pixels": 98988
+          },
+          "60": {
+            "paired_patches": 992,
+            "paired_pixels": 15185327,
+            "paired_inventory_pixels": 107507
+          }
+        }
+      }
+    },
+    "calibration": {
+      "best": {
+        "patches": 304,
+        "events": [
+          "hiroshima"
+        ],
+        "fingerprints": {
+          "patch": "24d5d290b1f64c6ba05c9b3b87f62a003f073d07ca11999d133d8b5e121e1f6f",
+          "region": "e418784184da197ab51ce70d4757f6e520541a5e8553e136dd92b782e01956d9",
+          "labels": "6638027c47a33e85b4b6a992178782b34aa8f424438135002e56dbb6d9d73d56",
+          "block": "3c3fe05d40ae3fb68c6daa15c0b197a9f87dd4951ce27fcf542334d9e73ba7f5"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 304,
+            "paired_pixels": 4914955,
+            "paired_inventory_pixels": 43632
+          },
+          "60": {
+            "paired_patches": 304,
+            "paired_pixels": 4916407,
+            "paired_inventory_pixels": 43638
+          }
+        }
+      },
+      "early": {
+        "patches": 304,
+        "events": [
+          "hiroshima"
+        ],
+        "fingerprints": {
+          "patch": "24d5d290b1f64c6ba05c9b3b87f62a003f073d07ca11999d133d8b5e121e1f6f",
+          "region": "e418784184da197ab51ce70d4757f6e520541a5e8553e136dd92b782e01956d9",
+          "labels": "6638027c47a33e85b4b6a992178782b34aa8f424438135002e56dbb6d9d73d56",
+          "block": "3c3fe05d40ae3fb68c6daa15c0b197a9f87dd4951ce27fcf542334d9e73ba7f5"
+        },
+        "windows": {
+          "30": {
+            "paired_patches": 304,
+            "paired_pixels": 4682808,
+            "paired_inventory_pixels": 41145
+          },
+          "60": {
+            "paired_patches": 304,
+            "paired_pixels": 4682808,
+            "paired_inventory_pixels": 41145
+          }
+        }
+      }
+    }
+  }
+]

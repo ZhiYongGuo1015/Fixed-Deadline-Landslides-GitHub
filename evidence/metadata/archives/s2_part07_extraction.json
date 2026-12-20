@@ -1,0 +1,23 @@
+{
+  "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "sha256": "e425024a623cf04387803cfc36fcf571c6d294efae6df7acb18302a5e302fc21",
+  "archive_logical_bytes": 1448233445,
+  "archive_allocated_bytes": 1448235008,
+  "extracted_files": 500,
+  "netcdf_files": 500,
+  "extracted_logical_bytes": 1484965666,
+  "extracted_file_allocation_bytes": 1485971456,
+  "volume_free_before_bytes": 123580723200,
+  "volume_free_after_bytes": 122094096384,
+  "elapsed_seconds": 8.08,
+  "extraction_directory": "data/netcdf/s2_part07",
+  "example_members": [
+    "hiroshima_s2_434.nc",
+    "hiroshima_s2_436.nc",
+    "hiroshima_s2_437.nc",
+    "hiroshima_s2_438.nc",
+    "hiroshima_s2_440.nc",
+    "hiroshima_s2_441.nc",
+    "hiroshima_s2_442.nc"
+  ]
+}

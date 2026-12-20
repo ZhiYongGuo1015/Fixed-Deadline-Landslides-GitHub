@@ -1,0 +1,14 @@
+{
+  "registered_local": "2026-12-11T19:59:01.0563131+08:00",
+  "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "sha256": "f1f5529c23e643b5891b338eeab380d62d3e5877f5601365f6e4a1bb9b429818",
+  "registered_archive": "data_harmonized/s2/s2_part14.tar.gz",
+  "italy_window": [
+    "2023-05-01",
+    "2023-05-17"
+  ],
+  "original_inventory": "https://doi.org/10.3390/rs16010122",
+  "inclusion": "Every Italy file in s2_part14, no other regional file, never fit any parameters here.",
+  "checkpoints": "Three pre-existing best-area weights and three newly trained early-pair weights from the already registered Itogon/Thrissur ablation. Keep Hiroshima calibration and the same one-percent diagnostic.",
+  "mode": "Prospective confirmation cohort with the D30/D60 source-locked protocol; no test-based changes."
+}

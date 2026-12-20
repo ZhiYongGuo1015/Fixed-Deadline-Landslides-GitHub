@@ -1,0 +1,43 @@
+{
+  "date_local": "2026-12-11T17:52:57.5275152+08:00",
+  "phase": "design registered before independent inference",
+  "revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "archive_scope": "Selected archive subsets, not full event inventories",
+  "independent": {
+    "itogon": {
+      "part": "20",
+      "patches": 223,
+      "start": "2018-09-13",
+      "source": "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/tamss/weather/tcsummary/ARTC2018.pdf#page=137",
+      "positive": 125,
+      "end": "2018-09-15"
+    },
+    "thrissur": {
+      "part": "27",
+      "patches": 390,
+      "start": "2018-08-07",
+      "source": "https://www.mdpi.com/2072-4292/17/8/1407",
+      "positive": 206,
+      "end": "2018-08-18"
+    }
+  },
+  "other_downloaded_volume": "Part 25 excluded because it mixes New Zealand events.",
+  "observation_schedule": "Use only dates strictly before onset or after end through cutoff on the published retrospective sequences.",
+  "paired_reference": "Maximum actual common valid area across qualified pairs, tie earliest post and then latest pre.",
+  "learned_arms": [
+    "best_pair",
+    "unmasked_no_time",
+    "masked_no_time",
+    "masked_real"
+  ],
+  "nonlearning_reference": "Per-pixel median 10 m optical compositing across available eligible frames, delta-NDVI and delta-NBR.",
+  "primary": "D60 AP on exact identical best-pair common support. D30 is an early stress test.",
+  "locked_operating_rule": "Freeze a threshold at no more than one percent Hiroshima D60 reference-background prediction rate; retain the same threshold across all independent windows and events.",
+  "secondary": "Empirical matched one-percent test-background-cost recall is for rank diagnosis, with no use of test threshold for deployment or selection.",
+  "reproducibility": "Development arms fixed before independent inference; 12 source epochs per learned arm, seed 42, checkpoint by Hiroshima D60 common AP.",
+  "code": {
+    "prepare_multitemporal.py": "d8513af7938e13c5c2976bd71b2441ea4a6f4fe19d23284404b2466655138570",
+    "train_multitemporal.py": "8793d445165888926e9a180712665731efdcf6fd0822b887408c967cc602a40b",
+    "equal_cost_temporal.py": "9fd23dfca374a5d827f3de8b349a2cb82d8925fb42f533ee5177304407821695"
+  }
+}

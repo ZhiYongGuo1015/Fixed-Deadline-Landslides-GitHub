@@ -1,0 +1,627 @@
+{
+  "scope": "All five input rules share the same pixels in each event and cutoff",
+  "fingerprints": {
+    "patch": "9d21017d0dd924062e5703918a0e17bb4935ace10f6f2bc6dfe096b6219ece29",
+    "region": "52d76d45ec7509a04a05ce364a7de9708c970fee4378dab9398c123375a32a4d",
+    "labels": "a0a311d5f5bf35d3f718f191e46bcdb8c7760ae53a18fa5d16309b9b386585f4",
+    "block": "44f4a966711f4c5698dbbb4d5b1c3c72f4ad1334bb134a9906fe94572a422c80"
+  },
+  "windows": {
+    "30": {
+      "palu": {
+        "common_pixels": 610784,
+        "common_positive_pixels": 2688,
+        "all_blocks": 34,
+        "positive_blocks": 9,
+        "model_runs": {
+          "42.old.earliest.earliest": 0.19494798903032332,
+          "42.old.maximum.earliest": 0.38510632749314344,
+          "42.old.maximum.maximum": 0.3948021276879916,
+          "42.old.maximum.minimum_cloud_shadow": 0.3948021276879916,
+          "42.old.maximum.maximum_valid": 0.3948021276879916,
+          "42.old.maximum.composite": 0.38296964206535933,
+          "42.siam.earliest.earliest": 0.23825043106429447,
+          "42.siam.maximum.earliest": 0.14178264491575668,
+          "42.siam.maximum.maximum": 0.20826258033630593,
+          "42.siam.maximum.minimum_cloud_shadow": 0.20826258033630593,
+          "42.siam.maximum.maximum_valid": 0.20826258033630593,
+          "42.siam.maximum.composite": 0.17236894207778525,
+          "42.siam.composite.composite": 0.37008673838472095,
+          "137.old.earliest.earliest": 0.15169922989562296,
+          "137.old.maximum.earliest": 0.22526500962220447,
+          "137.old.maximum.maximum": 0.22953684040943903,
+          "137.old.maximum.minimum_cloud_shadow": 0.22953684040943903,
+          "137.old.maximum.maximum_valid": 0.22953684040943903,
+          "137.old.maximum.composite": 0.2271201434663644,
+          "137.siam.earliest.earliest": 0.4658896319811806,
+          "137.siam.maximum.earliest": 0.3905546704411468,
+          "137.siam.maximum.maximum": 0.34823686966954925,
+          "137.siam.maximum.minimum_cloud_shadow": 0.34823686966954925,
+          "137.siam.maximum.maximum_valid": 0.34823686966954925,
+          "137.siam.maximum.composite": 0.4158329357723013,
+          "137.siam.composite.composite": 0.34668580340603256,
+          "2026.old.earliest.earliest": 0.13223532743880004,
+          "2026.old.maximum.earliest": 0.05871012649598476,
+          "2026.old.maximum.maximum": 0.185452839579685,
+          "2026.old.maximum.minimum_cloud_shadow": 0.185452839579685,
+          "2026.old.maximum.maximum_valid": 0.185452839579685,
+          "2026.old.maximum.composite": 0.17687158471195594,
+          "2026.siam.earliest.earliest": 0.07145668168418706,
+          "2026.siam.maximum.earliest": 0.10700052081743747,
+          "2026.siam.maximum.maximum": 0.08690054998082755,
+          "2026.siam.maximum.minimum_cloud_shadow": 0.08690054998082755,
+          "2026.siam.maximum.maximum_valid": 0.08690054998082755,
+          "2026.siam.maximum.composite": 0.13456550662279548,
+          "2026.siam.composite.composite": 0.10068464974719375
+        },
+        "equal_seed_means": {
+          "old.earliest.earliest": {
+            "ap": 0.15962751545491546,
+            "ap_difference_vs_maximum_native": -0.11030308710412311,
+            "spatial_interval": [
+              -0.22662050887345964,
+              0.002699213175009524
+            ]
+          },
+          "old.maximum.composite": {
+            "ap": 0.2623204567478932,
+            "ap_difference_vs_maximum_native": -0.00761014581114533,
+            "spatial_interval": [
+              -0.09058174204530615,
+              0.04885254744477291
+            ]
+          },
+          "old.maximum.earliest": {
+            "ap": 0.22302715453711086,
+            "ap_difference_vs_maximum_native": -0.04690344802192766,
+            "spatial_interval": [
+              -0.11136806961873559,
+              0.012514763671022635
+            ]
+          },
+          "old.maximum.maximum": {
+            "ap": 0.2699306025590385,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "old.maximum.maximum_valid": {
+            "ap": 0.2699306025590385,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "old.maximum.minimum_cloud_shadow": {
+            "ap": 0.2699306025590385,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "siam.composite.composite": {
+            "ap": 0.27248573051264907,
+            "ap_difference_vs_maximum_native": 0.058019063850421514,
+            "spatial_interval": [
+              -0.021290386565738884,
+              0.1281535055877114
+            ]
+          },
+          "siam.earliest.earliest": {
+            "ap": 0.2585322482432207,
+            "ap_difference_vs_maximum_native": 0.044065581580993135,
+            "spatial_interval": [
+              -0.04276956048832409,
+              0.10079984986136965
+            ]
+          },
+          "siam.maximum.composite": {
+            "ap": 0.24092246149096072,
+            "ap_difference_vs_maximum_native": 0.026455794828733097,
+            "spatial_interval": [
+              -0.07270645121011869,
+              0.0729054694178721
+            ]
+          },
+          "siam.maximum.earliest": {
+            "ap": 0.21311261205811363,
+            "ap_difference_vs_maximum_native": -0.0013540546041139374,
+            "spatial_interval": [
+              -0.08906814434096115,
+              0.053451513994663045
+            ]
+          },
+          "siam.maximum.maximum": {
+            "ap": 0.21446666666222758,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "siam.maximum.maximum_valid": {
+            "ap": 0.21446666666222758,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "siam.maximum.minimum_cloud_shadow": {
+            "ap": 0.21446666666222758,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "puerto_rico": {
+        "common_pixels": 1343851,
+        "common_positive_pixels": 3784,
+        "all_blocks": 42,
+        "positive_blocks": 10,
+        "model_runs": {
+          "42.old.earliest.earliest": 0.009027365897195296,
+          "42.old.maximum.earliest": 0.007572639668879821,
+          "42.old.maximum.maximum": 0.016197933550216335,
+          "42.old.maximum.minimum_cloud_shadow": 0.014051607886622478,
+          "42.old.maximum.maximum_valid": 0.01603756016107247,
+          "42.old.maximum.composite": 0.014558551796472205,
+          "42.siam.earliest.earliest": 0.006752782024826684,
+          "42.siam.maximum.earliest": 0.012942045371128166,
+          "42.siam.maximum.maximum": 0.03881948087082193,
+          "42.siam.maximum.minimum_cloud_shadow": 0.03944078925496687,
+          "42.siam.maximum.maximum_valid": 0.037503514369489906,
+          "42.siam.maximum.composite": 0.021555525755292314,
+          "42.siam.composite.composite": 0.017332005958586826,
+          "137.old.earliest.earliest": 0.007805374700346148,
+          "137.old.maximum.earliest": 0.014211393108638339,
+          "137.old.maximum.maximum": 0.025205910487720976,
+          "137.old.maximum.minimum_cloud_shadow": 0.02118040527540761,
+          "137.old.maximum.maximum_valid": 0.02420609166708397,
+          "137.old.maximum.composite": 0.02476281132360793,
+          "137.siam.earliest.earliest": 0.00873259403435785,
+          "137.siam.maximum.earliest": 0.011652655254279583,
+          "137.siam.maximum.maximum": 0.024886320453750787,
+          "137.siam.maximum.minimum_cloud_shadow": 0.023191822189375873,
+          "137.siam.maximum.maximum_valid": 0.024530555562688343,
+          "137.siam.maximum.composite": 0.013995265039210397,
+          "137.siam.composite.composite": 0.016553178787807783,
+          "2026.old.earliest.earliest": 0.006569219314927137,
+          "2026.old.maximum.earliest": 0.010138951341283533,
+          "2026.old.maximum.maximum": 0.016350025636531634,
+          "2026.old.maximum.minimum_cloud_shadow": 0.011334547218793347,
+          "2026.old.maximum.maximum_valid": 0.014066359652636093,
+          "2026.old.maximum.composite": 0.010853010926324133,
+          "2026.siam.earliest.earliest": 0.007795575265191888,
+          "2026.siam.maximum.earliest": 0.010021905188124559,
+          "2026.siam.maximum.maximum": 0.01796274042077356,
+          "2026.siam.maximum.minimum_cloud_shadow": 0.018972110506397882,
+          "2026.siam.maximum.maximum_valid": 0.018701909454238864,
+          "2026.siam.maximum.composite": 0.017803782441914565,
+          "2026.siam.composite.composite": 0.01191299106724115
+        },
+        "equal_seed_means": {
+          "old.earliest.earliest": {
+            "ap": 0.007800653304156194,
+            "ap_difference_vs_maximum_native": -0.011450636587333455,
+            "spatial_interval": [
+              -0.034326019253591286,
+              -0.000862890342478612
+            ]
+          },
+          "old.maximum.composite": {
+            "ap": 0.016724791348801425,
+            "ap_difference_vs_maximum_native": -0.002526498542688225,
+            "spatial_interval": [
+              -0.012806227787903612,
+              0.0054228935570744185
+            ]
+          },
+          "old.maximum.earliest": {
+            "ap": 0.010640994706267231,
+            "ap_difference_vs_maximum_native": -0.008610295185222418,
+            "spatial_interval": [
+              -0.03092906975139444,
+              0.00628982770596079
+            ]
+          },
+          "old.maximum.maximum": {
+            "ap": 0.01925128989148965,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "old.maximum.maximum_valid": {
+            "ap": 0.018103337160264178,
+            "ap_difference_vs_maximum_native": -0.0011479527312254704,
+            "spatial_interval": [
+              -0.0035048630902655763,
+              0.0006992176906873263
+            ]
+          },
+          "old.maximum.minimum_cloud_shadow": {
+            "ap": 0.015522186793607812,
+            "ap_difference_vs_maximum_native": -0.0037291030978818373,
+            "spatial_interval": [
+              -0.00965147698286909,
+              0.0008506759028649476
+            ]
+          },
+          "siam.composite.composite": {
+            "ap": 0.015266058604545253,
+            "ap_difference_vs_maximum_native": -0.011956788643903508,
+            "spatial_interval": [
+              -0.04078648258775168,
+              0.0014461703940227596
+            ]
+          },
+          "siam.earliest.earliest": {
+            "ap": 0.007760317108125474,
+            "ap_difference_vs_maximum_native": -0.019462530140323286,
+            "spatial_interval": [
+              -0.051784932499157436,
+              -0.002048459107353058
+            ]
+          },
+          "siam.maximum.composite": {
+            "ap": 0.017784857745472425,
+            "ap_difference_vs_maximum_native": -0.009437989502976335,
+            "spatial_interval": [
+              -0.031763279566475976,
+              0.0005207397868043359
+            ]
+          },
+          "siam.maximum.earliest": {
+            "ap": 0.011538868604510769,
+            "ap_difference_vs_maximum_native": -0.01568397864393799,
+            "spatial_interval": [
+              -0.04854738515284268,
+              0.0015150489896354766
+            ]
+          },
+          "siam.maximum.maximum": {
+            "ap": 0.02722284724844876,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "siam.maximum.maximum_valid": {
+            "ap": 0.0269119931288057,
+            "ap_difference_vs_maximum_native": -0.0003108541196430552,
+            "spatial_interval": [
+              -0.0009654602676597871,
+              0.0008357364263731048
+            ]
+          },
+          "siam.maximum.minimum_cloud_shadow": {
+            "ap": 0.02720157398358021,
+            "ap_difference_vs_maximum_native": -2.1273264868550596e-05,
+            "spatial_interval": [
+              -0.005713230070445086,
+              0.004884997814078003
+            ]
+          }
+        }
+      }
+    },
+    "60": {
+      "palu": {
+        "common_pixels": 610784,
+        "common_positive_pixels": 2688,
+        "all_blocks": 34,
+        "positive_blocks": 9,
+        "model_runs": {
+          "42.old.earliest.earliest": 0.19494798903032332,
+          "42.old.maximum.earliest": 0.38510632749314344,
+          "42.old.maximum.maximum": 0.3948021276879916,
+          "42.old.maximum.minimum_cloud_shadow": 0.3948021276879916,
+          "42.old.maximum.maximum_valid": 0.3948021276879916,
+          "42.old.maximum.composite": 0.38296964206535933,
+          "42.siam.earliest.earliest": 0.23825043106429447,
+          "42.siam.maximum.earliest": 0.14178264491575668,
+          "42.siam.maximum.maximum": 0.20826258033630593,
+          "42.siam.maximum.minimum_cloud_shadow": 0.20826258033630593,
+          "42.siam.maximum.maximum_valid": 0.20826258033630593,
+          "42.siam.maximum.composite": 0.17236894207778525,
+          "42.siam.composite.composite": 0.37008673838472095,
+          "137.old.earliest.earliest": 0.15169922989562296,
+          "137.old.maximum.earliest": 0.22526500962220447,
+          "137.old.maximum.maximum": 0.22953684040943903,
+          "137.old.maximum.minimum_cloud_shadow": 0.22953684040943903,
+          "137.old.maximum.maximum_valid": 0.22953684040943903,
+          "137.old.maximum.composite": 0.2271201434663644,
+          "137.siam.earliest.earliest": 0.4658896319811806,
+          "137.siam.maximum.earliest": 0.3905546704411468,
+          "137.siam.maximum.maximum": 0.34823686966954925,
+          "137.siam.maximum.minimum_cloud_shadow": 0.34823686966954925,
+          "137.siam.maximum.maximum_valid": 0.34823686966954925,
+          "137.siam.maximum.composite": 0.4158329357723013,
+          "137.siam.composite.composite": 0.34668580340603256,
+          "2026.old.earliest.earliest": 0.13223532743880004,
+          "2026.old.maximum.earliest": 0.05871012649598476,
+          "2026.old.maximum.maximum": 0.185452839579685,
+          "2026.old.maximum.minimum_cloud_shadow": 0.185452839579685,
+          "2026.old.maximum.maximum_valid": 0.185452839579685,
+          "2026.old.maximum.composite": 0.17687158471195594,
+          "2026.siam.earliest.earliest": 0.07145668168418706,
+          "2026.siam.maximum.earliest": 0.10700052081743747,
+          "2026.siam.maximum.maximum": 0.08690054998082755,
+          "2026.siam.maximum.minimum_cloud_shadow": 0.08690054998082755,
+          "2026.siam.maximum.maximum_valid": 0.08690054998082755,
+          "2026.siam.maximum.composite": 0.13456550662279548,
+          "2026.siam.composite.composite": 0.10068464974719375
+        },
+        "equal_seed_means": {
+          "old.earliest.earliest": {
+            "ap": 0.15962751545491546,
+            "ap_difference_vs_maximum_native": -0.11030308710412311,
+            "spatial_interval": [
+              -0.22928365541256776,
+              0.001458073704381113
+            ]
+          },
+          "old.maximum.composite": {
+            "ap": 0.2623204567478932,
+            "ap_difference_vs_maximum_native": -0.00761014581114533,
+            "spatial_interval": [
+              -0.08395105000039524,
+              0.04800525110469953
+            ]
+          },
+          "old.maximum.earliest": {
+            "ap": 0.22302715453711086,
+            "ap_difference_vs_maximum_native": -0.04690344802192766,
+            "spatial_interval": [
+              -0.1138930995495775,
+              0.014261440478888568
+            ]
+          },
+          "old.maximum.maximum": {
+            "ap": 0.2699306025590385,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "old.maximum.maximum_valid": {
+            "ap": 0.2699306025590385,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "old.maximum.minimum_cloud_shadow": {
+            "ap": 0.2699306025590385,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "siam.composite.composite": {
+            "ap": 0.27248573051264907,
+            "ap_difference_vs_maximum_native": 0.058019063850421514,
+            "spatial_interval": [
+              -0.026877673618059105,
+              0.12412235517658056
+            ]
+          },
+          "siam.earliest.earliest": {
+            "ap": 0.2585322482432207,
+            "ap_difference_vs_maximum_native": 0.044065581580993135,
+            "spatial_interval": [
+              -0.04373256196899939,
+              0.10038049181323887
+            ]
+          },
+          "siam.maximum.composite": {
+            "ap": 0.24092246149096072,
+            "ap_difference_vs_maximum_native": 0.026455794828733097,
+            "spatial_interval": [
+              -0.06866823992481587,
+              0.07087618692210912
+            ]
+          },
+          "siam.maximum.earliest": {
+            "ap": 0.21311261205811363,
+            "ap_difference_vs_maximum_native": -0.0013540546041139374,
+            "spatial_interval": [
+              -0.0826064762578414,
+              0.05313422301335036
+            ]
+          },
+          "siam.maximum.maximum": {
+            "ap": 0.21446666666222758,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "siam.maximum.maximum_valid": {
+            "ap": 0.21446666666222758,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "siam.maximum.minimum_cloud_shadow": {
+            "ap": 0.21446666666222758,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "puerto_rico": {
+        "common_pixels": 1391680,
+        "common_positive_pixels": 3898,
+        "all_blocks": 42,
+        "positive_blocks": 10,
+        "model_runs": {
+          "42.old.earliest.earliest": 0.008798032738184448,
+          "42.old.maximum.earliest": 0.007266954759945301,
+          "42.old.maximum.maximum": 0.01708001206684241,
+          "42.old.maximum.minimum_cloud_shadow": 0.01620080995740607,
+          "42.old.maximum.maximum_valid": 0.01715890913981857,
+          "42.old.maximum.composite": 0.01351430328374922,
+          "42.siam.earliest.earliest": 0.006670900286987004,
+          "42.siam.maximum.earliest": 0.011874846545999452,
+          "42.siam.maximum.maximum": 0.03393574151067972,
+          "42.siam.maximum.minimum_cloud_shadow": 0.036876182855892246,
+          "42.siam.maximum.maximum_valid": 0.032854584971017425,
+          "42.siam.maximum.composite": 0.019496232260890325,
+          "42.siam.composite.composite": 0.016271549283146357,
+          "137.old.earliest.earliest": 0.007841754342576272,
+          "137.old.maximum.earliest": 0.013510967495055145,
+          "137.old.maximum.maximum": 0.025912181947040758,
+          "137.old.maximum.minimum_cloud_shadow": 0.02545805467867362,
+          "137.old.maximum.maximum_valid": 0.025698309315453804,
+          "137.old.maximum.composite": 0.023105165052017283,
+          "137.siam.earliest.earliest": 0.008674213022093988,
+          "137.siam.maximum.earliest": 0.011221258695538954,
+          "137.siam.maximum.maximum": 0.026657395426126062,
+          "137.siam.maximum.minimum_cloud_shadow": 0.02967814190662833,
+          "137.siam.maximum.maximum_valid": 0.027088781465780126,
+          "137.siam.maximum.composite": 0.013510546609892897,
+          "137.siam.composite.composite": 0.016436307996101168,
+          "2026.old.earliest.earliest": 0.006592158015010755,
+          "2026.old.maximum.earliest": 0.010474088149387625,
+          "2026.old.maximum.maximum": 0.017154591837279867,
+          "2026.old.maximum.minimum_cloud_shadow": 0.01575638316217161,
+          "2026.old.maximum.maximum_valid": 0.016592718639857024,
+          "2026.old.maximum.composite": 0.011114236483467954,
+          "2026.siam.earliest.earliest": 0.007828969142526615,
+          "2026.siam.maximum.earliest": 0.00943903340905166,
+          "2026.siam.maximum.maximum": 0.0190995314993724,
+          "2026.siam.maximum.minimum_cloud_shadow": 0.02100723811367761,
+          "2026.siam.maximum.maximum_valid": 0.0195803965442557,
+          "2026.siam.maximum.composite": 0.0162043454547621,
+          "2026.siam.composite.composite": 0.011706065880209627
+        },
+        "equal_seed_means": {
+          "old.earliest.earliest": {
+            "ap": 0.0077439816985904915,
+            "ap_difference_vs_maximum_native": -0.012304946918463852,
+            "spatial_interval": [
+              -0.030932897474756322,
+              -0.0019025961985108574
+            ]
+          },
+          "old.maximum.composite": {
+            "ap": 0.015911234939744816,
+            "ap_difference_vs_maximum_native": -0.004137693677309525,
+            "spatial_interval": [
+              -0.012040000887272664,
+              0.0011132774311252683
+            ]
+          },
+          "old.maximum.earliest": {
+            "ap": 0.010417336801462689,
+            "ap_difference_vs_maximum_native": -0.009631591815591653,
+            "spatial_interval": [
+              -0.027423665828861417,
+              0.0017854220487305585
+            ]
+          },
+          "old.maximum.maximum": {
+            "ap": 0.020048928617054346,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "old.maximum.maximum_valid": {
+            "ap": 0.019816645698376465,
+            "ap_difference_vs_maximum_native": -0.00023228291867787831,
+            "spatial_interval": [
+              -0.0010811036850921958,
+              0.00013529224385751753
+            ]
+          },
+          "old.maximum.minimum_cloud_shadow": {
+            "ap": 0.019138415932750435,
+            "ap_difference_vs_maximum_native": -0.0009105126843039109,
+            "spatial_interval": [
+              -0.005078357892556125,
+              0.0013673668213246026
+            ]
+          },
+          "siam.composite.composite": {
+            "ap": 0.014804641053152384,
+            "ap_difference_vs_maximum_native": -0.01175958175890701,
+            "spatial_interval": [
+              -0.03757338316335945,
+              0.0004834836953935603
+            ]
+          },
+          "siam.earliest.earliest": {
+            "ap": 0.007724694150535869,
+            "ap_difference_vs_maximum_native": -0.018839528661523525,
+            "spatial_interval": [
+              -0.04920232974978016,
+              -0.0032825396865446355
+            ]
+          },
+          "siam.maximum.composite": {
+            "ap": 0.016403708108515106,
+            "ap_difference_vs_maximum_native": -0.010160514703544286,
+            "spatial_interval": [
+              -0.030444794939578412,
+              -0.00032067227006931265
+            ]
+          },
+          "siam.maximum.earliest": {
+            "ap": 0.010845046216863356,
+            "ap_difference_vs_maximum_native": -0.015719176595196036,
+            "spatial_interval": [
+              -0.04584938659575445,
+              -1.2716974254024308e-05
+            ]
+          },
+          "siam.maximum.maximum": {
+            "ap": 0.02656422281205939,
+            "ap_difference_vs_maximum_native": 0.0,
+            "spatial_interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "siam.maximum.maximum_valid": {
+            "ap": 0.026507920993684417,
+            "ap_difference_vs_maximum_native": -5.630181837497708e-05,
+            "spatial_interval": [
+              -0.0008854095196317405,
+              0.000868602319653026
+            ]
+          },
+          "siam.maximum.minimum_cloud_shadow": {
+            "ap": 0.029187187625399392,
+            "ap_difference_vs_maximum_native": 0.0026229648133400014,
+            "spatial_interval": [
+              -0.005385921436377509,
+              0.011150061433588791
+            ]
+          }
+        }
+      }
+    }
+  }
+}

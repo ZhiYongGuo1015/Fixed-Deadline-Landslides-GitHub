@@ -1,0 +1,20 @@
+{
+  "registered_local": "2026-12-11T18:11:56.8825195+08:00",
+  "previous_design_sha256": "1acc0eda3ccf8f8a3b9ab321c2e2e6e72de3a7c0a8e85020ad7731935f483e35",
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "ordering": "Seed 42 independent evaluation is collected before supplemental GPU runs. Seeds 137 and 2026 are mandatory replications, with neither hyperparameter changes nor seed selection.",
+  "cohort": "Itogon (223) and Thrissur (390), identical files, windows and source calibration.",
+  "arms": [
+    "best_pair",
+    "unmasked_no_time",
+    "masked_no_time",
+    "masked_real"
+  ],
+  "epochs": 12,
+  "batch_size": 16,
+  "selection": "Checkpoint by Hiroshima D60 common-support AP. Calibrate each seed/arm in Hiroshima D60 to no more than 1 percent reference-background cost. Report all seeds equally."
+}

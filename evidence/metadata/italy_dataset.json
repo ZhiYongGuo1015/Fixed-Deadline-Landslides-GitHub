@@ -1,0 +1,21 @@
+{
+  "kind": "independent_confirmation",
+  "cohort": {
+    "italy": {
+      "patches": 500,
+      "positive": 291,
+      "file_dates": {
+        "": 209,
+        "2023-05-16": 291
+      }
+    }
+  },
+  "event_date_range": [
+    "2023-05-01",
+    "2023-05-17"
+  ],
+  "archive": "s2_part14.tar.gz",
+  "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "archive_sha256": "f1f5529c23e643b5891b338eeab380d62d3e5877f5601365f6e4a1bb9b429818",
+  "registration_sha256": "3b4aa532e2873bc2cd379c0905011e0e254dce61916b0c151280a69aea500e73"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 42,
+    "run": "multitemporal_protocol_development",
+    "selected_epoch": 12,
+    "native_hiroshima_ap": 0.5678327319737941,
+    "threshold": 0.3407045304775238,
+    "source_checkpoint_sha256": "c0b1f372576179dc35475f0ff0d9c49957275be2844a211ba9440f3156d39ce1"
+  },
+  {
+    "seed": 137,
+    "run": "multitemporal_replication_137",
+    "selected_epoch": 11,
+    "native_hiroshima_ap": 0.504976510778747,
+    "threshold": 0.548522412776947,
+    "source_checkpoint_sha256": "41b10873973e738e7e158daf351c6806d4a34e171d0eec12bd831e1ca8814066"
+  },
+  {
+    "seed": 2026,
+    "run": "multitemporal_replication_2026",
+    "selected_epoch": 9,
+    "native_hiroshima_ap": 0.5462629671649898,
+    "threshold": 0.34521567821502686,
+    "source_checkpoint_sha256": "0040847399bb8fe3f26d3d7e7d1b52435b9dd83d188f2a3a076fcd851e0d506c"
+  }
+]

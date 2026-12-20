@@ -1,0 +1,23 @@
+{
+  "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "sha256": "a611b25eb5a54e292c05b890e6e50a41d76dfef3314b31e18d5a565a07f41e91",
+  "archive_logical_bytes": 1265646409,
+  "archive_allocated_bytes": 1265647616,
+  "extracted_files": 500,
+  "netcdf_files": 500,
+  "extracted_logical_bytes": 1298634105,
+  "extracted_file_allocation_bytes": 1299587072,
+  "volume_free_before_bytes": 124881330176,
+  "volume_free_after_bytes": 123581054976,
+  "elapsed_seconds": 8.44,
+  "extraction_directory": "data/netcdf/s2_part04",
+  "example_members": [
+    "dominicamaria_s2_1254.nc",
+    "dominicamaria_s2_1256.nc",
+    "dominicamaria_s2_1257.nc",
+    "dominicamaria_s2_1258.nc",
+    "dominicamaria_s2_1259.nc",
+    "dominicamaria_s2_125.nc",
+    "dominicamaria_s2_1260.nc"
+  ]
+}

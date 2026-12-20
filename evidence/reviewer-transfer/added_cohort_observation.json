@@ -1,0 +1,132 @@
+[
+  {
+    "event": "palu",
+    "patches": 70,
+    "positive_patches": 18,
+    "blocks": 34,
+    "positive_blocks": 10,
+    "inventory_pixels": 2939,
+    "patches_with_pre": 70,
+    "latest_eligible_pre_patch_median_ndvi_iqr": [
+      0.8240884095430374,
+      0.8533101677894592,
+      0.8708731532096863
+    ],
+    "deadlines": {
+      "7": {
+        "earliest_inventory_pixels": 2644,
+        "maximum_inventory_pixels": 2661,
+        "common_inventory_pixels": 2644,
+        "earliest_patches": 20,
+        "maximum_patches": 20
+      },
+      "14": {
+        "earliest_inventory_pixels": 2644,
+        "maximum_inventory_pixels": 2661,
+        "common_inventory_pixels": 2644,
+        "earliest_patches": 20,
+        "maximum_patches": 20
+      },
+      "21": {
+        "earliest_inventory_pixels": 2644,
+        "maximum_inventory_pixels": 2661,
+        "common_inventory_pixels": 2644,
+        "earliest_patches": 22,
+        "maximum_patches": 22
+      },
+      "30": {
+        "earliest_inventory_pixels": 2688,
+        "maximum_inventory_pixels": 2722,
+        "common_inventory_pixels": 2688,
+        "earliest_patches": 39,
+        "maximum_patches": 39
+      },
+      "45": {
+        "earliest_inventory_pixels": 2688,
+        "maximum_inventory_pixels": 2722,
+        "common_inventory_pixels": 2688,
+        "earliest_patches": 39,
+        "maximum_patches": 39
+      },
+      "60": {
+        "earliest_inventory_pixels": 2688,
+        "maximum_inventory_pixels": 2722,
+        "common_inventory_pixels": 2688,
+        "earliest_patches": 39,
+        "maximum_patches": 39
+      },
+      "90": {
+        "earliest_inventory_pixels": 2688,
+        "maximum_inventory_pixels": 2722,
+        "common_inventory_pixels": 2688,
+        "earliest_patches": 39,
+        "maximum_patches": 39
+      }
+    }
+  },
+  {
+    "event": "puerto_rico",
+    "patches": 91,
+    "positive_patches": 47,
+    "blocks": 42,
+    "positive_blocks": 10,
+    "inventory_pixels": 4898,
+    "patches_with_pre": 91,
+    "latest_eligible_pre_patch_median_ndvi_iqr": [
+      0.6400373578071594,
+      0.8170692920684814,
+      0.866059422492981
+    ],
+    "deadlines": {
+      "7": {
+        "earliest_inventory_pixels": 3835,
+        "maximum_inventory_pixels": 4077,
+        "common_inventory_pixels": 3835,
+        "earliest_patches": 65,
+        "maximum_patches": 65
+      },
+      "14": {
+        "earliest_inventory_pixels": 3835,
+        "maximum_inventory_pixels": 4394,
+        "common_inventory_pixels": 3835,
+        "earliest_patches": 67,
+        "maximum_patches": 67
+      },
+      "21": {
+        "earliest_inventory_pixels": 3835,
+        "maximum_inventory_pixels": 4625,
+        "common_inventory_pixels": 3835,
+        "earliest_patches": 85,
+        "maximum_patches": 85
+      },
+      "30": {
+        "earliest_inventory_pixels": 3835,
+        "maximum_inventory_pixels": 4632,
+        "common_inventory_pixels": 3835,
+        "earliest_patches": 88,
+        "maximum_patches": 88
+      },
+      "45": {
+        "earliest_inventory_pixels": 3835,
+        "maximum_inventory_pixels": 4629,
+        "common_inventory_pixels": 3832,
+        "earliest_patches": 88,
+        "maximum_patches": 88
+      },
+      "60": {
+        "earliest_inventory_pixels": 3952,
+        "maximum_inventory_pixels": 4801,
+        "common_inventory_pixels": 3949,
+        "earliest_patches": 91,
+        "maximum_patches": 91
+      },
+      "90": {
+        "earliest_inventory_pixels": 3952,
+        "maximum_inventory_pixels": 4796,
+        "common_inventory_pixels": 3944,
+        "earliest_patches": 91,
+        "maximum_patches": 91
+      }
+    }
+  }
+]

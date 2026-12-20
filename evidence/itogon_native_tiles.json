@@ -1,0 +1,214 @@
+{
+  "event": "itogon",
+  "onset": "2018-09-13",
+  "end": "2018-09-15",
+  "patches": 223,
+  "listed_scenes": [
+    "S2A_MSIL2A_20180918T022551_R046_T51PTT_20201009T021550",
+    "S2A_MSIL2A_20180918T022551_R046_T51QTU_20201009T021552",
+    "S2A_MSIL2A_20180925T021601_R003_T51PTT_20201009T043621",
+    "S2A_MSIL2A_20180925T021601_R003_T51QTU_20201009T043623",
+    "S2A_MSIL2A_20180928T022551_R046_T51PTT_20201009T054217",
+    "S2A_MSIL2A_20180928T022551_R046_T51QTU_20201009T054220",
+    "S2A_MSIL2A_20181005T021601_R003_T51PTT_20201009T081503",
+    "S2A_MSIL2A_20181005T021601_R003_T51QTU_20201009T081505",
+    "S2A_MSIL2A_20181008T022601_R046_T51PTT_20210517T111011",
+    "S2A_MSIL2A_20181008T022601_R046_T51QTU_20201009T091919",
+    "S2A_MSIL2A_20181008T022601_R046_T51QTU_20201009T091920",
+    "S2A_MSIL2A_20181015T021641_R003_T51PTT_20201030T224229",
+    "S2A_MSIL2A_20181015T021641_R003_T51QTU_20201009T113902",
+    "S2B_MSIL2A_20180920T021559_R003_T51PTT_20201009T030812",
+    "S2B_MSIL2A_20180920T021559_R003_T51QTU_20201009T030818",
+    "S2B_MSIL2A_20180923T022539_R046_T51PTT_20201009T040526",
+    "S2B_MSIL2A_20180923T022539_R046_T51QTU_20201009T040532",
+    "S2B_MSIL2A_20180930T021559_R003_T51PTT_20201009T063630",
+    "S2B_MSIL2A_20180930T021559_R003_T51QTU_20201009T063621",
+    "S2B_MSIL2A_20181003T022549_R046_T51PTT_20201009T074213",
+    "S2B_MSIL2A_20181003T022549_R046_T51QTU_20201009T074218",
+    "S2B_MSIL2A_20181010T021649_R003_T51PTT_20201009T101056",
+    "S2B_MSIL2A_20181010T021649_R003_T51QTU_20201009T101053",
+    "S2B_MSIL2A_20181013T022629_R046_T51PTT_20201009T110837",
+    "S2B_MSIL2A_20181013T022629_R046_T51QTU_20201009T110843"
+  ],
+  "retrieved_scenes": [
+    "S2A_MSIL2A_20180918T022551_R046_T51PTT_20201009T021550",
+    "S2A_MSIL2A_20180918T022551_R046_T51QTU_20201009T021552",
+    "S2A_MSIL2A_20180925T021601_R003_T51PTT_20201009T043621",
+    "S2A_MSIL2A_20180925T021601_R003_T51QTU_20201009T043623",
+    "S2A_MSIL2A_20180928T022551_R046_T51PTT_20201009T054217",
+    "S2A_MSIL2A_20180928T022551_R046_T51QTU_20201009T054220",
+    "S2A_MSIL2A_20181005T021601_R003_T51PTT_20201009T081503",
+    "S2A_MSIL2A_20181005T021601_R003_T51QTU_20201009T081505",
+    "S2A_MSIL2A_20181008T022601_R046_T51PTT_20210517T111011",
+    "S2A_MSIL2A_20181008T022601_R046_T51QTU_20201009T091919",
+    "S2A_MSIL2A_20181008T022601_R046_T51QTU_20201009T091920",
+    "S2A_MSIL2A_20181015T021641_R003_T51PTT_20201030T224229",
+    "S2B_MSIL2A_20180920T021559_R003_T51PTT_20201009T030812",
+    "S2B_MSIL2A_20180920T021559_R003_T51QTU_20201009T030818",
+    "S2B_MSIL2A_20180923T022539_R046_T51PTT_20201009T040526",
+    "S2B_MSIL2A_20180923T022539_R046_T51QTU_20201009T040532",
+    "S2B_MSIL2A_20180930T021559_R003_T51QTU_20201009T063621",
+    "S2B_MSIL2A_20181003T022549_R046_T51PTT_20201009T074213",
+    "S2B_MSIL2A_20181003T022549_R046_T51QTU_20201009T074218",
+    "S2B_MSIL2A_20181010T021649_R003_T51PTT_20201009T101056",
+    "S2B_MSIL2A_20181010T021649_R003_T51QTU_20201009T101053",
+    "S2B_MSIL2A_20181013T022629_R046_T51PTT_20201009T110837",
+    "S2B_MSIL2A_20181013T022629_R046_T51QTU_20201009T110843"
+  ],
+  "selected_tiles": [
+    "T51QTU",
+    "T51PTT"
+  ],
+  "maximum_catalogue_deadline": 30,
+  "missing_scenes": {
+    "S2B_MSIL2A_20180930T021559_R003_T51PTT_20201009T063630": "Failed to fetch SCL for S2B_MSIL2A_20180930T021559_R003_T51PTT_20201009T063630: SSLError",
+    "S2A_MSIL2A_20181015T021641_R003_T51QTU_20201009T113902": "Failed to fetch SCL for S2A_MSIL2A_20181015T021641_R003_T51QTU_20201009T113902: SSLError"
+  },
+  "scope": "catalogue SCL replay; archive pre-event observations fixed",
+  "results": [
+    {
+      "screen": "strict",
+      "minimum_frame_fraction": 0.25,
+      "deadline_days": 7,
+      "inventory_pixels": 18158,
+      "archive_supported": 6849,
+      "catalog_supported": 6942,
+      "union_supported": 7253
+    },
+    {
+      "screen": "strict",
+      "minimum_frame_fraction": 0.25,
+      "deadline_days": 14,
+      "inventory_pixels": 18158,
+      "archive_supported": 8431,
+      "catalog_supported": 14617,
+      "union_supported": 14935
+    },
+    {
+      "screen": "strict",
+      "minimum_frame_fraction": 0.25,
+      "deadline_days": 21,
+      "inventory_pixels": 18158,
+      "archive_supported": 16310,
+      "catalog_supported": 17806,
+      "union_supported": 18008
+    },
+    {
+      "screen": "strict",
+      "minimum_frame_fraction": 0.25,
+      "deadline_days": 30,
+      "inventory_pixels": 18158,
+      "archive_supported": 17720,
+      "catalog_supported": 17869,
+      "union_supported": 18051
+    },
+    {
+      "screen": "strict",
+      "minimum_frame_fraction": 0.5,
+      "deadline_days": 7,
+      "inventory_pixels": 18158,
+      "archive_supported": 6058,
+      "catalog_supported": 6138,
+      "union_supported": 6385
+    },
+    {
+      "screen": "strict",
+      "minimum_frame_fraction": 0.5,
+      "deadline_days": 14,
+      "inventory_pixels": 18158,
+      "archive_supported": 7709,
+      "catalog_supported": 13587,
+      "union_supported": 13858
+    },
+    {
+      "screen": "strict",
+      "minimum_frame_fraction": 0.5,
+      "deadline_days": 21,
+      "inventory_pixels": 18158,
+      "archive_supported": 16188,
+      "catalog_supported": 17690,
+      "union_supported": 17894
+    },
+    {
+      "screen": "strict",
+      "minimum_frame_fraction": 0.5,
+      "deadline_days": 30,
+      "inventory_pixels": 18158,
+      "archive_supported": 17643,
+      "catalog_supported": 17753,
+      "union_supported": 18016
+    },
+    {
+      "screen": "include_unclassified",
+      "minimum_frame_fraction": 0.25,
+      "deadline_days": 7,
+      "inventory_pixels": 18158,
+      "archive_supported": 7421,
+      "catalog_supported": 7724,
+      "union_supported": 7849
+    },
+    {
+      "screen": "include_unclassified",
+      "minimum_frame_fraction": 0.25,
+      "deadline_days": 14,
+      "inventory_pixels": 18158,
+      "archive_supported": 8892,
+      "catalog_supported": 15672,
+      "union_supported": 15744
+    },
+    {
+      "screen": "include_unclassified",
+      "minimum_frame_fraction": 0.25,
+      "deadline_days": 21,
+      "inventory_pixels": 18158,
+      "archive_supported": 16493,
+      "catalog_supported": 18096,
+      "union_supported": 18122
+    },
+    {
+      "screen": "include_unclassified",
+      "minimum_frame_fraction": 0.25,
+      "deadline_days": 30,
+      "inventory_pixels": 18158,
+      "archive_supported": 17887,
+      "catalog_supported": 18124,
+      "union_supported": 18141
+    },
+    {
+      "screen": "include_unclassified",
+      "minimum_frame_fraction": 0.5,
+      "deadline_days": 7,
+      "inventory_pixels": 18158,
+      "archive_supported": 6648,
+      "catalog_supported": 6927,
+      "union_supported": 7026
+    },
+    {
+      "screen": "include_unclassified",
+      "minimum_frame_fraction": 0.5,
+      "deadline_days": 14,
+      "inventory_pixels": 18158,
+      "archive_supported": 8150,
+      "catalog_supported": 14518,
+      "union_supported": 14578
+    },
+    {
+      "screen": "include_unclassified",
+      "minimum_frame_fraction": 0.5,
+      "deadline_days": 21,
+      "inventory_pixels": 18158,
+      "archive_supported": 16471,
+      "catalog_supported": 18086,
+      "union_supported": 18120
+    },
+    {
+      "screen": "include_unclassified",
+      "minimum_frame_fraction": 0.5,
+      "deadline_days": 30,
+      "inventory_pixels": 18158,
+      "archive_supported": 17865,
+      "catalog_supported": 18114,
+      "union_supported": 18139
+    }
+  ]
+}

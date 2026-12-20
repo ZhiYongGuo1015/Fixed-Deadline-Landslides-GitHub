@@ -1,0 +1,27 @@
+{
+  "registered_local": "2026-12-11T19:53:22.8036470+08:00",
+  "description": "Prelocked supplementary comparison on already inspected independent archive subsets. No test-based tuning.",
+  "data": "Frozen multitemporal_event_windows development data, unchanged independent 613 archive patches.",
+  "independent": [
+    "Itogon 223",
+    "Thrissur 390"
+  ],
+  "windows_days": [
+    30,
+    60
+  ],
+  "selection": {
+    "early": "Latest eligible pre plus earliest eligible post after whole-event interval within deadline. No fallback if their pixel overlap is empty.",
+    "best": "Maximum jointly valid area within deadline; ties choose earliest post and then latest pre."
+  },
+  "weights": "Same best_pair temporal pooling architecture and source seed, 12 epochs, batch 16; early is trained on its natural support. Existing optimized-pair checkpoint is reused and verified.",
+  "controls": "Evaluations at natural selection and reciprocal fixed weights, with the same source threshold when only test input selection changes.",
+  "calibration": "Hiroshima D60 only, at most 1 percent reference-background prediction rate.",
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "spatial": "Within-event 5 km paired bootstrap groups, 999 common draws across seeds. Exact point AP and 512-bin bootstrap AP. One-percent cost readout uses empirical rank only.",
+  "code_sha256": "2f03a301f4cd5e8f8d37fc4ba9c991e33ea0a29be7aeced2b7ad4eb80cdb5a45"
+}

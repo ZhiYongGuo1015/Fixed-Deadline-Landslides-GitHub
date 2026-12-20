@@ -1,0 +1,8 @@
+event,archive_part,patches,experiment_start,experiment_end,source,interpretation
+chimanimani,01,500,2019-03-15,2019-03-19,https://science.nasa.gov/earth/earth-observatory/floods-and-landslides-in-chimanimani-144739/,Idai landfall anchor and conservative exclusion interval around the passage
+dominicamaria,04,500,2017-09-18,2017-09-19,https://www.nhc.noaa.gov/data/tcr/AL152017_Maria.pdf,Interval includes local and UTC landfall dates
+hiroshima,07,304,2018-06-28,2018-07-09,https://www.data.jma.go.jp/stats/data/bosai/report/2018/20180713/20180713.html,One-day buffer beyond the reported rainfall period ending July 8
+hokkaido,07,196,2018-09-06,2018-09-06,https://www.gsi.go.jp/cais/topic180912-index-e.html,Earthquake date
+itogon,20,223,2018-09-13,2018-09-15,https://nhess.copernicus.org/articles/21/1531/2021/,Mangkhut passage including the mapped landslide event
+thrissur,27,390,2018-08-07,2018-08-18,https://doi.org/10.3390/rs17081407,Multi-day rain episode linked to the inventory
+italy,14,500,2023-05-01,2023-05-17,https://doi.org/10.3390/rs16010122,Combined interval for the two May storms

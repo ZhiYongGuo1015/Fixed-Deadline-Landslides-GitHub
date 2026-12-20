@@ -1,0 +1,2352 @@
+{
+  "guzzetti": {
+    "DOI": "10.1016/j.earscirev.2012.02.001",
+    "title": [
+      "Landslide inventory maps: New tools for an old problem"
+    ],
+    "author": [
+      {
+        "given": "Fausto",
+        "family": "Guzzetti",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Alessandro Cesare",
+        "family": "Mondini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mauro",
+        "family": "Cardinali",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Federica",
+        "family": "Fiorucci",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Michele",
+        "family": "Santangelo",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kang-Tsung",
+        "family": "Chang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "42-66",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "Earth-Science Reviews"
+    ],
+    "volume": "112",
+    "issue": "1-2",
+    "publisher": "Elsevier BV",
+    "URL": "https://doi.org/10.1016/j.earscirev.2012.02.001",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2012,
+          4
+        ]
+      ]
+    }
+  },
+  "hrgldd": {
+    "DOI": "10.5194/essd-15-3283-2023",
+    "title": [
+      "HR-GLDD: a globally distributed dataset using generalized deep learning (DL) for rapid landslide mapping on high-resolution (HR) satellite imagery"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-6175-6491",
+        "authenticated-orcid": false,
+        "given": "Sansar Raj",
+        "family": "Meena",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2327-8721",
+        "authenticated-orcid": false,
+        "given": "Lorenzo",
+        "family": "Nava",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6173-8696",
+        "authenticated-orcid": false,
+        "given": "Kushanav",
+        "family": "Bhuyan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8048-839X",
+        "authenticated-orcid": false,
+        "given": "Silvia",
+        "family": "Puliero",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lucas Pedrosa",
+        "family": "Soares",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5006-7006",
+        "authenticated-orcid": false,
+        "given": "Helen Cristina",
+        "family": "Dias",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mario",
+        "family": "Floris",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5185-4725",
+        "authenticated-orcid": false,
+        "given": "Filippo",
+        "family": "Catani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "3283-3298",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          7,
+          27
+        ]
+      ]
+    },
+    "container-title": [
+      "Earth System Science Data"
+    ],
+    "volume": "15",
+    "issue": "7",
+    "publisher": "Copernicus GmbH",
+    "URL": "https://doi.org/10.5194/essd-15-3283-2023",
+    "event": null,
+    "published-print": null
+  },
+  "gdcld": {
+    "DOI": "10.5194/essd-16-4817-2024",
+    "title": [
+      "A globally distributed dataset of coseismic landslide mapping via multi-source high-resolution remote sensing images"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0005-4810-8138",
+        "authenticated-orcid": false,
+        "given": "Chengyong",
+        "family": "Fang",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03s7w3c34",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection (Chengdu, China)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-4369-9205",
+        "authenticated-orcid": false,
+        "given": "Xuanmei",
+        "family": "Fan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03s7w3c34",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection (Chengdu, China)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6653-2585",
+        "authenticated-orcid": false,
+        "given": "Xin",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03s7w3c34",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection (Chengdu, China)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2327-8721",
+        "authenticated-orcid": false,
+        "given": "Lorenzo",
+        "family": "Nava",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/00240q980",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Padua (Padua, Italy)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Hao",
+        "family": "Zhong",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03s7w3c34",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection (Chengdu, China)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Xiujun",
+        "family": "Dong",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03s7w3c34",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection (Chengdu, China)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0002-5459-7263",
+        "authenticated-orcid": false,
+        "given": "Jixiao",
+        "family": "Qi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/03s7w3c34",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection (Chengdu, China)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5185-4725",
+        "authenticated-orcid": false,
+        "given": "Filippo",
+        "family": "Catani",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/00240q980",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Padua (Padua, Italy)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "4817-4842",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          10,
+          24
+        ]
+      ]
+    },
+    "container-title": [
+      "Earth System Science Data"
+    ],
+    "volume": "16",
+    "issue": "10",
+    "publisher": "Copernicus GmbH",
+    "URL": "https://doi.org/10.5194/essd-16-4817-2024",
+    "event": null,
+    "published-print": null
+  },
+  "pgdprl": {
+    "DOI": "10.1016/j.isprsjprs.2023.01.018",
+    "title": [
+      "Cross-domain landslide mapping from large-scale remote sensing images using prototype-guided domain-aware progressive representation learning"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-6127-4801",
+        "authenticated-orcid": false,
+        "given": "Xiaokang",
+        "family": "Zhang",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1111-572X",
+        "authenticated-orcid": false,
+        "given": "Weikang",
+        "family": "Yu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-3316-5381",
+        "authenticated-orcid": false,
+        "given": "Man-On",
+        "family": "Pun",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3886-7027",
+        "authenticated-orcid": false,
+        "given": "Wenzhong",
+        "family": "Shi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "1-17",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "ISPRS Journal of Photogrammetry and Remote Sensing"
+    ],
+    "volume": "197",
+    "issue": null,
+    "publisher": "Elsevier BV",
+    "URL": "https://doi.org/10.1016/j.isprsjprs.2023.01.018",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          3
+        ]
+      ]
+    }
+  },
+  "adapter": {
+    "DOI": "10.1016/j.isprsjprs.2024.11.006",
+    "title": [
+      "A universal adapter in segmentation models for transferable landslide mapping"
+    ],
+    "author": [
+      {
+        "given": "Ruilong",
+        "family": "Wei",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yamei",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yao",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bo",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jiao",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Chunhao",
+        "family": "Wu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Shunyu",
+        "family": "Yao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6799-0286",
+        "authenticated-orcid": false,
+        "given": "Chengming",
+        "family": "Ye",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "446-465",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "container-title": [
+      "ISPRS Journal of Photogrammetry and Remote Sensing"
+    ],
+    "volume": "218",
+    "issue": null,
+    "publisher": "Elsevier BV",
+    "URL": "https://doi.org/10.1016/j.isprsjprs.2024.11.006",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    }
+  },
+  "nava2025": {
+    "DOI": "10.5194/nhess-25-2371-2025",
+    "title": [
+      "Brief communication: AI-driven rapid landslide mapping following the 2024 Hualien earthquake in Taiwan"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-2327-8721",
+        "authenticated-orcid": false,
+        "given": "Lorenzo",
+        "family": "Nava",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/013meh722",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Cambridge (Cambridge, United Kingdom)"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/00240q980",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Padua (Padua, Italy)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9682-9056",
+        "authenticated-orcid": false,
+        "given": "Alessandro",
+        "family": "Novellino",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/04a7gbp98",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "British Geological Survey (Nottingham, United Kingdom)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-4810-8138",
+        "authenticated-orcid": false,
+        "given": "Chengyong",
+        "family": "Fang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6173-8696",
+        "authenticated-orcid": false,
+        "given": "Kushanav",
+        "family": "Bhuyan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kathryn",
+        "family": "Leeming",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4702-2800",
+        "authenticated-orcid": false,
+        "given": "Itahisa Gonzalez",
+        "family": "Alvarez",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claire",
+        "family": "Dashwood",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sophie",
+        "family": "Doward",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0000-7040-5570",
+        "authenticated-orcid": false,
+        "given": "Rahul",
+        "family": "Chahel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Emma",
+        "family": "McAllister",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6175-6491",
+        "authenticated-orcid": false,
+        "given": "Sansar Raj",
+        "family": "Meena",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5185-4725",
+        "authenticated-orcid": false,
+        "given": "Filippo",
+        "family": "Catani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "2371-2377",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          15
+        ]
+      ]
+    },
+    "container-title": [
+      "Natural Hazards and Earth System Sciences"
+    ],
+    "volume": "25",
+    "issue": "7",
+    "publisher": "Copernicus GmbH",
+    "URL": "https://doi.org/10.5194/nhess-25-2371-2025",
+    "event": null,
+    "published-print": null
+  },
+  "nava2026": {
+    "DOI": "10.5194/gmd-19-167-2026",
+    "title": [
+      "Sentinel-1 SAR-based globally distributed co-seismic landslide detection by deep neural networks"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-2327-8721",
+        "authenticated-orcid": false,
+        "given": "Lorenzo",
+        "family": "Nava",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/013meh722",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Cambridge (Cambridge, United Kingdom)"
+          },
+          {
+            "id": [
+              {
+                "id": "https://ror.org/00240q980",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "University of Padua (Padua, Italy)"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-4895-8272",
+        "authenticated-orcid": false,
+        "given": "Alessandro",
+        "family": "Mondini",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6173-8696",
+        "authenticated-orcid": false,
+        "given": "Kushanav",
+        "family": "Bhuyan",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0009-0005-4810-8138",
+        "authenticated-orcid": false,
+        "given": "Chengyong",
+        "family": "Fang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-2505-6855",
+        "authenticated-orcid": false,
+        "given": "Oriol",
+        "family": "Monserrat",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9682-9056",
+        "authenticated-orcid": false,
+        "given": "Alessandro",
+        "family": "Novellino",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5185-4725",
+        "authenticated-orcid": false,
+        "given": "Filippo",
+        "family": "Catani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "167-185",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "Geoscientific Model Development"
+    ],
+    "volume": "19",
+    "issue": "1",
+    "publisher": "Copernicus GmbH",
+    "URL": "https://doi.org/10.5194/gmd-19-167-2026",
+    "event": null,
+    "published-print": null
+  },
+  "objectchange": {
+    "DOI": "10.1109/lgrs.2010.2101045",
+    "title": [
+      "Object-Oriented Change Detection for Landslide Rapid Mapping"
+    ],
+    "author": [
+      {
+        "given": "Ping",
+        "family": "Lu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "André",
+        "family": "Stumpf",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Norman",
+        "family": "Kerle",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nicola",
+        "family": "Casagli",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "701-705",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "IEEE Geoscience and Remote Sensing Letters"
+    ],
+    "volume": "8",
+    "issue": "4",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "URL": "https://doi.org/10.1109/lgrs.2010.2101045",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2011,
+          7
+        ]
+      ]
+    }
+  },
+  "rasuwa": {
+    "DOI": "10.1080/15481603.2023.2182057",
+    "title": [
+      "Mapping landslides through a temporal lens: an insight toward multi-temporal landslide mapping using the u-net deep learning model"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-6173-8696",
+        "authenticated-orcid": false,
+        "given": "Kushanav",
+        "family": "Bhuyan",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Machine Intelligence and Slope Stability Laboratory, Department of Geosciences, University of Padova, Padua, Italy"
+          },
+          {
+            "name": "Centre for Disaster Resilience, Department of Applied Earth Sciences, Faculty of Geo-information Science and Earth Observation (ITC), University of Twente, Enschede, the Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6175-6491",
+        "authenticated-orcid": false,
+        "given": "Sansar Raj",
+        "family": "Meena",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Machine Intelligence and Slope Stability Laboratory, Department of Geosciences, University of Padova, Padua, Italy"
+          },
+          {
+            "name": "Centre for Disaster Resilience, Department of Applied Earth Sciences, Faculty of Geo-information Science and Earth Observation (ITC), University of Twente, Enschede, the Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2327-8721",
+        "authenticated-orcid": false,
+        "given": "Lorenzo",
+        "family": "Nava",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Machine Intelligence and Slope Stability Laboratory, Department of Geosciences, University of Padova, Padua, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-2992-902X",
+        "authenticated-orcid": false,
+        "given": "Cees",
+        "family": "van Westen",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Centre for Disaster Resilience, Department of Applied Earth Sciences, Faculty of Geo-information Science and Earth Observation (ITC), University of Twente, Enschede, the Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8691-2179",
+        "authenticated-orcid": false,
+        "given": "Mario",
+        "family": "Floris",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Machine Intelligence and Slope Stability Laboratory, Department of Geosciences, University of Padova, Padua, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-5185-4725",
+        "authenticated-orcid": false,
+        "given": "Filippo",
+        "family": "Catani",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Machine Intelligence and Slope Stability Laboratory, Department of Geosciences, University of Padova, Padua, Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": null,
+    "article-number": "2182057",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          13
+        ]
+      ]
+    },
+    "container-title": [
+      "GIScience &amp; Remote Sensing"
+    ],
+    "volume": "60",
+    "issue": "1",
+    "publisher": "Informa UK Limited",
+    "URL": "https://doi.org/10.1080/15481603.2023.2182057",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  "cdig": {
+    "DOI": "10.1109/igarss53475.2024.10641224",
+    "title": [
+      "Landslide Mapping from Sentinel-2 Imagery Through Change Detection"
+    ],
+    "author": [
+      {
+        "given": "Tommaso",
+        "family": "Monopoli",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Links Foundation,AI, Data &#x0026; Space,Turin,Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Fabio",
+        "family": "Montello",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Links Foundation,AI, Data &#x0026; Space,Turin,Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claudio",
+        "family": "Rossi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Links Foundation,AI, Data &#x0026; Space,Turin,Italy"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "3030-3035",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          7
+        ]
+      ]
+    },
+    "container-title": [
+      "IGARSS 2024 - 2024 IEEE International Geoscience and Remote Sensing Symposium"
+    ],
+    "volume": null,
+    "issue": null,
+    "publisher": "IEEE",
+    "URL": "https://doi.org/10.1109/igarss53475.2024.10641224",
+    "event": {
+      "name": "IGARSS 2024 - 2024 IEEE International Geoscience and Remote Sensing Symposium",
+      "location": "Athens, Greece",
+      "start": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            7
+          ]
+        ]
+      },
+      "end": {
+        "date-parts": [
+          [
+            2024,
+            7,
+            12
+          ]
+        ]
+      }
+    },
+    "published-print": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          7
+        ]
+      ]
+    }
+  },
+  "s2deform": {
+    "DOI": "10.1016/j.jag.2026.105116",
+    "title": [
+      "Enhancing Sentinel-2 landslide change detection by integrating multispectral, deformation, and topographic information"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0008-8990-4482",
+        "authenticated-orcid": false,
+        "given": "Bo",
+        "family": "Liu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Deren",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-3035-7727",
+        "authenticated-orcid": false,
+        "given": "Xiongwu",
+        "family": "Xiao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhenfeng",
+        "family": "Shao",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yingbing",
+        "family": "Li",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Haobin",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yunong",
+        "family": "Chen",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zhenbei",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Siyuan",
+        "family": "Wang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Boshen",
+        "family": "Chang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "105116",
+    "article-number": "105116",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2
+        ]
+      ]
+    },
+    "container-title": [
+      "International Journal of Applied Earth Observation and Geoinformation"
+    ],
+    "volume": "146",
+    "issue": null,
+    "publisher": "Elsevier BV",
+    "URL": "https://doi.org/10.1016/j.jag.2026.105116",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2026,
+          2
+        ]
+      ]
+    }
+  },
+  "fmask": {
+    "DOI": "10.1016/j.rse.2019.05.024",
+    "title": [
+      "Fmask 4.0: Improved cloud and cloud shadow detection in Landsats 4–8 and Sentinel-2 imagery"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-7627-708X",
+        "authenticated-orcid": false,
+        "given": "Shi",
+        "family": "Qiu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8283-6407",
+        "authenticated-orcid": false,
+        "given": "Zhe",
+        "family": "Zhu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0668-6520",
+        "authenticated-orcid": false,
+        "given": "Binbin",
+        "family": "He",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "111205",
+    "article-number": "111205",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          9
+        ]
+      ]
+    },
+    "container-title": [
+      "Remote Sensing of Environment"
+    ],
+    "volume": "231",
+    "issue": null,
+    "publisher": "Elsevier BV",
+    "URL": "https://doi.org/10.1016/j.rse.2019.05.024",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2019,
+          9
+        ]
+      ]
+    }
+  },
+  "cmix": {
+    "DOI": "10.1016/j.rse.2022.112990",
+    "title": [
+      "Cloud Mask Intercomparison eXercise (CMIX): An evaluation of cloud masking algorithms for Landsat 8 and Sentinel-2"
+    ],
+    "author": [
+      {
+        "given": "Sergii",
+        "family": "Skakun",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jan",
+        "family": "Wevers",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carsten",
+        "family": "Brockmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Georgia",
+        "family": "Doxani",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matej",
+        "family": "Aleksandrov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matej",
+        "family": "Batič",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David",
+        "family": "Frantz",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ferran",
+        "family": "Gascon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Luis",
+        "family": "Gómez-Chova",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Olivier",
+        "family": "Hagolle",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dan",
+        "family": "López-Puigdollers",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jérôme",
+        "family": "Louis",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Matic",
+        "family": "Lubej",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gonzalo",
+        "family": "Mateo-García",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Julien",
+        "family": "Osman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Devis",
+        "family": "Peressutti",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Bringfried",
+        "family": "Pflug",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jernej",
+        "family": "Puc",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rudolf",
+        "family": "Richter",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jean-Claude",
+        "family": "Roger",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Pat",
+        "family": "Scaramuzza",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Eric",
+        "family": "Vermote",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Nejc",
+        "family": "Vesel",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Anže",
+        "family": "Zupanc",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Lojze",
+        "family": "Žust",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "112990",
+    "article-number": "112990",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          6
+        ]
+      ]
+    },
+    "container-title": [
+      "Remote Sensing of Environment"
+    ],
+    "volume": "274",
+    "issue": null,
+    "publisher": "Elsevier BV",
+    "URL": "https://doi.org/10.1016/j.rse.2022.112990",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2022,
+          6
+        ]
+      ]
+    }
+  },
+  "roberts": {
+    "DOI": "10.1111/ecog.02881",
+    "title": [
+      "Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure"
+    ],
+    "author": [
+      {
+        "given": "David R.",
+        "family": "Roberts",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Volker",
+        "family": "Bahn",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biological Sciences Wright State Univ. Dayton OH USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Simone",
+        "family": "Ciuti",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mark S.",
+        "family": "Boyce",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biological Sciences Univ. of Alberta Edmonton AB Canada"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jane",
+        "family": "Elith",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of BioSciences, Univ. of Melbourne Melbourne Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Gurutzeta",
+        "family": "Guillera‐Arroita",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of BioSciences, Univ. of Melbourne Melbourne Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Severin",
+        "family": "Hauenstein",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "José J.",
+        "family": "Lahoz‐Monfort",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of BioSciences, Univ. of Melbourne Melbourne Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Boris",
+        "family": "Schröder",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Inst. of Geoecology, Div. of Landscape Ecology and Environmental Systems Analysis, Technische Univ. Braunschweig, Braunschweig, Germany, and: Berlin‐Brandenburg Inst. of Advanced Biodiversity Research (BBIB) Berlin Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Wilfried",
+        "family": "Thuiller",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Lab. d’Écologie Alpine, Univ. Joseph Fourier Grenoble France"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "David I.",
+        "family": "Warton",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Mathematics and Statistics and Evolution and Ecology Research Centre, The Univ. of New South Wales Sydney Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Brendan A.",
+        "family": "Wintle",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of BioSciences, Univ. of Melbourne Melbourne Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Florian",
+        "family": "Hartig",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          },
+          {
+            "name": "Theoretical Ecology, Univ. of Regensburg Regensburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Carsten F.",
+        "family": "Dormann",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Dept of Biometry and Environmental System Analysis Univ. of Freiburg Freiburg Germany"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "913-929",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          3
+        ]
+      ]
+    },
+    "container-title": [
+      "Ecography"
+    ],
+    "volume": "40",
+    "issue": "8",
+    "publisher": "Wiley",
+    "URL": "https://doi.org/10.1111/ecog.02881",
+    "event": null,
+    "published-print": {
+      "date-parts": [
+        [
+          2017,
+          8
+        ]
+      ]
+    }
+  },
+  "saito": {
+    "DOI": "10.1371/journal.pone.0118432",
+    "title": [
+      "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets"
+    ],
+    "author": [
+      {
+        "given": "Takaya",
+        "family": "Saito",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Marc",
+        "family": "Rehmsmeier",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "e0118432",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          3,
+          4
+        ]
+      ]
+    },
+    "container-title": [
+      "PLOS ONE"
+    ],
+    "volume": "10",
+    "issue": "3",
+    "publisher": "Public Library of Science (PLoS)",
+    "URL": "https://doi.org/10.1371/journal.pone.0118432",
+    "event": null,
+    "published-print": null
+  },
+  "hazmapper": {
+    "DOI": "10.5194/nhess-21-1495-2021",
+    "title": [
+      "HazMapper: a global open-source natural hazard mapping application in Google Earth Engine"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-6852-0569",
+        "authenticated-orcid": false,
+        "given": "Corey M.",
+        "family": "Scheip",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          },
+          {
+            "role": "corresponding-author",
+            "vocabulary": "crossref"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-8489-554X",
+        "authenticated-orcid": false,
+        "given": "Karl W.",
+        "family": "Wegmann",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "page": "1495-1511",
+    "article-number": null,
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          12
+        ]
+      ]
+    },
+    "container-title": [
+      "Natural Hazards and Earth System Sciences"
+    ],
+    "volume": "21",
+    "issue": "5",
+    "publisher": "Copernicus GmbH",
+    "URL": "https://doi.org/10.5194/nhess-21-1495-2021",
+    "event": null,
+    "published-print": null
+  }
+}

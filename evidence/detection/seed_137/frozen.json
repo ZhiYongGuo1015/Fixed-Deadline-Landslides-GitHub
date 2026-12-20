@@ -1,0 +1,15 @@
+{
+  "seed": 137,
+  "checkpoint_hash": {
+    "early": "89edd624b52c08144124e00fc3c350f3575c6334a5839aeb9e8ebfa07afb890b",
+    "best": "41b10873973e738e7e158daf351c6806d4a34e171d0eec12bd831e1ca8814066"
+  },
+  "thresholds": {
+    "early": 0.653237521648407,
+    "best": 0.548522412776947
+  },
+  "validation": "Hiroshima D60 fixed <=1% reference-background prediction rate",
+  "registration_sha256": "d5916ef90e1d74f19c0d764ca1567fbd91c24e5ebb87dfe69ac26d39fff03971",
+  "epochs": 12,
+  "selected_early_epoch": 9
+}

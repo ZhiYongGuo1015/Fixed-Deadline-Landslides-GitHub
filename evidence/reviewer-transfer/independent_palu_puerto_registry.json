@@ -1,0 +1,116 @@
+{
+  "registered_local": "2026-12-11T22:24:52.547680+08:00",
+  "revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "status": "Registered before scoring. Full archive subsets under the declared membership rules; archived, zero-inventory-sample backgrounds.",
+  "splits": {
+    "independent": [
+      {
+        "event": "palu",
+        "prefix": "indonesia",
+        "archives": [
+          "s2_part09"
+        ],
+        "interval": [
+          "2018-09-28",
+          "2018-09-28"
+        ],
+        "trigger": "seismic shaking/liquefaction",
+        "extent": [
+          119.4,
+          -1.5,
+          120.3,
+          -0.4
+        ],
+        "reported_source": "https://www.nature.com/articles/s41561-019-0444-1",
+        "selection": "Take every zero-inventory tile in the fixed Palu region and every in-box tile with only the independently documented 2018-09-28 event in the archived metadata.",
+        "only_ids": [
+          "indonesia_s2_522.nc",
+          "indonesia_s2_524.nc",
+          "indonesia_s2_528.nc",
+          "indonesia_s2_534.nc",
+          "indonesia_s2_548.nc",
+          "indonesia_s2_552.nc",
+          "indonesia_s2_56.nc",
+          "indonesia_s2_564.nc",
+          "indonesia_s2_565.nc",
+          "indonesia_s2_581.nc",
+          "indonesia_s2_596.nc",
+          "indonesia_s2_598.nc",
+          "indonesia_s2_624.nc",
+          "indonesia_s2_63.nc",
+          "indonesia_s2_633.nc",
+          "indonesia_s2_634.nc",
+          "indonesia_s2_646.nc",
+          "indonesia_s2_664.nc",
+          "indonesia_s2_691.nc",
+          "indonesia_s2_700.nc",
+          "indonesia_s2_704.nc",
+          "indonesia_s2_729.nc",
+          "indonesia_s2_731.nc",
+          "indonesia_s2_733.nc",
+          "indonesia_s2_747.nc",
+          "indonesia_s2_751.nc",
+          "indonesia_s2_753.nc",
+          "indonesia_s2_759.nc",
+          "indonesia_s2_794.nc",
+          "indonesia_s2_799.nc",
+          "indonesia_s2_809.nc",
+          "indonesia_s2_810.nc",
+          "indonesia_s2_822.nc",
+          "indonesia_s2_83.nc",
+          "indonesia_s2_830.nc",
+          "indonesia_s2_838.nc",
+          "indonesia_s2_841.nc",
+          "indonesia_s2_842.nc",
+          "indonesia_s2_846.nc",
+          "indonesia_s2_848.nc",
+          "indonesia_s2_866.nc",
+          "indonesia_s2_867.nc",
+          "indonesia_s2_872.nc",
+          "indonesia_s2_878.nc",
+          "indonesia_s2_890.nc",
+          "indonesia_s2_891.nc",
+          "indonesia_s2_909.nc",
+          "indonesia_s2_927.nc",
+          "indonesia_s2_928.nc",
+          "indonesia_s2_93.nc",
+          "indonesia_s2_939.nc",
+          "indonesia_s2_940.nc",
+          "indonesia_s2_941.nc",
+          "indonesia_s2_942.nc",
+          "indonesia_s2_943.nc",
+          "indonesia_s2_946.nc",
+          "indonesia_s2_949.nc",
+          "indonesia_s2_950.nc",
+          "indonesia_s2_952.nc",
+          "indonesia_s2_961.nc",
+          "indonesia_s2_963.nc",
+          "indonesia_s2_969.nc",
+          "indonesia_s2_971.nc",
+          "indonesia_s2_972.nc",
+          "indonesia_s2_975.nc",
+          "indonesia_s2_989.nc",
+          "indonesia_s2_990.nc",
+          "indonesia_s2_991.nc",
+          "indonesia_s2_996.nc",
+          "indonesia_s2_997.nc"
+        ]
+      },
+      {
+        "event": "puerto_rico",
+        "prefix": "usa_puertorico",
+        "archives": [
+          "s2_part28"
+        ],
+        "interval": [
+          "2019-12-28",
+          "2020-01-07"
+        ],
+        "trigger": "earthquake mainshock sequence",
+        "reported_source": "https://www.usgs.gov/data/field-observations-ground-failure-triggered-2020-puerto-rico-earthquake-sequence",
+        "selection": "All 91 named region tiles in part28. All 47 positive tiles document Jan 7. No coverage filtering."
+      }
+    ]
+  },
+  "excluded": "Part24 Lanao has 71 zero-inventory patches and no positive; mixed uncorroborated NZ/Kyrgyzstan/Alaska events excluded. A distinctly triggered documented event can be added in a separately registered cohort frozen before its inference; no scores influence selection."
+}

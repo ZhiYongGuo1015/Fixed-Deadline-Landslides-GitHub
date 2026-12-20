@@ -1,0 +1,125 @@
+{
+  "project_directory": ".",
+  "logs": [
+    "runs\\pair_selection_ablation\\train.log",
+    "runs\\pair_selection_support_attribution\\train.log",
+    "runs\\pair_selection_italy_confirmation\\train.log"
+  ],
+  "files": [
+    {
+      "path": "runs/pair_selection_ablation/train.log",
+      "sha256": "5052a8d5b5e87b63e05f2af35d6492287211e2f588de6ac12d6b6944391a5406",
+      "bytes": 7940
+    },
+    {
+      "path": "runs/pair_selection_support_attribution/train.log",
+      "sha256": "47b7c013e49bd4d4e12a95cf881cf52be571f9d6105bab0167fe98ec5230cc33",
+      "bytes": 2155
+    },
+    {
+      "path": "runs/pair_selection_italy_confirmation/train.log",
+      "sha256": "384d0c417dc97011ecda5fe2978df215613336b3af1d7f412786af0f18b4e18f",
+      "bytes": 4233
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_42/selection_metrics.json",
+      "sha256": "7d9e18fcb0b08a1e9f9332d9b48573ab67d43ffd6c97652dafb8ca453f7a3900",
+      "bytes": 44033
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_42/frozen.json",
+      "sha256": "bc608c11f75e8d4aeb7a9d034270f52eb598f37bad1d62abcfd77e58c332afe5",
+      "bytes": 511
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_42/paired_spatial_draws.npz",
+      "sha256": "9e62fd400ade91a5df91c256c89b51f63fb04338ec1fa33107478b5666438dad",
+      "bytes": 557910
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_137/selection_metrics.json",
+      "sha256": "458a00ad185a7afa5b13319df917563fa7c775e06db2b027ac96972da7543a83",
+      "bytes": 44047
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_137/frozen.json",
+      "sha256": "068dd49f4c2f97f3a5975dcfd7331a3cee035b9e713cf685455b872ababc07b0",
+      "bytes": 509
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_137/paired_spatial_draws.npz",
+      "sha256": "9cdd6c8ac80ac347550272331663143ed7ebbdef0e5594071d2d2151e8c55ad8",
+      "bytes": 558956
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_2026/selection_metrics.json",
+      "sha256": "e92194510e9d657b93d022e2fca8c09c08de8848c16a2b620cc8fae03df9681f",
+      "bytes": 44062
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_2026/frozen.json",
+      "sha256": "d0594a5e0b9348c160b53d08c4d315d6abf419b49100e158df0c9e6414b690dd",
+      "bytes": 514
+    },
+    {
+      "path": "runs/pair_selection_ablation/seed_2026/paired_spatial_draws.npz",
+      "sha256": "c0ceb9d5b10a0bf58cfbc00c4490c5add1651f9d922e948e11f8f450b44408b0",
+      "bytes": 558706
+    },
+    {
+      "path": "runs/pair_selection_support_attribution/attribution/support_attribution.json",
+      "sha256": "09b57d26fb8b7b5507ac68ac2c1a027312e3808269e295cf69d3759ca993fa8e",
+      "bytes": 51224
+    },
+    {
+      "path": "runs/pair_selection_italy_confirmation/confirmation/spatial_draws_seed_137.npz",
+      "sha256": "a5ba79c53467f669cf06590511b4ff593c09ecf5f836341b181b9c8a2938d6ea",
+      "bytes": 278574
+    },
+    {
+      "path": "runs/pair_selection_italy_confirmation/confirmation/spatial_draws_seed_2026.npz",
+      "sha256": "4586234c4aa14436475abfa0b8c828dbf2d268fbe28844e3b5929abf1d8c4d33",
+      "bytes": 279019
+    },
+    {
+      "path": "runs/pair_selection_italy_confirmation/confirmation/spatial_draws_seed_42.npz",
+      "sha256": "28e91e3da7012dd6c8097cac36887e25583ecf0051793833d599b0c69f8f0fcf",
+      "bytes": 278444
+    },
+    {
+      "path": "runs/pair_selection_italy_confirmation/confirmation/support_attribution.json",
+      "sha256": "74edea53a14d7a6c1248c2a1437d304c89cdd2f33c4c6b51cbfba593e5145e60",
+      "bytes": 86490
+    },
+    {
+      "path": "scripts/multitemporal_protocol/pair_selection_protocol.json",
+      "sha256": "d5916ef90e1d74f19c0d764ca1567fbd91c24e5ebb87dfe69ac26d39fff03971",
+      "bytes": 1461
+    },
+    {
+      "path": "scripts/multitemporal_protocol/italy_pair_confirmation_protocol.json",
+      "sha256": "3b4aa532e2873bc2cd379c0905011e0e254dce61916b0c151280a69aea500e73",
+      "bytes": 835
+    },
+    {
+      "path": "scripts/multitemporal_protocol/compare_pair_selection.py",
+      "sha256": "2f03a301f4cd5e8f8d37fc4ba9c991e33ea0a29be7aeced2b7ad4eb80cdb5a45",
+      "bytes": 12720
+    },
+    {
+      "path": "scripts/multitemporal_protocol/prepare_italy_confirmation.py",
+      "sha256": "dc000611542387a8fb34207653caccf56a6ba93eb55f3880928caabab1f2abb4",
+      "bytes": 2825
+    },
+    {
+      "path": "scripts/multitemporal_protocol/pair_selection_confirmation.py",
+      "sha256": "57e4234ce43bb94769acd8c0a8b15e495d5bc6c02b5b2f4dafba022a69843357",
+      "bytes": 7908
+    },
+    {
+      "path": "data/manifests/s2_part14_extraction.json",
+      "sha256": "00c4676ba0e557682a56bb1296269b621fe248263f08e7ba20722c97ca58b1d8",
+      "bytes": 772
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "description": "Archive directories are relative to the external NetCDF root. Run artifacts are relative to the experiment project or to this source bundle as listed.",
+  "manifests": [
+    {
+      "file": "evidence/metadata/archives/s2_part01_extraction.json",
+      "original_sha256": "5698cc1b24f6a45adca3125657217236fc2ff701b4ee88962660d4850240df0c",
+      "normalized_fields": [
+        {
+          "field": "/extraction_directory",
+          "portable_value": "data/netcdf/s2_part01"
+        }
+      ]
+    },
+    {
+      "file": "evidence/metadata/archives/s2_part04_extraction.json",
+      "original_sha256": "68b1315974aaa002aa2d82165df7262d5b08423fd67e9b9617b5e48c0153797e",
+      "normalized_fields": [
+        {
+          "field": "/extraction_directory",
+          "portable_value": "data/netcdf/s2_part04"
+        }
+      ]
+    },
+    {
+      "file": "evidence/metadata/archives/s2_part07_extraction.json",
+      "original_sha256": "50d454a589cade75c2a1b131a19def4ea860da9f7a993e8d4643dc4329cb4b9d",
+      "normalized_fields": [
+        {
+          "field": "/extraction_directory",
+          "portable_value": "data/netcdf/s2_part07"
+        }
+      ]
+    },
+    {
+      "file": "evidence/metadata/archives/s2_part14_extraction.json",
+      "original_sha256": "00c4676ba0e557682a56bb1296269b621fe248263f08e7ba20722c97ca58b1d8",
+      "normalized_fields": [
+        {
+          "field": "/extraction_directory",
+          "portable_value": "data/netcdf/s2_part14"
+        }
+      ]
+    },
+    {
+      "file": "evidence/metadata/archives/s2_part20_extraction.json",
+      "original_sha256": "c31bfafb6936e7d7c3ca42d66edb42d72f1fe8f0fa0031d67c6e050b8b4a12f5",
+      "normalized_fields": [
+        {
+          "field": "/extraction_directory",
+          "portable_value": "data/netcdf/s2_part20"
+        }
+      ]
+    },
+    {
+      "file": "evidence/metadata/archives/s2_part27_extraction.json",
+      "original_sha256": "0b6cf0a1ccee56d511c898b0f902de4d06067e6017fdd968347f58555f7c619c",
+      "normalized_fields": [
+        {
+          "field": "/extraction_directory",
+          "portable_value": "data/netcdf/s2_part27"
+        }
+      ]
+    },
+    {
+      "file": "evidence/pair_selection_verification_manifest.json",
+      "original_sha256": "a7e053a4f74806acc5231029ea6772b4bcf76432fe0f2d9656f2c76a416261e8",
+      "normalized_fields": [
+        {
+          "field": "/project_directory",
+          "portable_value": "."
+        }
+      ]
+    },
+    {
+      "file": "evidence/reviewer-transfer/independent_palu_puerto_registry.json",
+      "original_sha256": "80c1e89bc0d986eedbb801fb37ee6c1b160eddcd47bad6b9bf6a6f9361678500",
+      "normalized_fields": [
+        {
+          "field": "/splits/independent/1/archives/0",
+          "portable_value": "s2_part28"
+        }
+      ]
+    },
+    {
+      "file": "evidence/reviewer-transfer/registered_code_sha256.json",
+      "original_sha256": "e6013cc6d466aff6bf293a8b0f6b6b12761c256c03f3fc38720ef02d414ed26a",
+      "normalized_fields": [
+        {
+          "field": "/0/Path",
+          "portable_value": "evidence/italy-factorial/reviewer_factorial.py"
+        },
+        {
+          "field": "/1/Path",
+          "portable_value": "evidence/reviewer-transfer/reviewer_inventory_audit.py"
+        },
+        {
+          "field": "/2/Path",
+          "portable_value": "evidence/reviewer-transfer/reviewer_pair_inputs.py"
+        },
+        {
+          "field": "/3/Path",
+          "portable_value": "evidence/reviewer-transfer/reviewer_siamese.py"
+        }
+      ]
+    },
+    {
+      "file": "evidence/reviewer-transfer/seed_137/results.json",
+      "original_sha256": "341b50b11c293e3775634f9e8901759cf505b5fe5c6d38630502805e5c2bdeed",
+      "normalized_fields": [
+        {
+          "field": "/registered_test/registry/splits/independent/1/archives/0",
+          "portable_value": "s2_part28"
+        }
+      ]
+    },
+    {
+      "file": "evidence/reviewer-transfer/seed_2026/results.json",
+      "original_sha256": "3a1b61d647af40197a6955dd9642094a41090290c6607ea43d9b3df6d67fe8af",
+      "normalized_fields": [
+        {
+          "field": "/registered_test/registry/splits/independent/1/archives/0",
+          "portable_value": "s2_part28"
+        }
+      ]
+    },
+    {
+      "file": "evidence/reviewer-transfer/seed_42/results.json",
+      "original_sha256": "c4efb61efc628d16ab3eeee3ad3ae0f09a0f9a9a22ff7bbf7e63a71016690580",
+      "normalized_fields": [
+        {
+          "field": "/registered_test/registry/splits/independent/1/archives/0",
+          "portable_value": "s2_part28"
+        }
+      ]
+    },
+    {
+      "file": "evidence/reviewer-transfer/test-design.json",
+      "original_sha256": "0161112507689e8c5dd61cb545b80da46ffcc67a5efc337e585d54370cf2df25",
+      "normalized_fields": [
+        {
+          "field": "/registry/splits/independent/1/archives/0",
+          "portable_value": "s2_part28"
+        }
+      ]
+    },
+    {
+      "file": "figure-source/diagram-validation.txt",
+      "original_sha256": "8185614a3b55a71327594b277cb44ce9199e3235ff066896ea540362a3ebb98d",
+      "normalized_fields": [
+        {
+          "field": "file",
+          "portable_value": "figure-source/<drawing>.drawio"
+        }
+      ]
+    }
+  ]
+}

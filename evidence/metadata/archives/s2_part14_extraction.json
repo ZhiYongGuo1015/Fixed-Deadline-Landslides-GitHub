@@ -1,0 +1,23 @@
+{
+  "source_revision": "311f426d0e2fa9b532772fbee0641e2f9db6da00",
+  "sha256": "f1f5529c23e643b5891b338eeab380d62d3e5877f5601365f6e4a1bb9b429818",
+  "archive_logical_bytes": 1488507287,
+  "archive_allocated_bytes": 1488510976,
+  "extracted_files": 500,
+  "netcdf_files": 500,
+  "extracted_logical_bytes": 1526709946,
+  "extracted_file_allocation_bytes": 1527750656,
+  "volume_free_before_bytes": 103081791488,
+  "volume_free_after_bytes": 101553385472,
+  "elapsed_seconds": 6.16,
+  "extraction_directory": "data/netcdf/s2_part14",
+  "example_members": [
+    "italy_s2_459.nc",
+    "italy_s2_4600.nc",
+    "italy_s2_4601.nc",
+    "italy_s2_4602.nc",
+    "italy_s2_4603.nc",
+    "italy_s2_4604.nc",
+    "italy_s2_4607.nc"
+  ]
+}

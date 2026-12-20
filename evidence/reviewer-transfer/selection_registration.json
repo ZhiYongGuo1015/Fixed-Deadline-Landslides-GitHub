@@ -1,0 +1,55 @@
+{
+  "splits": {
+    "train": [
+      {
+        "event": "chimanimani",
+        "prefix": "chimanimani",
+        "archives": [
+          "s2_part01"
+        ],
+        "interval": [
+          "2019-03-15",
+          "2019-03-19"
+        ]
+      },
+      {
+        "event": "dominicamaria",
+        "prefix": "dominicamaria",
+        "archives": [
+          "s2_part04"
+        ],
+        "interval": [
+          "2017-09-18",
+          "2017-09-19"
+        ]
+      }
+    ],
+    "validation": [
+      {
+        "event": "hiroshima",
+        "prefix": "hiroshima",
+        "archives": [
+          "s2_part07"
+        ],
+        "interval": [
+          "2018-06-28",
+          "2018-07-09"
+        ]
+      }
+    ]
+  },
+  "rules": {
+    "eligibility": "SCL 4/5/6 and all ten bands within 0–10000; at least 50% valid on each frame; positive shared area",
+    "minimum_cloud_shadow": "each side independently minimizes SCL classes 3,8,9,10 fraction; ties maximum valid then closest",
+    "maximum_valid": "each side independently maximizes valid fraction, ties closest",
+    "closest": "exactly earliest rule for disjoint pre/post date intervals, so no duplicate comparison",
+    "composite": "equal weights fixed a priori, not fit to labels: joint valid fraction; half-sum exp(pre_days/60),exp(-post_days/30); leave-one-out pre-only spectral stability on B04,B08,B11,B12. Residual /0.10 clipped. >=2 valid other pre observations at >=64 pixels; neutral 0.5 otherwise. Earliest post then nearest pre resolves ties."
+  },
+  "seeds": [
+    42,
+    137,
+    2026
+  ],
+  "epochs": 12,
+  "calibration": "Hiroshima D60"
+}
